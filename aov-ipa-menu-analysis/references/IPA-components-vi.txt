@@ -1,0 +1,295 @@
+KIỂM KÊ CẤU TRÚC IPA GỐC — PHÂN TÍCH TĨNH
+Đơn vị kích thước trong báo cáo là byte; MiB = 1.048.576 byte.
+IPA: 237,437,098 byte (226.44 MiB). SHA-256: 66c727379a5f44e9f437ec57e35fcc53b6c2d6d0964da491c22fe2f033a2d9ac
+ZIP ngoài: 606 entry = 418 tệp + 188 thư mục; tổng dữ liệu tệp khi bung: 480,740,496 byte (458.47 MiB).
+Đã đọc metadata, bảng ZIP và danh sách tên trong hai archive lồng; không chạy app, không kết nối API trong mẫu, không sửa binary. Báo cáo cấu trúc này chưa xác minh chuỗi tin cậy chứng chỉ hoặc chạy trên iPhone; kiểm tra hash chữ ký của bản sửa nằm trong báo cáo tổng hợp.
+Tên SDK/nhà cung cấp và phiên bản trong Info.plist là thông tin tự khai báo; không chứng minh đó là thư viện nguyên bản. “Suy luận” được ghi rõ ở từng mục.
+
+1. APP CHÍNH
+CFBundleIdentifier: com.tumadam.aovx
+CFBundleName: Aov
+CFBundleDisplayName: Aov
+CFBundleExecutable: kgvn
+CFBundleShortVersionString: 5.4
+CFBundleVersion: 1.64.1.1789525
+MinimumOSVersion: 10.0
+CFBundleSupportedPlatforms: ['iPhoneOS']
+UIDeviceFamily: [1, 2]
+CFBundleDevelopmentRegion: vi_VN
+CFBundleLocalizations: ['vi_VN', 'en_US']
+UIFileSharingEnabled: True
+UIRequiresFullScreen: True
+DTPlatformVersion: 26.2
+DTSDKName: iphoneos26.2
+App nằm trong Payload/kgvn.app/. Có một app bundle; không thấy PlugIns/*.appex hay Watch app trong danh sách ZIP ngoài.
+Lưu ý phiên bản tối thiểu: app plist ghi iOS 10.0 nhưng load command của kgvn/UnityFramework ghi 13.0; AWSCognito thực tế ghi 15.0 dù plist của framework ghi 8.0. Không thể lấy duy nhất MinimumOSVersion của app để bảo đảm tương thích.
+
+2. TẤT CẢ 26 MACH-O BINARIES (1 EXECUTABLE + 25 FRAMEWORKS)
+01. kgvn — 88,272 byte; trong ZIP 8,075 byte
+    Đường dẫn: Payload/kgvn.app/kgvn
+    Định danh: com.tumadam.aovx; version 5.4; build 1.64.1.1789525
+    Mach-O: arm64; minimum iOS từ load command: 13.0.0; cryptid: [0]; có LC_CODE_SIGNATURE: True
+    Vai trò (Đã xác nhận): Tệp thực thi khởi động của app; liên kết Runtime9r53i và chứa đường dẫn UnityFramework. Không phải toàn bộ engine/game.
+02. anogs — 3,125,664 byte; trong ZIP 1,147,194 byte
+    Đường dẫn: Payload/kgvn.app/Frameworks/anogs.framework/anogs
+    Định danh: anogs.anogs-dylib; version 1.0; build 1
+    Mach-O: arm64; minimum iOS từ load command: 8.0.0; cryptid: [0]; có LC_CODE_SIGNATURE: True
+    Vai trò (Chưa xác minh nội bộ): Thành phần mang định danh anogs.anogs-dylib; tên thường liên quan SDK bảo vệ. Vai trò nội bộ chưa được xác minh bằng thực thi.
+03. anort — 484,624 byte; trong ZIP 206,875 byte
+    Đường dẫn: Payload/kgvn.app/Frameworks/anort.framework/anort
+    Định danh: ace.anort; version 1.0; build 1
+    Mach-O: arm64; minimum iOS từ load command: 9.0.0; cryptid: [0]; có LC_CODE_SIGNATURE: True
+    Vai trò (Chưa xác minh nội bộ): Thành phần mang định danh ace.anort, liên kết anogs; vai trò nội bộ chưa được xác minh bằng thực thi.
+04. aovai — 10,483,856 byte; trong ZIP 3,337,769 byte
+    Đường dẫn: Payload/kgvn.app/Frameworks/aovai.framework/aovai
+    Định danh: com.tencent.aovai; version 1.2; build 1.2.833698
+    Mach-O: arm64; minimum iOS từ load command: 9.3.0; cryptid: [0]; có LC_CODE_SIGNATURE: True
+    Vai trò (Suy luận từ tên/định danh): Framework Tencent com.tencent.aovai; tên gợi ý AI, chưa xác minh nội dung hoặc tính năng.
+05. aovnet — 1,258,624 byte; trong ZIP 453,318 byte
+    Đường dẫn: Payload/kgvn.app/Frameworks/aovnet.framework/aovnet
+    Định danh: com.tencent.aovnet; version 0.2; build 0.2.977327
+    Mach-O: arm64; minimum iOS từ load command: 9.3.0; cryptid: [0]; có LC_CODE_SIGNATURE: True
+    Vai trò (Suy luận từ tên/định danh): Framework Tencent com.tencent.aovnet; có vẻ thuộc phần mạng AOV. Chức năng chính xác chưa xác minh; không có bằng chứng nó sở hữu UI key.
+06. AWSCognito — 46,495,776 byte; trong ZIP 26,255,672 byte
+    Đường dẫn: Payload/kgvn.app/Frameworks/AWSCognito.framework/AWSCognito
+    Định danh: com.amazonaws.sdk.ios.AWSCognito; version 2.5.5; build 1
+    Mach-O: arm64; minimum iOS từ load command: 15.0.0; cryptid: [0]; có LC_CODE_SIGNATURE: True
+    Vai trò (Đã xác nhận nội dung tùy chỉnh): Dù plist mang tên AWS Cognito 2.5.5, binary chứa ASStatusView, APIClient, MenuLoad và giao diện nhập key/thành công/hết hạn. Không thể coi đây là SDK Cognito nguyên bản chỉ từ tên.
+07. AWSCognitoIdentityProvider — 956,480 byte; trong ZIP 216,156 byte
+    Đường dẫn: Payload/kgvn.app/Frameworks/AWSCognitoIdentityProvider.framework/AWSCognitoIdentityProvider
+    Định danh: com.amazonaws.sdk.ios.AWSCognitoIdentityProvider; version 2.5.5; build 1
+    Mach-O: arm64; minimum iOS từ load command: 8.0.0; cryptid: [0]; có LC_CODE_SIGNATURE: True
+    Vai trò (Suy luận từ tên/định danh): Thành phần Cognito Identity Provider tự khai báo 2.5.5, liên kết AWSCore; chưa chứng minh quan hệ với cửa sổ key.
+08. AWSCore — 1,498,240 byte; trong ZIP 416,035 byte
+    Đường dẫn: Payload/kgvn.app/Frameworks/AWSCore.framework/AWSCore
+    Định danh: com.amazonaws.sdk.ios.AWSCore; version 2.5.5; build 1
+    Mach-O: arm64; minimum iOS từ load command: 8.0.0; cryptid: [0]; có LC_CODE_SIGNATURE: True
+    Vai trò (Suy luận từ tên/định danh): Thành phần lõi AWS SDK tự khai báo 2.5.5; chưa đối chiếu với bản chính thức.
+09. AWSS3 — 1,459,648 byte; trong ZIP 267,923 byte
+    Đường dẫn: Payload/kgvn.app/Frameworks/AWSS3.framework/AWSS3
+    Định danh: com.amazonaws.sdk.ios.AWSS3; version 2.5.5; build 1
+    Mach-O: arm64; minimum iOS từ load command: 8.0.0; cryptid: [0]; có LC_CODE_SIGNATURE: True
+    Vai trò (Suy luận từ tên/định danh): Thành phần AWS S3 (lưu trữ đối tượng) tự khai báo 2.5.5, liên kết AWSCore; chưa chứng minh endpoint hoặc hành vi đang dùng.
+10. BqCCS — 1,034,256 byte; trong ZIP 345,672 byte
+    Đường dẫn: Payload/kgvn.app/Frameworks/BqCCS.framework/BqCCS
+    Định danh: com.tencent.BqCCS; version 2.1.4; build 2.1.4
+    Mach-O: arm64; minimum iOS từ load command: 9.0.0; cryptid: [0]; có LC_CODE_SIGNATURE: True
+    Vai trò (Chưa xác minh vai trò): Framework com.tencent.BqCCS; chỉ ghi nhận metadata và quan hệ phụ thuộc.
+11. CrashSight — 1,928,656 byte; trong ZIP 577,530 byte
+    Đường dẫn: Payload/kgvn.app/Frameworks/CrashSight.framework/CrashSight
+    Định danh: com.cs.CrashSight; version 1.0; build 1
+    Mach-O: arm64; minimum iOS từ load command: 9.0.0; cryptid: [0]; có LC_CODE_SIGNATURE: True
+    Vai trò (Suy luận theo tên/định danh): Thành phần CrashSight, thường phục vụ báo cáo lỗi/sự cố; chưa xác minh telemetry runtime.
+12. CrashSightAdapter — 86,800 byte; trong ZIP 11,470 byte
+    Đường dẫn: Payload/kgvn.app/Frameworks/CrashSightAdapter.framework/CrashSightAdapter
+    Định danh: com.uqm.CrashSightAdapter; version 1.0; build 1
+    Mach-O: arm64; minimum iOS từ load command: 9.0.0; cryptid: [0]; có LC_CODE_SIGNATURE: True
+    Vai trò (Suy luận theo tên + liên kết): Lớp tích hợp/adapter của CrashSight; liên kết CrashSightCore.
+13. CrashSightCore — 246,336 byte; trong ZIP 56,728 byte
+    Đường dẫn: Payload/kgvn.app/Frameworks/CrashSightCore.framework/CrashSightCore
+    Định danh: com.uqm.CrashSightCore; version 1.0; build 1
+    Mach-O: arm64; minimum iOS từ load command: 9.0.0; cryptid: [0]; có LC_CODE_SIGNATURE: True
+    Vai trò (Suy luận theo tên/định danh): Phần lõi CrashSight; được CrashSightAdapter/Plugin dùng.
+14. CrashSightPlugin — 124,448 byte; trong ZIP 27,099 byte
+    Đường dẫn: Payload/kgvn.app/Frameworks/CrashSightPlugin.framework/CrashSightPlugin
+    Định danh: com.uqm.CrashSightPlugin; version 1.0; build 1
+    Mach-O: arm64; minimum iOS từ load command: 9.0.0; cryptid: [0]; có LC_CODE_SIGNATURE: True
+    Vai trò (Suy luận theo tên + liên kết): Lớp plugin của CrashSight; liên kết CrashSight và CrashSightCore.
+15. DataDomeSDK — 319,696 byte; trong ZIP 110,999 byte
+    Đường dẫn: Payload/kgvn.app/Frameworks/DataDomeSDK.framework/DataDomeSDK
+    Định danh: co.datadome.sdk; version 3.1.0; build 1
+    Mach-O: arm64; minimum iOS từ load command: 11.0.0; cryptid: [0]; có LC_CODE_SIGNATURE: True
+    Vai trò (Suy luận theo định danh nhà cung cấp): co.datadome.sdk, tự khai báo 3.1.0; SDK thương hiệu DataDome thường phục vụ bảo vệ bot. Không kiểm chứng hành vi runtime.
+16. IJKMediaDynamic — 4,231,920 byte; trong ZIP 1,814,053 byte
+    Đường dẫn: Payload/kgvn.app/Frameworks/IJKMediaDynamic.framework/IJKMediaDynamic
+    Định danh: tv.danmaku.IJKMediaDynamic; version 1.0; build 0.8.8
+    Mach-O: arm64; minimum iOS từ load command: 9.0.0; cryptid: [0]; có LC_CODE_SIGNATURE: True
+    Vai trò (Suy luận theo tên/định danh): tv.danmaku.IJKMediaDynamic, tự khai báo build 0.8.8; thư viện phát media/video.
+17. libRapidXml — 104,880 byte; trong ZIP 16,381 byte
+    Đường dẫn: Payload/kgvn.app/Frameworks/libRapidXml.framework/libRapidXml
+    Định danh: com.bingcong.libRapidXml; version 1.0; build 1
+    Mach-O: arm64; minimum iOS từ load command: 12.0.0; cryptid: [0]; có LC_CODE_SIGNATURE: True
+    Vai trò (Suy luận theo tên/định danh): Thư viện tên RapidXml, có vẻ phục vụ xử lý XML; chưa xác minh mọi chức năng.
+18. NetTool — 263,232 byte; trong ZIP 78,420 byte
+    Đường dẫn: Payload/kgvn.app/Frameworks/NetTool.framework/NetTool
+    Định danh: com.gcloud.nettool; version 1.0.0; build 1
+    Mach-O: arm64; minimum iOS từ load command: 11.0.0; cryptid: [0]; có LC_CODE_SIGNATURE: True
+    Vai trò (Suy luận từ tên/định danh): com.gcloud.nettool, có vẻ là tiện ích mạng GCloud; chưa phân tích hành vi.
+19. PixUI_Unity — 4,435,520 byte; trong ZIP 1,837,273 byte
+    Đường dẫn: Payload/kgvn.app/Frameworks/PixUI_Unity.framework/PixUI_Unity
+    Định danh: com.pixui.unityplugin; version 0.3; build 0.3
+    Mach-O: arm64; minimum iOS từ load command: 9.0.0; cryptid: [0]; có LC_CODE_SIGNATURE: True
+    Vai trò (Suy luận theo tên/định danh): Plugin PixUI cho Unity, liên kết pixuiCurl; có vẻ thuộc lớp giao diện web/UI tích hợp.
+20. pixuiCurl — 886,320 byte; trong ZIP 394,848 byte
+    Đường dẫn: Payload/kgvn.app/Frameworks/pixuiCurl.framework/pixuiCurl
+    Định danh: com.vasd.pixui.curl; version 1.0.1; build 1.0.1
+    Mach-O: arm64; minimum iOS từ load command: 8.0.0; cryptid: [0]; có LC_CODE_SIGNATURE: True
+    Vai trò (Suy luận theo tên/định danh): Thành phần cURL của PixUI; vai trò truyền dữ liệu theo tên, chưa xác minh request cụ thể.
+21. PixVideo — 203,904 byte; trong ZIP 49,248 byte
+    Đường dẫn: Payload/kgvn.app/Frameworks/PixVideo.framework/PixVideo
+    Định danh: pandora.pixui.pxvideo; version 2; build 1
+    Mach-O: arm64; minimum iOS từ load command: 10.0.0; cryptid: [0]; có LC_CODE_SIGNATURE: True
+    Vai trò (Suy luận theo tên/định danh): Lớp video PixUI/Pandora, liên kết PixVideoCore.
+22. PixVideoCore — 4,521,824 byte; trong ZIP 2,062,371 byte
+    Đường dẫn: Payload/kgvn.app/Frameworks/PixVideoCore.framework/PixVideoCore
+    Định danh: pandora.pixui.pxvideocore; version 2; build 1
+    Mach-O: arm64; minimum iOS từ load command: 10.0.0; cryptid: [0]; có LC_CODE_SIGNATURE: True
+    Vai trò (Suy luận theo tên/định danh): Phần lõi video của PixUI/Pandora.
+23. Runtime9r53i — 1,336,176 byte; trong ZIP 532,582 byte
+    Đường dẫn: Payload/kgvn.app/Frameworks/Runtime9r53i.framework/Runtime9r53i
+    Định danh: com.tumadam.aovx.embedded.runtime9r53i; version 1.0; build 1
+    Mach-O: arm64; minimum iOS từ load command: 12.0.0; cryptid: không có LC_ENCRYPTION_INFO; có LC_CODE_SIGNATURE: True
+    Vai trò (Đã xác nhận một phần): Framework nhúng có định danh com.tumadam.aovx.embedded.runtime9r53i; được kgvn và UnityFramework nạp trực tiếp; có import dlopen. Vai trò loader/runtime cụ thể chưa chứng minh đầy đủ.
+24. UnityFramework — 241,559,424 byte; trong ZIP 80,812,683 byte
+    Đường dẫn: Payload/kgvn.app/Frameworks/UnityFramework.framework/UnityFramework
+    Định danh: com.unity3d.framework; version 1.0; build 1.0
+    Mach-O: arm64; minimum iOS từ load command: 13.0.0; cryptid: [0]; có LC_CODE_SIGNATURE: True
+    Vai trò (Đã xác nhận + suy luận theo Unity): Engine/runtime Unity và mã native của app; liên kết nhiều SDK. Không phân rã logic gameplay.
+25. videotexture — 72,800 byte; trong ZIP 9,377 byte
+    Đường dẫn: Payload/kgvn.app/Frameworks/videotexture.framework/videotexture
+    Định danh: tencent.pandora.videotexture; version 1.0; build 1
+    Mach-O: arm64; minimum iOS từ load command: 9.0.0; cryptid: [0]; có LC_CODE_SIGNATURE: True
+    Vai trò (Suy luận theo tên + liên kết): Thành phần video texture Tencent/Pandora, liên kết PixVideo.
+26. wukong — 75,056 byte; trong ZIP 8,921 byte
+    Đường dẫn: Payload/kgvn.app/Frameworks/wukong.framework/wukong
+    Định danh: com.tencent.wukong; version 1.0.1; build 20260203
+    Mach-O: arm64; minimum iOS từ load command: 9.0.0; cryptid: [0]; có LC_CODE_SIGNATURE: True
+    Vai trò (Chưa xác minh vai trò): Framework com.tencent.wukong, liên kết BqCCS; tên/định danh chưa đủ để xác định tính năng.
+Cả 26 đều là arm64 trong các tệp hiện có. 25 tệp có cryptid=0; Runtime9r53i không có lệnh encryption. Điều này chỉ nói về cờ mã hóa FairPlay, không loại trừ đóng gói/mã hóa riêng và không chứng minh chữ ký còn hợp lệ.
+
+3. CHUỖI KHỞI ĐỘNG VÀ CỬA SỔ KEY ĐÃ XÁC NHẬN
+kgvn -> Runtime9r53i (load command trực tiếp); kgvn có đường dẫn UnityFramework để bootstrap động. UnityFramework trực tiếp liên kết Runtime9r53i, AWSCognito và các framework còn lại theo dependency list.
+Trong AWSCognito: ASStatusView sở hữu form key, form hết hạn, và các phương thức showSuccessWithTitle:message:. MenuLoad sở hữu checkAndExecutePaidBlock và initTapGes. Đây là bằng chứng metadata, không chỉ dựa vào tên file.
+Một constructor đăng ký UIApplicationDidFinishLaunchingNotification. Sau thông báo, timer 3 giây tạo MenuLoad -> đặt cấu hình token -> gọi apiclient_paid(callback). Callback không có tham số xác thực và không capture dữ liệu, chuyển việc sang main queue rồi gọi initTapGes -> chọn UIWindow -> TDMenuController.shared.installInWindow:.
+Chưa kết luận mọi trạng thái xác thực chỉ nằm ở callback này. API có thể đặt trạng thái toàn cục. Báo cáo này kiểm kê IPA gốc; bản thử đã sửa được mô tả trong IPA-research-report-vi.txt. Chưa có thử nghiệm chạy trên thiết bị iOS.
+
+4. DATA / TÀI NGUYÊN UNITY
+Toàn bộ Data/: 47 tệp, 144,383,165 byte.
+global-metadata.dat: 41.279.900 byte; header 8 byte = af1bb1ea1d000000. Magic đầu af1bb1ea khác magic IL2CPP thông thường af1bb1fa. Đây là khác biệt byte đã quan sát, chưa giải thích nguyên nhân hoặc giải mã nội dung.
+Data/Managed/Metadata/: metadata kiểu IL2CPP theo vị trí/tên; Data/Managed/mono/4.0/machine.config và Managed/Resources/mscorlib.dll-resources.dat là các tệp cấu hình/tài nguyên kèm theo, không phải bằng chứng app chạy Mono thay vì IL2CPP.
+Data/level0..level8, sharedassets*.assets, resources.assets, globalgamemanagers*, unity default resources và Resources/unity_builtin_extra là các tệp scene/asset/runtime theo bố cục Unity; các .resS là dữ liệu bên ngoài đi kèm asset.
+Data/boot.config: cấu hình khởi động Unity; RuntimeInitializeOnLoads.json: danh sách callback khởi tạo; ScriptingAssemblies.json: danh sách assembly. Chỉ kiểm kê cấu trúc, chưa giải mã logic game.
+Data/Raw/Sound/iOS/Init.bnk: tệp sound-bank theo tên; Raw/assetbundle/: các AssetBundle bootstrap/preload/splash và một số module; tên file không chứng minh tất cả nội dung của game đã nằm trong IPA.
+Archive lồng: Payload/kgvn.app/Data/Raw/game_resources.png; 94,398,133 byte; định dạng 7z; 3469 entry (3208 tệp), tổng byte giải nén khai báo 202,000,941.
+    game_resources.png có header 7z 37 7a bc af 27 1c, không phải ảnh PNG thông thường. Đọc được tên tệp không cần mật khẩu; chưa giải nén/chạy nội dung.
+    Nhóm cấp đầu bên trong (số entry): AOP_Battle.pkg.bytes=1, ActivityInviteComponent.pkg.bytes=1, ActivityLua.pkg.bytes=1, Activity_CrazyFriday.pkg.bytes=1, Activity_JigsawPuzzle.pkg.bytes=1, Activity_Newbie.pkg.bytes=1, Activity_SelfSelectPresent.pkg.bytes=1, Ages=148, Aov_Common.pkg.bytes=1, ArmoryLua.pkg.bytes=1, AssetRefs=1386, Behaviac.pkg.bytes=1, Blueprint=19, Camera=3, Config=10, Customization.pkg.bytes=1, Databin=767, FaceRain.pkg.bytes=1, GameVip.pkg.bytes=1, GuildLua.pkg.bytes=1, HeroInfoLua.pkg.bytes=1, HighFrequency.pkg.bytes=1, ILuaActivityLowFrequency.pkg.bytes=1, ILua_1.pkg.bytes=1, ILua_2.pkg.bytes=1, ILua_3.pkg.bytes=1, ILua_4.pkg.bytes=1, ILua_5.pkg.bytes=1, ILua_WealCommon.pkg.bytes=1, IOS=1, IOS.manifest=1, ISPDiff=75, KernelLua.pkg.bytes=1, Languages=12, LegendSysLua.pkg.bytes=1, LowFrequency.pkg.bytes=1, LuaSystem_a_b.pkg.bytes=1, LuaSystem_c_d.pkg.bytes=1, LuaSystem_e.pkg.bytes=1, LuaSystem_f.pkg.bytes=1, LuaSystem_g_j.pkg.bytes=1, LuaSystem_k_l.pkg.bytes=1, LuaSystem_m_n.pkg.bytes=1, LuaSystem_o_r.pkg.bytes=1, LuaSystem_s.pkg.bytes=1, LuaSystem_u_z.pkg.bytes=1, MailLua.pkg.bytes=1, MallLua.pkg.bytes=1, MetalGear.pkg.bytes=1, Mowen.pkg.bytes=1, NewReturnFlow.pkg.bytes=1, Pat.pkg.bytes=1, Pay.pkg.bytes=1, Player.pkg.bytes=1, PlayerInfoLua.pkg.bytes=1, Prefab_Characters=140, PvpLua.pkg.bytes=1, ReflowLua.pkg.bytes=1, SNKCharlotte.pkg.bytes=1, SceneExport=2, Settle.pkg.bytes=1, Share.pkg.bytes=1, Sound=370, StableSystems_1.pkg.bytes=1, StableSystems_2.pkg.bytes=1, StableSystems_3.pkg.bytes=1, StableSystems_4.pkg.bytes=1, TS.pkg.bytes=1, TdrLua.pkg.bytes=1, Thanos=5, Trial=5, ValorPassLua.pkg.bytes=1, WishingTreeActivity.pkg.bytes=1, WorldConceptLua.pkg.bytes=1, assetbundle=452, battle.pkg.bytes=1, languages_ab=7, systemLua_Friend.pkg.bytes=1, systemLua_MasterMatch.pkg.bytes=1, systemLua_MiniRace.pkg.bytes=1, systemLua_Ranking.pkg.bytes=1, systemLua_default.pkg.bytes=1, version.txt=1
+Archive lồng: Payload/kgvn.app/Data/Raw/BuiltinRes/gamelet/2693/gamelet2693aovdownloader_bin.zip; 290,000 byte; định dạng ZIP; 13 entry (12 tệp), tổng byte giải nén khai báo 694,732.
+    Có app/app.js, app/index.html, preprocess/preprocess.js, preprocess.html và static/media; tên gói chứa “aovdownloader”. Các tệp .js thực chất là container nhị phân PIX2CBJQ; .html là tài nguyên giao diện PIX0. Đã đọc bảng atom/metadata, chưa tái dựng toàn bộ luồng bytecode hoặc chứng minh thời điểm tải/tài nguyên bắt buộc còn thiếu.
+Không đủ bằng chứng để khẳng định IPA thiếu tài nguyên game hoặc bắt buộc tải bổ sung trong lần chạy đầu. Có gói tài nguyên nhúng và thành phần mang tên downloader, nhưng cần manifest/runtime hợp lệ để xác nhận phần nào được tải ngoài.
+Danh sách đầy đủ các tệp Data/ ở ZIP ngoài:
+    1,256 | Data/level8
+    217 | Data/sharedassets8.assets
+    217 | Data/sharedassets7.assets
+    277 | Data/sharedassets1.assets
+    1,528 | Data/level5
+    808 | Data/level3
+    4,448 | Data/level0
+    4,586,088 | Data/resources.assets
+    808 | Data/level4
+    808 | Data/level6
+    1,016 | Data/level7
+    688,780 | Data/unity default resources
+    3,076 | Data/RuntimeInitializeOnLoads.json
+    120 | Data/boot.config
+    8,320 | Data/sharedassets0.assets.resS
+    1,192 | Data/level1
+    249,640 | Data/globalgamemanagers
+    325 | Data/sharedassets2.assets
+    60,632 | Data/sharedassets0.assets
+    4,758 | Data/ScriptingAssemblies.json
+    512,892 | Data/globalgamemanagers.assets
+    217 | Data/sharedassets6.assets
+    277 | Data/sharedassets5.assets
+    217 | Data/sharedassets3.assets
+    217 | Data/sharedassets4.assets
+    14,717 | Data/Raw/Sound/iOS/Init.bnk
+    172 | Data/Raw/BuiltinRes/gamelet.meta
+    155 | Data/Raw/BuiltinRes/gamelet/2693/gamelet2693aovdownloader_bin.zip.meta
+    290,000 | Data/Raw/BuiltinRes/gamelet/2693/gamelet2693aovdownloader_bin.zip
+    172 | Data/Raw/BuiltinRes/gamelet/2693.meta
+    94,398,133 | Data/Raw/game_resources.png
+    51,830 | Data/Raw/assetbundle/modules/seasontreasure/3dui_raw.assetbundle
+    6,541 | Data/Raw/assetbundle/modules/seasontreasure/3dui.assetbundle
+    11,658 | Data/Raw/assetbundle/preload.assetbundle
+    392,258 | Data/Raw/assetbundle/misc/splash_00_static.assetbundle
+    68,641 | Data/Raw/assetbundle/battleeffect_shilaimu.assetbundle
+    232,364 | Data/Raw/assetbundle/battleeffect_shilaimu_raw.assetbundle
+    200,252 | Data/Raw/assetbundle/boot/allbootsres.assetbundle
+    73 | Data/Raw/filelist.json.png
+    172 | Data/Raw/BuiltinRes.meta
+    307,552 | Data/Raw/game_resources.png.res.png
+    216,144 | Data/resources.assets.resS
+    410,200 | Data/Resources/unity_builtin_extra
+    2,936 | Data/level2
+    33,598 | Data/Managed/mono/4.0/machine.config
+    41,279,900 | Data/Managed/Metadata/global-metadata.dat
+    337,563 | Data/Managed/Resources/mscorlib.dll-resources.dat
+
+5. GIAO DIỆN, NGÔN NGỮ, SDK RESOURCE BUNDLES
+TwitterKitResources.bundle: 119 tệp; 1,431,398 byte. Ảnh, bản địa hóa và model tài nguyên cho TwitterKit theo tên bundle.
+INTLSDK.bundle: 3 tệp; 6,077 byte. Tài nguyên cho INTLSDK; chưa kiểm chứng chức năng SDK cụ thể.
+INTLVideo.bundle: 17 tệp; 30,164 byte. Tài nguyên giao diện video INTL theo tên.
+TMESLiveSDK_Resources.bundle: 18 tệp; 91,627 byte. Tài nguyên cho TMES Live SDK theo tên; chưa kiểm chứng hành vi.
+MSDKWebViewResource.bundle: 36 tệp; 141,673 byte. Tài nguyên UI webview của MSDK theo tên và plist.
+CentauriWFSDKResources.bundle: 14 tệp; 17,046 byte. Tài nguyên giao diện CentauriWF SDK theo tên/plist.
+GCloudVoice.bundle: 2 tệp; 2,314,719 byte. Tài nguyên voice GCloud; chứa files/libgvoicensmodel.bin (2.312.680 byte), theo tên có vẻ là model xử lý tiếng nói.
+BeeTalkSDK.bundle: 8 tệp; 334,205 byte. Tài nguyên BeeTalk SDK, plist tự khai báo 4.0.29.
+MSDKAppSetting.bundle: 35 tệp; 112,767 byte. Tài nguyên giao diện thiết lập app MSDK theo tên.
+Base.lproj, vi.lproj, en.lproj, th.lproj, id.lproj, zh-Hans.lproj, zh-Hant.lproj, zh-Hant-TW.lproj: các thư mục bản địa hóa. Có mặt trong gói không đồng nghĩa mọi màn hình đều hỗ trợ đủ ngôn ngữ đó.
+LaunchScreen-iPhone.storyboardc, LaunchScreen-iPad.storyboardc, GameLaunchScreen.storyboardc: UI khởi động đã biên dịch. Assets.car và các icon*.png/AppIcon*.png/AOVLaunchScreenImage.png: asset catalog/ảnh biểu tượng/màn hình chào. no_notice.mp3: một tệp âm thanh, chưa suy luận nội dung từ tên.
+
+6. CẤU HÌNH, CHỮ KÝ, QUYỀN VÀ DẤU VẾT ĐÓNG GÓI
+Info.plist: metadata chính nêu trên. PkgInfo: 8 byte, dấu loại bundle APPL theo bố cục chuẩn.
+embedded.mobileprovision: 12.175 byte, provisioning profile đi kèm; chưa xác minh chứng chỉ/expiry/revocation. Không công bố tên người ký hoặc thông tin định danh trong profile.
+Entitlement.entitlements: 841 byte, bản khai entitlement rời. Tên khóa: aps-environment, com.apple.developer.associated-domains, com.apple.developer.kernel.increased-memory-limit, com.apple.developer.kernel.extended-virtual-addressing, com.apple.developer.applesignin, keychain-access-groups. Không suy ra entitlement thực tế được iOS chấp nhận chỉ từ tệp này; chưa in các giá trị định danh.
+_CodeSignature/CodeResources và CodeResources tương ứng trong framework: manifest tài nguyên cho ký mã. LC_CODE_SIGNATURE là lệnh tham chiếu chữ ký trong Mach-O; sự có mặt không bảo đảm chữ ký đúng sau mọi thay đổi.
+SignedByEsign: 61 byte, marker mang tên Esign. Đây là dấu vết đóng gói, không phải bằng chứng chữ ký còn hợp lệ.
+GoogleService-Info.plist: 864 byte, cấu hình dịch vụ Google/Firebase theo tên; không in token/khóa/project identity. PrivacyInfo.xcprivacy: 8.998 byte, privacy manifest; đây là khai báo của gói, không phải kết quả đo hành vi.
+Không thấy source C/C++/Objective-C đầy đủ, dSYM, hoặc private signing key trong tên các entry được kiểm kê; đây chỉ là quan sát danh mục, không phải quét bí mật toàn bộ nội dung.
+
+7. MỌI THÀNH PHẦN NGAY DƯỚI kgvn.app/ — SỐ TỆP VÀ KÍCH THƯỚC GỘP
+AOVLaunchScreenImage.png: 1 tệp, 1 entry, 37,889 byte gốc; 33,489 byte nén
+AppIcon60x60@2x.png: 1 tệp, 1 entry, 47,298 byte gốc; 47,041 byte nén
+AppIcon76x76@2x~ipad.png: 1 tệp, 1 entry, 33,142 byte gốc; 31,641 byte nén
+Assets.car: 1 tệp, 1 entry, 2,896,792 byte gốc; 2,847,129 byte nén
+Base.lproj: 1 tệp, 2 entry, 1,448 byte gốc; 497 byte nén
+BeeTalkSDK.bundle: 8 tệp, 9 entry, 334,205 byte gốc; 235,068 byte nén
+CentauriWFSDKResources.bundle: 14 tệp, 22 entry, 17,046 byte gốc; 9,744 byte nén
+Data: 47 tệp, 66 entry, 144,383,165 byte gốc; 108,247,030 byte nén
+Entitlement.entitlements: 1 tệp, 1 entry, 841 byte gốc; 401 byte nén
+Frameworks: 85 tệp, 136 entry, 327,277,359 byte gốc; 121,076,262 byte nén
+GCloudVoice.bundle: 2 tệp, 4 entry, 2,314,719 byte gốc; 1,921,014 byte nén
+GameLaunchScreen.storyboardc: 3 tệp, 4 entry, 3,231 byte gốc; 1,956 byte nén
+GoogleService-Info.plist: 1 tệp, 1 entry, 864 byte gốc; 603 byte nén
+INTLSDK.bundle: 3 tệp, 4 entry, 6,077 byte gốc; 2,220 byte nén
+INTLVideo.bundle: 17 tệp, 21 entry, 30,164 byte gốc; 28,587 byte nén
+Info.plist: 1 tệp, 1 entry, 9,838 byte gốc; 2,689 byte nén
+LaunchScreen-iPad.storyboardc: 3 tệp, 4 entry, 3,710 byte gốc; 2,122 byte nén
+LaunchScreen-iPhone.storyboardc: 3 tệp, 4 entry, 3,720 byte gốc; 2,131 byte nén
+MSDKAppSetting.bundle: 35 tệp, 54 entry, 112,767 byte gốc; 56,820 byte nén
+MSDKWebViewResource.bundle: 36 tệp, 41 entry, 141,673 byte gốc; 96,320 byte nén
+PkgInfo: 1 tệp, 1 entry, 8 byte gốc; 8 byte nén
+PrivacyInfo.xcprivacy: 1 tệp, 1 entry, 8,998 byte gốc; 759 byte nén
+SignedByEsign: 1 tệp, 1 entry, 61 byte gốc; 59 byte nén
+TMESLiveSDK_Resources.bundle: 18 tệp, 35 entry, 91,627 byte gốc; 44,838 byte nén
+TwitterKitResources.bundle: 119 tệp, 166 entry, 1,431,398 byte gốc; 1,299,447 byte nén
+_CodeSignature: 1 tệp, 2 entry, 158,585 byte gốc; 40,033 byte nén
+embedded.mobileprovision: 1 tệp, 1 entry, 12,175 byte gốc; 7,751 byte nén
+en.lproj: 1 tệp, 2 entry, 1,448 byte gốc; 497 byte nén
+icon.png: 1 tệp, 1 entry, 422,124 byte gốc; 422,211 byte nén
+icon@2x.png: 1 tệp, 1 entry, 422,124 byte gốc; 422,211 byte nén
+icon@3x.png: 1 tệp, 1 entry, 422,124 byte gốc; 422,211 byte nén
+id.lproj: 1 tệp, 2 entry, 1,356 byte gốc; 498 byte nén
+kgvn: 1 tệp, 1 entry, 88,272 byte gốc; 8,075 byte nén
+no_notice.mp3: 1 tệp, 1 entry, 16,761 byte gốc; 390 byte nén
+th.lproj: 1 tệp, 2 entry, 1,978 byte gốc; 681 byte nén
+vi.lproj: 1 tệp, 2 entry, 1,581 byte gốc; 685 byte nén
+zh-Hans.lproj: 1 tệp, 2 entry, 1,343 byte gốc; 594 byte nén
+zh-Hant-TW.lproj: 1 tệp, 2 entry, 1,248 byte gốc; 566 byte nén
+zh-Hant.lproj: 1 tệp, 2 entry, 1,337 byte gốc; 588 byte nén
+
+8. FILE BÁO CÁO ĐI KÈM
+IPA-files-606.txt / IPA-files-606.csv: toàn bộ 606 entry ZIP ngoài, gồm thư mục, kích thước gốc và nén. CSV có CRC32; chưa đọc toàn bộ entry để kiểm tra CRC.
+IPA-nested-files.csv: toàn bộ tên/kích thước 3.469 entry trong game_resources.png và 13 entry trong downloader ZIP. Kích thước nén của 7z có thể tính theo solid block; không cộng từng dòng để suy ra tổng archive.
+IPA-components.json: dữ liệu cấu trúc cùng metadata đã chọn; không chứa nội dung certificate/profile/token.
+Báo cáo này là kiểm kê tĩnh. Chưa thử cài, khởi chạy, xác minh key, sửa hoặc ký lại app.

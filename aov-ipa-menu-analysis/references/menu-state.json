@@ -1,0 +1,1482 @@
+{
+  "source_binary_sha256": "d318cade6e4aaf80444d94de0e28648a656631aa04d92a84433dfd42c5a96ca2",
+  "address_kind": "unslid_vm_address",
+  "credential_or_external_url_values_omitted": true,
+  "schema_version": 1,
+  "method": "Curated literal-key accesses with established NSUserDefaults receiver, plus bounded control-factory argument tracing. Branch-sensitive paths remain candidates.",
+  "preference_keys": [
+    {
+      "key": "AimSkill",
+      "accesses": [
+        {
+          "at": "0x243fed0",
+          "api": "boolForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "AimSkill1",
+      "accesses": [
+        {
+          "at": "0x243d448",
+          "api": "setBool:forKey:",
+          "function_start": "0x243d378",
+          "function_labels": []
+        },
+        {
+          "at": "0x243feec",
+          "api": "boolForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "AimSkill2",
+      "accesses": [
+        {
+          "at": "0x243d460",
+          "api": "setBool:forKey:",
+          "function_start": "0x243d378",
+          "function_labels": []
+        },
+        {
+          "at": "0x243ff08",
+          "api": "boolForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "AimSkill3",
+      "accesses": [
+        {
+          "at": "0x243d488",
+          "api": "setBool:forKey:",
+          "function_start": "0x243d378",
+          "function_labels": []
+        },
+        {
+          "at": "0x243ff24",
+          "api": "boolForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "AimType",
+      "accesses": [
+        {
+          "at": "0x243e0ac",
+          "api": "integerForKey:",
+          "function_start": "0x243d564",
+          "function_labels": []
+        },
+        {
+          "at": "0x243f8e4",
+          "api": "objectForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        },
+        {
+          "at": "0x243f91c",
+          "api": "setInteger:forKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        },
+        {
+          "at": "0x243ff40",
+          "api": "integerForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "AutoBangsuong",
+      "accesses": [
+        {
+          "at": "0x243fdc4",
+          "api": "boolForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "AutoBocPha",
+      "accesses": [
+        {
+          "at": "0x243fde0",
+          "api": "boolForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "AutoTrungTri",
+      "accesses": [
+        {
+          "at": "0x243fdfc",
+          "api": "boolForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "ButtonSkinComboIndex",
+      "accesses": [
+        {
+          "at": "0x243fcc8",
+          "api": "integerForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "CameraHeight",
+      "accesses": [
+        {
+          "at": "0x243fd0c",
+          "api": "floatForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "DoLechAim",
+      "accesses": [
+        {
+          "at": "0x243ffbc",
+          "api": "objectForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        },
+        {
+          "at": "0x243ffe4",
+          "api": "floatForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "EnemyHP",
+      "accesses": [
+        {
+          "at": "0x24400c4",
+          "api": "objectForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        },
+        {
+          "at": "0x24400ec",
+          "api": "floatForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "HackMap",
+      "accesses": [
+        {
+          "at": "0x243fc34",
+          "api": "boolForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "HideHacker",
+      "accesses": [
+        {
+          "at": "0x243d844",
+          "api": "boolForKey:",
+          "function_start": "0x243d564",
+          "function_labels": []
+        },
+        {
+          "at": "0x243fc50",
+          "api": "boolForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "KhoangCach",
+      "accesses": [
+        {
+          "at": "0x243ff78",
+          "api": "objectForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        },
+        {
+          "at": "0x243ffa0",
+          "api": "floatForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "KillNotifyComboIndex",
+      "accesses": [
+        {
+          "at": "0x243fc8c",
+          "api": "integerForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "MER.EightHeroes438.Settings",
+      "accesses": [
+        {
+          "at": "0x24d3168",
+          "api": "setObject:forKey:",
+          "function_start": "0x24d2fa0",
+          "function_labels": [
+            "+[MERMenuSettings85 changed:]"
+          ]
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "ModSkin",
+      "accesses": [
+        {
+          "at": "0x243c270",
+          "api": "setBool:forKey:",
+          "function_start": "0x243c0bc",
+          "function_labels": []
+        },
+        {
+          "at": "0x243f948",
+          "api": "objectForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        },
+        {
+          "at": "0x243f9bc",
+          "api": "setBool:forKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        },
+        {
+          "at": "0x243fae4",
+          "api": "boolForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "RavenMenuFPS",
+      "accesses": [
+        {
+          "at": "0x243fd28",
+          "api": "integerForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "TDAimDirectionDefaultApplied",
+      "accesses": [
+        {
+          "at": "0x243f8c0",
+          "api": "boolForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        },
+        {
+          "at": "0x243f934",
+          "api": "setBool:forKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "TDAutoEquipment",
+      "accesses": [
+        {
+          "at": "0x243e0e8",
+          "api": "boolForKey:",
+          "function_start": "0x243d564",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "TDButtonEnabled",
+      "accesses": [
+        {
+          "at": "0x243cfbc",
+          "api": "setBool:forKey:",
+          "function_start": "0x243c0bc",
+          "function_labels": []
+        },
+        {
+          "at": "0x243d4f4",
+          "api": "boolForKey:",
+          "function_start": "0x243d48c",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "TDButtonID",
+      "accesses": [
+        {
+          "at": "0x243d50c",
+          "api": "integerForKey:",
+          "function_start": "0x243d48c",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "TDCheckProfile",
+      "accesses": [
+        {
+          "at": "0x243d6ec",
+          "api": "boolForKey:",
+          "function_start": "0x243d564",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "TDControlDefaultsVersion",
+      "accesses": [
+        {
+          "at": "0x243f82c",
+          "api": "integerForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        },
+        {
+          "at": "0x243f8a4",
+          "api": "setInteger:forKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "TDCooldownStyle",
+      "accesses": [
+        {
+          "at": "0x243d714",
+          "api": "integerForKey:",
+          "function_start": "0x243d564",
+          "function_labels": []
+        },
+        {
+          "at": "0x243d73c",
+          "api": "setInteger:forKey:",
+          "function_start": "0x243d564",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "TDFakeNameEnabled",
+      "accesses": [
+        {
+          "at": "0x243d808",
+          "api": "boolForKey:",
+          "function_start": "0x243d564",
+          "function_labels": []
+        },
+        {
+          "at": "0x243d830",
+          "api": "setBool:forKey:",
+          "function_start": "0x243d564",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "TDFakeNameScope",
+      "accesses": [
+        {
+          "at": "0x243d754",
+          "api": "integerForKey:",
+          "function_start": "0x243d564",
+          "function_labels": []
+        },
+        {
+          "at": "0x243d774",
+          "api": "setInteger:forKey:",
+          "function_start": "0x243d564",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "TDFakeNameText",
+      "accesses": [
+        {
+          "at": "0x243d78c",
+          "api": "stringForKey:",
+          "function_start": "0x243d564",
+          "function_labels": []
+        },
+        {
+          "at": "0x243d7e0",
+          "api": "setObject:forKey:",
+          "function_start": "0x243d564",
+          "function_labels": []
+        },
+        {
+          "at": "0x243ee60",
+          "api": "setObject:forKey:",
+          "function_start": "0x243edc8",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "TDKillEnabled",
+      "accesses": [
+        {
+          "at": "0x243cf80",
+          "api": "setBool:forKey:",
+          "function_start": "0x243c0bc",
+          "function_labels": []
+        },
+        {
+          "at": "0x243d4b8",
+          "api": "boolForKey:",
+          "function_start": "0x243d48c",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "TDKillID",
+      "accesses": [
+        {
+          "at": "0x243d4d4",
+          "api": "integerForKey:",
+          "function_start": "0x243d48c",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "TDMatchAlertTrial",
+      "accesses": [
+        {
+          "at": "0x243d660",
+          "api": "objectForKey:",
+          "function_start": "0x243d564",
+          "function_labels": []
+        },
+        {
+          "at": "0x243d68c",
+          "api": "boolForKey:",
+          "function_start": "0x243d564",
+          "function_labels": []
+        },
+        {
+          "at": "0x243d6bc",
+          "api": "removeObjectForKey:",
+          "function_start": "0x243d564",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "TDMatchInfo",
+      "accesses": [
+        {
+          "at": "0x243d630",
+          "api": "objectForKey:",
+          "function_start": "0x243d564",
+          "function_labels": []
+        },
+        {
+          "at": "0x243d6a4",
+          "api": "setBool:forKey:",
+          "function_start": "0x243d564",
+          "function_labels": []
+        },
+        {
+          "at": "0x243d6d4",
+          "api": "boolForKey:",
+          "function_start": "0x243d564",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "TDMinionEnabled",
+      "accesses": [
+        {
+          "at": "0x243d02c",
+          "api": "setBool:forKey:",
+          "function_start": "0x243c0bc",
+          "function_labels": []
+        },
+        {
+          "at": "0x243d52c",
+          "api": "boolForKey:",
+          "function_start": "0x243d48c",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "TDMinionID",
+      "accesses": [
+        {
+          "at": "0x243d544",
+          "api": "integerForKey:",
+          "function_start": "0x243d48c",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "TDRankEnabled",
+      "accesses": [
+        {
+          "at": "0x243e230",
+          "api": "boolForKey:",
+          "function_start": "0x243d564",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "TDRankIndex",
+      "accesses": [
+        {
+          "at": "0x243e290",
+          "api": "integerForKey:",
+          "function_start": "0x243d564",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "TDStars",
+      "accesses": [
+        {
+          "at": "0x243cef8",
+          "api": "setInteger:forKey:",
+          "function_start": "0x243c0bc",
+          "function_labels": []
+        },
+        {
+          "at": "0x243e2d0",
+          "api": "integerForKey:",
+          "function_start": "0x243d564",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "TDTopEnabled",
+      "accesses": [
+        {
+          "at": "0x243e250",
+          "api": "boolForKey:",
+          "function_start": "0x243d564",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "TDTopIndex",
+      "accesses": [
+        {
+          "at": "0x243e2b0",
+          "api": "integerForKey:",
+          "function_start": "0x243d564",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "TDUnlockButton",
+      "accesses": [
+        {
+          "at": "0x243cfe0",
+          "api": "setBool:forKey:",
+          "function_start": "0x243c0bc",
+          "function_labels": []
+        },
+        {
+          "at": "0x243e270",
+          "api": "boolForKey:",
+          "function_start": "0x243d564",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "TDVip",
+      "accesses": [
+        {
+          "at": "0x243e210",
+          "api": "boolForKey:",
+          "function_start": "0x243d564",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "TDVoiceMode",
+      "accesses": [
+        {
+          "at": "0x243d5b4",
+          "api": "integerForKey:",
+          "function_start": "0x243d564",
+          "function_labels": []
+        },
+        {
+          "at": "0x243d614",
+          "api": "setInteger:forKey:",
+          "function_start": "0x243d564",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "TTALL",
+      "accesses": [
+        {
+          "at": "0x243fe50",
+          "api": "boolForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        },
+        {
+          "at": "0x243febc",
+          "api": "removeObjectForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "TTBosst",
+      "accesses": [
+        {
+          "at": "0x243fe34",
+          "api": "boolForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        },
+        {
+          "at": "0x243fea4",
+          "api": "setBool:forKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "TTBua",
+      "accesses": [
+        {
+          "at": "0x243fe18",
+          "api": "boolForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        },
+        {
+          "at": "0x243fe8c",
+          "api": "setBool:forKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "Unlockskin",
+      "accesses": [
+        {
+          "at": "0x243f970",
+          "api": "boolForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "Unlockskin2",
+      "accesses": [
+        {
+          "at": "0x243f988",
+          "api": "boolForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "Unlockskin3",
+      "accesses": [
+        {
+          "at": "0x243f9a0",
+          "api": "boolForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "checktime",
+      "accesses": [
+        {
+          "at": "0x2440000",
+          "api": "boolForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "doiitem",
+      "accesses": [
+        {
+          "at": "0x2440040",
+          "api": "boolForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "fix3y",
+      "accesses": [
+        {
+          "at": "0x243c328",
+          "api": "setBool:forKey:",
+          "function_start": "0x243c0bc",
+          "function_labels": []
+        },
+        {
+          "at": "0x243d864",
+          "api": "boolForKey:",
+          "function_start": "0x243d564",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "fullslot",
+      "accesses": [
+        {
+          "at": "0x2440020",
+          "api": "boolForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "heroset",
+      "accesses": [
+        {
+          "at": "0x243e0c8",
+          "api": "integerForKey:",
+          "function_start": "0x243d564",
+          "function_labels": []
+        },
+        {
+          "at": "0x243ff5c",
+          "api": "integerForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "itemEnabledStates",
+      "accesses": [
+        {
+          "at": "0x243f520",
+          "api": "setObject:forKey:",
+          "function_start": "0x243f3c8",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "mauphutro",
+      "accesses": [
+        {
+          "at": "0x2440080",
+          "api": "objectForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        },
+        {
+          "at": "0x24400a8",
+          "api": "floatForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "muaitem",
+      "accesses": [
+        {
+          "at": "0x2440060",
+          "api": "boolForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "selectedItemIndices",
+      "accesses": [
+        {
+          "at": "0x243f508",
+          "api": "setObject:forKey:",
+          "function_start": "0x243f3c8",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "key": "showcd",
+      "accesses": [
+        {
+          "at": "0x243fc6c",
+          "api": "boolForKey:",
+          "function_start": "0x243f7e0",
+          "function_labels": []
+        }
+      ],
+      "status": "bounded_argument_trace_candidate"
+    }
+  ],
+  "configuration_helper_calls": [
+    {
+      "at": "0x241ec38",
+      "analyst_function_alias": "configuration_read_number",
+      "key": "TDAimVisible",
+      "function_start": "0x241ebfc",
+      "function_labels": [
+        "-[TDMenuController refreshState]"
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "at": "0x241ec84",
+      "analyst_function_alias": "configuration_read_number",
+      "key": "AimSkill",
+      "function_start": "0x241ebfc",
+      "function_labels": [
+        "-[TDMenuController refreshState]"
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "at": "0x241ee4c",
+      "analyst_function_alias": "configuration_read_number",
+      "key": "RavenMenuFPS",
+      "function_start": "0x241ebfc",
+      "function_labels": [
+        "-[TDMenuController refreshState]"
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "at": "0x241eed8",
+      "analyst_function_alias": "configuration_read_number",
+      "key": "HideHacker",
+      "function_start": "0x241ebfc",
+      "function_labels": [
+        "-[TDMenuController refreshState]"
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "at": "0x241f198",
+      "analyst_function_alias": "configuration_read_number",
+      "key": "HideHacker",
+      "function_start": "0x241f174",
+      "function_labels": [
+        "-[TDMenuController toggleCapture]"
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "at": "0x241f1b4",
+      "analyst_function_alias": "configuration_write_number",
+      "key": "HideHacker",
+      "function_start": "0x241f174",
+      "function_labels": [
+        "-[TDMenuController toggleCapture]"
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "at": "0x241f1d8",
+      "analyst_function_alias": "configuration_read_number",
+      "key": "HideHacker",
+      "function_start": "0x241f174",
+      "function_labels": [
+        "-[TDMenuController toggleCapture]"
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "at": "0x241f4ec",
+      "analyst_function_alias": "configuration_write_number",
+      "key": "TDCooldownStyle",
+      "function_start": "0x241f490",
+      "function_labels": [
+        "-[TDMenuController cooldownStyleChanged:]"
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "at": "0x241f540",
+      "analyst_function_alias": "configuration_write_number",
+      "key": "RavenMenuFPS",
+      "function_start": "0x241f500",
+      "function_labels": [
+        "-[TDMenuController fpsChanged:]"
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "at": "0x2420c20",
+      "analyst_function_alias": "configuration_read_number",
+      "key": "AimSkill",
+      "function_start": "0x2420c04",
+      "function_labels": [
+        "-[TDMenuController toggleAim]"
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "at": "0x2420c38",
+      "analyst_function_alias": "configuration_write_number",
+      "key": "AimSkill",
+      "function_start": "0x2420c04",
+      "function_labels": [
+        "-[TDMenuController toggleAim]"
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "at": "0x2429288",
+      "analyst_function_alias": "configuration_read_number",
+      "key": "TDVoiceMode",
+      "function_start": "0x2428f30",
+      "function_labels": [
+        "-[TDMenuController tableView:didSelectRowAtIndexPath:]"
+      ],
+      "status": "bounded_argument_trace_candidate"
+    },
+    {
+      "at": "0x2429628",
+      "analyst_function_alias": "configuration_write_number",
+      "key": "TDFakeNameScope",
+      "function_start": "0x24295e0",
+      "function_labels": [
+        "-[TDMenuController fakeNameScopeChanged:]"
+      ],
+      "status": "bounded_argument_trace_candidate"
+    }
+  ],
+  "notification_posts": [
+    {
+      "at": "0x2436c58",
+      "name": "TDFeatureStateDidChange",
+      "function_start": "0x2436c14"
+    },
+    {
+      "at": "0x2436dd0",
+      "name": "TDFeatureStateDidChange",
+      "function_start": "0x2436d68"
+    },
+    {
+      "at": "0x243c2bc",
+      "name": "TDFeatureStateDidChange",
+      "function_start": "0x243c0bc"
+    },
+    {
+      "at": "0x243c374",
+      "name": "TDFeatureStateDidChange",
+      "function_start": "0x243c0bc"
+    },
+    {
+      "at": "0x243c4a0",
+      "name": "TDFeatureStateDidChange",
+      "function_start": "0x243c0bc"
+    },
+    {
+      "at": "0x243c5d0",
+      "name": "TDFeatureStateDidChange",
+      "function_start": "0x243c0bc"
+    }
+  ],
+  "control_bindings": [
+    {
+      "label": "Hack Map",
+      "factory_selector": "row:key:frame:",
+      "call_address": "0x2423af4",
+      "page_candidates": [
+        "MAIN"
+      ],
+      "evidence": "code_reference",
+      "argument_path_status": "linear_trace_candidate",
+      "runtime_implementation_verified": false,
+      "setting_key": "HackMap",
+      "control_kind": "toggle_or_action"
+    },
+    {
+      "label": "Thông Tin Trận",
+      "factory_selector": "row:key:frame:",
+      "call_address": "0x2423b2c",
+      "page_candidates": [
+        "MAIN"
+      ],
+      "evidence": "code_reference",
+      "argument_path_status": "linear_trace_candidate",
+      "runtime_implementation_verified": false,
+      "setting_key": "TDMatchInfo",
+      "control_kind": "toggle_or_action"
+    },
+    {
+      "label": "Cam Xa",
+      "factory_selector": "slider:key:min:max:frame:",
+      "call_address": "0x2423b74",
+      "page_candidates": [
+        "MAIN"
+      ],
+      "evidence": "code_reference",
+      "argument_path_status": "linear_trace_candidate",
+      "runtime_implementation_verified": false,
+      "setting_key": "CameraHeight",
+      "control_kind": "slider"
+    },
+    {
+      "label": "Hiện Hồi Chiêu",
+      "factory_selector": "row:key:frame:",
+      "call_address": "0x2423bb0",
+      "page_candidates": [
+        "MAIN"
+      ],
+      "evidence": "code_reference",
+      "argument_path_status": "linear_trace_candidate",
+      "runtime_implementation_verified": false,
+      "setting_key": "showcd",
+      "control_kind": "toggle_or_action"
+    },
+    {
+      "label": "Check Profile",
+      "factory_selector": "row:key:frame:",
+      "call_address": "0x2423f18",
+      "page_candidates": [
+        "MAIN"
+      ],
+      "evidence": "code_reference",
+      "argument_path_status": "linear_trace_candidate",
+      "runtime_implementation_verified": false,
+      "setting_key": "TDCheckProfile",
+      "control_kind": "toggle_or_action"
+    },
+    {
+      "label": "Fake Name",
+      "factory_selector": "row:key:frame:",
+      "call_address": "0x2423f5c",
+      "page_candidates": [
+        "MAIN"
+      ],
+      "evidence": "code_reference",
+      "argument_path_status": "linear_trace_candidate",
+      "runtime_implementation_verified": false,
+      "setting_key": "TDFakeNameEnabled",
+      "control_kind": "toggle_or_action"
+    },
+    {
+      "label": "Bật AIM",
+      "factory_selector": "row:key:frame:",
+      "call_address": "0x2424050",
+      "page_candidates": [
+        "AIMBOT"
+      ],
+      "evidence": "code_reference",
+      "argument_path_status": "linear_trace_candidate",
+      "runtime_implementation_verified": false,
+      "setting_key": "AimSkill",
+      "control_kind": "toggle_or_action"
+    },
+    {
+      "label": "Hiện nút AIM",
+      "factory_selector": "row:key:frame:",
+      "call_address": "0x24240a4",
+      "page_candidates": [
+        "AIMBOT"
+      ],
+      "evidence": "code_reference",
+      "argument_path_status": "linear_trace_candidate",
+      "runtime_implementation_verified": false,
+      "setting_key": "TDAimVisible",
+      "control_kind": "toggle_or_action"
+    },
+    {
+      "label": "Chọn mục tiêu",
+      "factory_selector": "choice:kind:key:frame:",
+      "call_address": "0x24241d4",
+      "page_candidates": [
+        "AIMBOT"
+      ],
+      "evidence": "code_reference",
+      "argument_path_status": "linear_trace_candidate",
+      "runtime_implementation_verified": false,
+      "control_kind": "choice",
+      "setting_key": "AimType",
+      "picker_kind": "aim"
+    },
+    {
+      "label": "Chọn tướng",
+      "factory_selector": "choice:kind:key:frame:",
+      "call_address": "0x2424214",
+      "page_candidates": [
+        "AIMBOT"
+      ],
+      "evidence": "code_reference",
+      "argument_path_status": "linear_trace_candidate",
+      "runtime_implementation_verified": false,
+      "control_kind": "choice",
+      "setting_key": "heroset",
+      "picker_kind": "heroes"
+    },
+    {
+      "label": "Khoảng cách",
+      "factory_selector": "slider:key:min:max:frame:",
+      "call_address": "0x242434c",
+      "page_candidates": [
+        "AIMBOT"
+      ],
+      "evidence": "code_reference",
+      "argument_path_status": "linear_trace_candidate",
+      "runtime_implementation_verified": false,
+      "setting_key": "KhoangCach",
+      "control_kind": "slider"
+    },
+    {
+      "label": "Độ lệch",
+      "factory_selector": "slider:key:min:max:frame:",
+      "call_address": "0x2424390",
+      "page_candidates": [
+        "AIMBOT"
+      ],
+      "evidence": "code_reference",
+      "argument_path_status": "linear_trace_candidate",
+      "runtime_implementation_verified": false,
+      "setting_key": "DoLechAim",
+      "control_kind": "slider"
+    },
+    {
+      "label": "Mod Skin",
+      "factory_selector": "row:key:frame:",
+      "call_address": "0x2424410",
+      "page_candidates": [
+        "MODSKIN"
+      ],
+      "evidence": "code_reference",
+      "argument_path_status": "linear_trace_candidate",
+      "runtime_implementation_verified": false,
+      "setting_key": "ModSkin",
+      "control_kind": "toggle_or_action"
+    },
+    {
+      "label": "Thông Báo Hạ",
+      "factory_selector": "combo:enabled:kind:key:frame:stars:",
+      "call_address": "0x2424830",
+      "page_candidates": [
+        "MODSKIN"
+      ],
+      "evidence": "code_reference",
+      "argument_path_status": "linear_trace_candidate",
+      "runtime_implementation_verified": false,
+      "control_kind": "enable_plus_choice",
+      "enabled_key": "TDKillEnabled",
+      "picker_kind": "kill",
+      "setting_key": "TDKillID"
+    },
+    {
+      "label": "Nút Bấm",
+      "factory_selector": "combo:enabled:kind:key:frame:stars:",
+      "call_address": "0x2424880",
+      "page_candidates": [
+        "MODSKIN"
+      ],
+      "evidence": "code_reference",
+      "argument_path_status": "linear_trace_candidate",
+      "runtime_implementation_verified": false,
+      "control_kind": "enable_plus_choice",
+      "enabled_key": "TDButtonEnabled",
+      "picker_kind": "buttons",
+      "setting_key": "TDButtonID"
+    },
+    {
+      "label": "Mod Lính",
+      "factory_selector": "combo:enabled:kind:key:frame:stars:",
+      "call_address": "0x24248d0",
+      "page_candidates": [
+        "MODSKIN"
+      ],
+      "evidence": "code_reference",
+      "argument_path_status": "linear_trace_candidate",
+      "runtime_implementation_verified": false,
+      "control_kind": "enable_plus_choice",
+      "enabled_key": "TDMinionEnabled",
+      "picker_kind": "minions",
+      "setting_key": "TDMinionID"
+    },
+    {
+      "label": "Mod VIP 10",
+      "factory_selector": "row:key:frame:",
+      "call_address": "0x2424900",
+      "page_candidates": [
+        "MODSKIN"
+      ],
+      "evidence": "code_reference",
+      "argument_path_status": "linear_trace_candidate",
+      "runtime_implementation_verified": false,
+      "setting_key": "TDVip",
+      "control_kind": "toggle_or_action"
+    },
+    {
+      "label": "Mod Rank",
+      "factory_selector": "combo:enabled:kind:key:frame:stars:",
+      "call_address": "0x2424958",
+      "page_candidates": [
+        "MODSKIN"
+      ],
+      "evidence": "code_reference",
+      "argument_path_status": "linear_trace_candidate",
+      "runtime_implementation_verified": false,
+      "control_kind": "enable_plus_choice",
+      "enabled_key": "TDRankEnabled",
+      "picker_kind": "ranks",
+      "setting_key": "TDRankIndex"
+    },
+    {
+      "label": "Top Hero",
+      "factory_selector": "combo:enabled:kind:key:frame:stars:",
+      "call_address": "0x24249a8",
+      "page_candidates": [
+        "MODSKIN"
+      ],
+      "evidence": "code_reference",
+      "argument_path_status": "linear_trace_candidate",
+      "runtime_implementation_verified": false,
+      "control_kind": "enable_plus_choice",
+      "enabled_key": "TDTopEnabled",
+      "picker_kind": "top",
+      "setting_key": "TDTopIndex"
+    },
+    {
+      "label": "Mod File",
+      "factory_selector": "row:key:frame:",
+      "call_address": "0x24249f4",
+      "page_candidates": [
+        "MODSKIN"
+      ],
+      "evidence": "code_reference",
+      "argument_path_status": "linear_trace_candidate",
+      "runtime_implementation_verified": false,
+      "setting_key": null,
+      "control_kind": "toggle_or_action"
+    },
+    {
+      "label": "Xóa Mod File",
+      "factory_selector": "row:key:frame:",
+      "call_address": "0x2424b98",
+      "page_candidates": [
+        "MODSKIN"
+      ],
+      "evidence": "code_reference",
+      "argument_path_status": "linear_trace_candidate",
+      "runtime_implementation_verified": false,
+      "setting_key": null,
+      "control_kind": "toggle_or_action"
+    },
+    {
+      "label": "Mod Sảnh",
+      "factory_selector": "row:key:frame:",
+      "call_address": "0x2424c8c",
+      "page_candidates": [
+        "MODSKIN"
+      ],
+      "evidence": "code_reference",
+      "argument_path_status": "linear_trace_candidate",
+      "runtime_implementation_verified": false,
+      "setting_key": null,
+      "control_kind": "toggle_or_action"
+    },
+    {
+      "label": "Auto Trừng Trị",
+      "factory_selector": "row:key:frame:",
+      "call_address": "0x2424e78",
+      "page_candidates": [
+        "AUTO"
+      ],
+      "evidence": "code_reference",
+      "argument_path_status": "linear_trace_candidate",
+      "runtime_implementation_verified": false,
+      "setting_key": "AutoTrungTri",
+      "control_kind": "toggle_or_action"
+    },
+    {
+      "label": "Auto Bộc Phá",
+      "factory_selector": "autoSlider:enabled:caption:key:frame:",
+      "call_address": "0x2425170",
+      "page_candidates": [
+        "AUTO"
+      ],
+      "evidence": "code_reference",
+      "argument_path_status": "linear_trace_candidate",
+      "runtime_implementation_verified": false,
+      "control_kind": "enable_plus_slider",
+      "enabled_key": "AutoBocPha",
+      "caption": "Máu địch",
+      "setting_key": "EnemyHP"
+    },
+    {
+      "label": "Auto Băng Sương",
+      "factory_selector": "autoSlider:enabled:caption:key:frame:",
+      "call_address": "0x24251b0",
+      "page_candidates": [
+        "AUTO"
+      ],
+      "evidence": "code_reference",
+      "argument_path_status": "linear_trace_candidate",
+      "runtime_implementation_verified": false,
+      "control_kind": "enable_plus_slider",
+      "enabled_key": "AutoBangsuong",
+      "caption": "Máu bản thân",
+      "setting_key": "mauphutro"
+    },
+    {
+      "label": "Auto đổi đồ",
+      "factory_selector": "row:key:frame:",
+      "call_address": "0x24251e4",
+      "page_candidates": [
+        "AUTO"
+      ],
+      "evidence": "code_reference",
+      "argument_path_status": "linear_trace_candidate",
+      "runtime_implementation_verified": false,
+      "setting_key": "TDAutoEquipment",
+      "control_kind": "toggle_or_action"
+    },
+    {
+      "label": "Đổi giọng mic",
+      "factory_selector": "choice:kind:key:frame:",
+      "call_address": "0x2426584",
+      "page_candidates": [
+        "MAIN"
+      ],
+      "evidence": "code_reference",
+      "argument_path_status": "linear_trace_candidate",
+      "runtime_implementation_verified": false,
+      "control_kind": "choice",
+      "setting_key": "TDVoiceMode",
+      "picker_kind": "voice"
+    }
+  ],
+  "named_configuration_helpers": {
+    "0x243bb90": "configuration_read_number (analyst alias)",
+    "0x243c0bc": "configuration_write_number (analyst alias)",
+    "0x243d564": "configuration_load_state (analyst alias)",
+    "0x243f7e0": "configuration_bootstrap (analyst alias)"
+  },
+  "limits": [
+    "Literal-key candidate list is not exhaustive; dynamic or computed keys are not resolved.",
+    "No unverified default, slider bound, or gameplay effect is asserted.",
+    "Preference API names alone do not establish NSUserDefaults; only traced receiver matches retained.",
+    "Control construction proves UI wiring candidates, not the implementation of game-affecting features.",
+    "Migration-related keys may be legacy settings rather than active visible rows."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "tab_count": 5,
+  "tab_names": [
+    "MAIN",
+    "AIMBOT",
+    "MODSKIN",
+    "AUTO",
+    "MACRO"
+  ],
+  "native_controller_method_count": 153,
+  "selected_custom_class_count": 17,
+  "selected_custom_method_count": 413,
+  "bounded_ui_method_scans": 54,
+  "menu_related_strings": 254,
+  "literal_preference_key_candidates": 59,
+  "control_factory_binding_candidates": 27,
+  "runtime_validation": {
+    "user_reported_usable": true,
+    "independently_tested_each_feature_on_ios": false
+  },
+  "limits": [
+    "Counts include getters/setters, labels, notes and keys; they are not counts of independently working gameplay features.",
+    "Dynamic catalog/macro entries and indirect consumers may not be fully resolved."
+  ]
+}

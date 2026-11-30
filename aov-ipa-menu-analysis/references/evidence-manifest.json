@@ -1,0 +1,1484 @@
+{
+  "schema_version": 1,
+  "skill_name": "aov-ipa-menu-analysis",
+  "created_date_utc": "2026-11-30",
+  "primary_source": {
+    "ipa_sha256": "66c727379a5f44e9f437ec57e35fcc53b6c2d6d0964da491c22fe2f033a2d9ac",
+    "member": "Payload/kgvn.app/Frameworks/AWSCognito.framework/AWSCognito",
+    "binary_sha256": "d318cade6e4aaf80444d94de0e28648a656631aa04d92a84433dfd42c5a96ca2",
+    "architecture": "arm64",
+    "reference_address_kind": "unslid_vm_address"
+  },
+  "known_related_test_artifact": {
+    "ipa_sha256": "b0387a7a942e9c970aeb7717c65fc7eaf252d02fdbdce3cbb0fded7ac08bf6bb",
+    "binary_sha256": "e135d0750e83442a0c4248935c24dfa78a7d94c2741399c7ab30406e5538c851",
+    "relation": "Earlier experimental startup-continuation variant; user reported usable. No feature-by-feature independent iOS verification."
+  },
+  "hash_scope_note": "Changing bundle metadata, signing, or binary content can change hashes. Re-identify methods and references before reusing historical addresses.",
+  "redaction": "Evidence copies omit sample API-token values and external URLs. Upload-administration data is excluded.",
+  "files_except_this_manifest": {
+    "README-vi.txt": {
+      "bytes": 1473,
+      "sha256": "911a3149d8f7b409847a89091d9725d9cc414fba5a94a88d71dc476b200f4433"
+    },
+    "SKILL.md": {
+      "bytes": 30765,
+      "sha256": "dd412bb46abd0c97b38a1cec6cfe405df8dc2180e33bc54cb60f19cee557c90b"
+    },
+    "references/IPA-components-vi.txt": {
+      "bytes": 28973,
+      "sha256": "79e0a8ddacea29bfad7014f730b375499c0a1de40e57daaea7969d347a939728"
+    },
+    "references/coverage.json": {
+      "bytes": 727,
+      "sha256": "2b9f2481c5ff6c2813990374ca27db41e1c2e43909451b193f801cde9d63f628"
+    },
+    "references/menu-catalog.json": {
+      "bytes": 340665,
+      "sha256": "c7d460af6c9a73c2b2e2b3cd3a20eae10602aa6083d0c30d537fb6e027dff26a"
+    },
+    "references/menu-guide-vi.md": {
+      "bytes": 12680,
+      "sha256": "7ba8018eb7af60096a9b98d7a81a6708669e0d3e52196a8f58e54af169339762"
+    },
+    "references/menu-state.json": {
+      "bytes": 39252,
+      "sha256": "0a220c4413f276484a7f752a5e33d08e7f16b1841eae0fb2aa40089f77b4906d"
+    },
+    "references/menu-structure.json": {
+      "bytes": 1235455,
+      "sha256": "366429bb9536e6700323bddfaee4176103feeaa03577f16017c0926fa5120c2d"
+    },
+    "references/package-validation.json": {
+      "bytes": 460,
+      "sha256": "1cec4b001bc0ffe91e3c3621afe7ec3479c63a0f88a26a7915c4ee2aa14158bb"
+    },
+    "references/startup-and-testing.md": {
+      "bytes": 3186,
+      "sha256": "16b8b1c52a13cdfe006deaa80db65a11c3f46c389fbc45f20bb5c625f8b2af4f"
+    },
+    "scripts/inspect_ipa_menu.py": {
+      "bytes": 23243,
+      "sha256": "36aacc785910df3a014195b4ebdcc79ecd2f0e465c2f9b1deeeec002bb09b3da"
+    }
+  },
+  "additional_sources": [
+    {
+      "sample_id": "aov-20261130-A",
+      "verified_date": "2026-11-30",
+      "ipa_sha256": "06a3aa107a6ad81ad28d266f3c256797c2f877fafea05808ab99d22ae5ee998d",
+      "source_names": [
+        "389164e3-5210-454c-8764-4fdd02b3f652.ipa",
+        "389164e3-5210-454c-8764-4fdd02b3f652 (1).ipa"
+      ],
+      "app_metadata": {
+        "CFBundleName": "Aov",
+        "CFBundleIdentifier": "com.tumadam.aovx",
+        "CFBundleExecutable": "kgvn",
+        "CFBundleShortVersionString": "5.4",
+        "CFBundleVersion": "1.64.1.1789525",
+        "MinimumOSVersion": "10.0",
+        "root": "Payload/kgvn.app"
+      },
+      "app_file_count_excluding_directories": 418,
+      "zip_crc_status": "passed",
+      "components": [
+        {
+          "member": "Payload/kgvn.app/Frameworks/AWSCognito.framework/AWSCognito",
+          "bytes": 41919040,
+          "binary_sha256": "ace51eb29b4ebd4aba751cc2c39c19f55e23c72e44654a6d7690cdf0d76b611e"
+        }
+      ],
+      "resource_7z": {
+        "file_count": 3208,
+        "directory_count": 261,
+        "test_exit_code": 2
+      },
+      "resource_7z_codec_reported": "22",
+      "resource_7z_content_status": "unsupported_method",
+      "il2cpp_metadata_status": "nonstandard_header_not_decoded",
+      "runtime_verification": "not_tested_on_ios",
+      "historical_menu_catalog_applies": false
+    },
+    {
+      "sample_id": "aov-20261130-B",
+      "verified_date": "2026-11-30",
+      "ipa_sha256": "5c311bf27320e7b7b016d00b359e897bcd15342ea8afdee691d32601f01bdc82",
+      "source_names": [
+        "74901f8a-c448-4cd4-b2ee-c237275dd933.ipa"
+      ],
+      "app_metadata": {
+        "CFBundleName": "Aov",
+        "CFBundleIdentifier": "com.tumadam.aovx",
+        "CFBundleExecutable": "kgvn",
+        "CFBundleShortVersionString": "1.64.11768577",
+        "CFBundleVersion": "1.64.1.1768577",
+        "MinimumOSVersion": "10.0",
+        "root": "Payload/kgvn.app"
+      },
+      "app_file_count_excluding_directories": 566,
+      "zip_crc_status": "passed",
+      "components": [
+        {
+          "member": "Payload/kgvn.app/Frameworks/AWSCognito.framework/AWSCognito",
+          "bytes": 466560,
+          "binary_sha256": "1fc5c51ebe918d51db5bba5409c6b97ff4cb77bc3dc3f69e08f1dca836aa97e2"
+        },
+        {
+          "member": "Payload/kgvn.app/Frameworks/AWSS3.framework/AWSS3",
+          "bytes": 75907744,
+          "binary_sha256": "eaf3320a922ba693b3630c6398ffc8101b4634a4a35acb3106052170b51a5fae"
+        }
+      ],
+      "resource_7z": {
+        "file_count": 3206,
+        "directory_count": 260,
+        "test_exit_code": 2
+      },
+      "resource_7z_codec_reported": "22",
+      "resource_7z_content_status": "unsupported_method",
+      "il2cpp_metadata_status": "nonstandard_header_not_decoded",
+      "runtime_verification": "not_tested_on_ios",
+      "historical_menu_catalog_applies": false
+    }
+  ],
+  "last_skill_update_date": "2026-11-30",
+  "separation_and_auth_review": {
+    "review_date": "2026-11-30",
+    "scope": "Unmodified analysis copies, Objective-C class/category metadata, selected symbol names, load commands, bounded static selector references and arm64 section hashes. No app execution or service interaction.",
+    "framework_binary_copies_verified": [
+      {
+        "sample": "A",
+        "source_member": "Payload/kgvn.app/Frameworks/AWSCognito.framework/AWSCognito",
+        "bytes": 41919040,
+        "binary_sha256": "ace51eb29b4ebd4aba751cc2c39c19f55e23c72e44654a6d7690cdf0d76b611e"
+      },
+      {
+        "sample": "A",
+        "source_member": "Payload/kgvn.app/Frameworks/Utilitypen.framework/Utilitypen",
+        "bytes": 1336176,
+        "binary_sha256": "31e0c64f54c723b6b81b31e382d3a59020bf95d1d08fe33b9ffa9ebeb3364b3a"
+      },
+      {
+        "sample": "B",
+        "source_member": "Payload/kgvn.app/Frameworks/AWSS3.framework/AWSS3",
+        "bytes": 75907744,
+        "binary_sha256": "eaf3320a922ba693b3630c6398ffc8101b4634a4a35acb3106052170b51a5fae"
+      },
+      {
+        "sample": "B",
+        "source_member": "Payload/kgvn.app/Frameworks/Service1zyuy.framework/Service1zyuy",
+        "bytes": 1336176,
+        "binary_sha256": "946c736d175932e97b6a75e13c7ec2f6ba9c67409b3f0a5bbc15a1f15e26cf3e"
+      },
+      {
+        "sample": "B",
+        "source_member": "Payload/kgvn.app/Frameworks/Supportqvm.framework/Supportqvm",
+        "bytes": 1336176,
+        "binary_sha256": "f6e5587cb0d8b45dec561550e737ebb6cb4d3fdc4acdfbe03d42a37a407f0a4b"
+      }
+    ],
+    "packaged_snapshot": {
+      "source_member": "Payload/kgvn.app/AoVCheat.zip",
+      "sha256": "43d3c5e326ccaa43f7f083c0cd310b36f9e54929fa4a2b90820c2e4786ca5a94",
+      "bytes": 209615239,
+      "publisher_provenance_verified": false
+    },
+    "extension_linkage": [
+      {
+        "sample": "A",
+        "from_member": "Payload/kgvn.app/kgvn",
+        "dependency": "@executable_path/Frameworks/Utilitypen.framework/Utilitypen",
+        "load_command": "LC_LOAD_DYLIB"
+      },
+      {
+        "sample": "A",
+        "from_member": "Payload/kgvn.app/Frameworks/UnityFramework.framework/UnityFramework",
+        "dependency": "@rpath/AWSS3.framework/AWSS3",
+        "load_command": "LC_LOAD_DYLIB"
+      },
+      {
+        "sample": "A",
+        "from_member": "Payload/kgvn.app/Frameworks/UnityFramework.framework/UnityFramework",
+        "dependency": "@rpath/AWSCognito.framework/AWSCognito",
+        "load_command": "LC_LOAD_DYLIB"
+      },
+      {
+        "sample": "A",
+        "from_member": "Payload/kgvn.app/Frameworks/UnityFramework.framework/UnityFramework",
+        "dependency": "@executable_path/Frameworks/Utilitypen.framework/Utilitypen",
+        "load_command": "LC_LOAD_DYLIB"
+      },
+      {
+        "sample": "B",
+        "from_member": "Payload/kgvn.app/kgvn",
+        "dependency": "@executable_path/Frameworks/Service1zyuy.framework/Service1zyuy",
+        "load_command": "LC_LOAD_DYLIB"
+      },
+      {
+        "sample": "B",
+        "from_member": "Payload/kgvn.app/kgvn",
+        "dependency": "@executable_path/Frameworks/Supportqvm.framework/Supportqvm",
+        "load_command": "LC_LOAD_DYLIB"
+      },
+      {
+        "sample": "B",
+        "from_member": "Payload/kgvn.app/Frameworks/UnityFramework.framework/UnityFramework",
+        "dependency": "@rpath/AWSS3.framework/AWSS3",
+        "load_command": "LC_LOAD_DYLIB"
+      },
+      {
+        "sample": "B",
+        "from_member": "Payload/kgvn.app/Frameworks/UnityFramework.framework/UnityFramework",
+        "dependency": "@rpath/AWSCognito.framework/AWSCognito",
+        "load_command": "LC_LOAD_DYLIB"
+      },
+      {
+        "sample": "B",
+        "from_member": "Payload/kgvn.app/Frameworks/UnityFramework.framework/UnityFramework",
+        "dependency": "@executable_path/Frameworks/Service1zyuy.framework/Service1zyuy",
+        "load_command": "LC_LOAD_DYLIB"
+      },
+      {
+        "sample": "B",
+        "from_member": "Payload/kgvn.app/Frameworks/UnityFramework.framework/UnityFramework",
+        "dependency": "@executable_path/Frameworks/Supportqvm.framework/Supportqvm",
+        "load_command": "LC_LOAD_DYLIB"
+      }
+    ],
+    "ui_static_references": [
+      {
+        "sample": "A",
+        "framework": "AWSCognito",
+        "results": [
+          {
+            "class": "ASRealtimeSocket",
+            "method": "openConnection",
+            "status": "static_selector_references_only",
+            "bytes_until_next_function_start": 75204,
+            "decoded_instructions": 18801,
+            "selector_references": [
+              "cancelRetryTimer",
+              "enumerateKeysAndObjectsUsingBlock:",
+              "handshakeURL",
+              "invalidateCurrentTask",
+              "notifyStatus:reason:",
+              "receiveNextForGeneration:",
+              "requestWithURL:",
+              "resume",
+              "webSocketTaskWithRequest:"
+            ],
+            "note": "Conservative basic-block register tracking. A reference does not prove runtime execution, call order, or a validation decision.",
+            "implementation": {
+              "unslid_vm_address": "0x1129ca0",
+              "file_offset": "0x1129ca0"
+            }
+          },
+          {
+            "class": "ASRealtimeSocket",
+            "method": "handshakeURL",
+            "status": "static_selector_references_only",
+            "bytes_until_next_function_start": 64260,
+            "decoded_instructions": 16065,
+            "selector_references": [
+              "URL",
+              "addObject:",
+              "array",
+              "componentsWithURL:resolvingAgainstBaseURL:",
+              "enumerateKeysAndObjectsUsingBlock:",
+              "hasSuffix:",
+              "isEqualToString:",
+              "length",
+              "lowercaseString",
+              "path",
+              "queryItemWithName:value:",
+              "scheme",
+              "setPath:",
+              "setQueryItems:",
+              "setScheme:",
+              "stringByAppendingString:",
+              "substringToIndex:"
+            ],
+            "note": "Conservative basic-block register tracking. A reference does not prove runtime execution, call order, or a validation decision.",
+            "implementation": {
+              "unslid_vm_address": "0x113e1ec",
+              "file_offset": "0x113e1ec"
+            }
+          },
+          {
+            "class": "ASRealtimeSocket",
+            "method": "handleEventFrame:",
+            "status": "static_selector_references_only",
+            "bytes_until_next_function_start": 138788,
+            "decoded_instructions": 34697,
+            "selector_references": [
+              "class",
+              "count",
+              "firstObject",
+              "isKindOfClass:",
+              "jsonObjectFrom:",
+              "objectForKeyedSubscript:",
+              "rangeOfString:",
+              "subarrayWithRange:",
+              "substringFromIndex:"
+            ],
+            "note": "Conservative basic-block register tracking. A reference does not prove runtime execution, call order, or a validation decision.",
+            "implementation": {
+              "unslid_vm_address": "0x11b0110",
+              "file_offset": "0x11b0110"
+            }
+          },
+          {
+            "class": "ASStatusView",
+            "method": "submitButtonTapped",
+            "status": "static_selector_references_only",
+            "bytes_until_next_function_start": 19880,
+            "decoded_instructions": 4970,
+            "selector_references": [
+              "keyTextField",
+              "onLoginSubmit",
+              "stringByTrimmingCharactersInSet:",
+              "text",
+              "whitespaceAndNewlineCharacterSet"
+            ],
+            "note": "Conservative basic-block register tracking. A reference does not prove runtime execution, call order, or a validation decision.",
+            "implementation": {
+              "unslid_vm_address": "0x1351ee8",
+              "file_offset": "0x1351ee8"
+            }
+          },
+          {
+            "class": "ASStatusView",
+            "method": "pasteButtonTapped",
+            "status": "static_selector_references_only",
+            "bytes_until_next_function_start": 24408,
+            "decoded_instructions": 6102,
+            "selector_references": [
+              "errorLabel",
+              "generalPasteboard",
+              "keyTextField",
+              "setHidden:",
+              "setText:",
+              "string"
+            ],
+            "note": "Conservative basic-block register tracking. A reference does not prove runtime execution, call order, or a validation decision.",
+            "implementation": {
+              "unslid_vm_address": "0x1356c90",
+              "file_offset": "0x1356c90"
+            }
+          },
+          {
+            "class": "ASStatusView",
+            "method": "showExpiredForm",
+            "status": "static_selector_references_only",
+            "bytes_until_next_function_start": 9088,
+            "decoded_instructions": 2272,
+            "selector_references": [
+              "expiredFormView",
+              "loginFormView",
+              "messageLabel",
+              "setHidden:",
+              "spinner",
+              "statusIconView"
+            ],
+            "note": "Conservative basic-block register tracking. A reference does not prove runtime execution, call order, or a validation decision.",
+            "implementation": {
+              "unslid_vm_address": "0x137a554",
+              "file_offset": "0x137a554"
+            }
+          },
+          {
+            "class": "ASStatusView",
+            "method": "countdownTimerFired",
+            "status": "static_selector_references_only",
+            "bytes_until_next_function_start": 11352,
+            "decoded_instructions": 2838,
+            "selector_references": [
+              "cancelCountdownTimer",
+              "countdownValue",
+              "setCountdownValue:",
+              "updateCountdownLabel"
+            ],
+            "note": "Conservative basic-block register tracking. A reference does not prove runtime execution, call order, or a validation decision.",
+            "implementation": {
+              "unslid_vm_address": "0x13edd44",
+              "file_offset": "0x13edd44"
+            }
+          }
+        ],
+        "binary_sha256": "ace51eb29b4ebd4aba751cc2c39c19f55e23c72e44654a6d7690cdf0d76b611e"
+      },
+      {
+        "sample": "B",
+        "framework": "AWSS3",
+        "results": [
+          {
+            "class": "ASSecureChannel",
+            "method": "sealRequest:",
+            "status": "size_limit",
+            "bytes_until_next_function_start": 297136,
+            "implementation": {
+              "unslid_vm_address": "0x10d018",
+              "file_offset": "0x10d018"
+            }
+          },
+          {
+            "class": "ASSecureChannel",
+            "method": "openResponse:respKey:clientNonce:",
+            "status": "static_selector_references_only",
+            "bytes_until_next_function_start": 89932,
+            "decoded_instructions": 22483,
+            "selector_references": [
+              "appendData:",
+              "bytes",
+              "dataWithData:",
+              "initWithBase64EncodedData:options:",
+              "length",
+              "subdataWithRange:"
+            ],
+            "note": "Conservative basic-block register tracking. A reference does not prove runtime execution, call order, or a validation decision.",
+            "implementation": {
+              "unslid_vm_address": "0x1862dc",
+              "file_offset": "0x1862dc"
+            }
+          },
+          {
+            "class": "ASRealtimeSocket",
+            "method": "openConnection",
+            "status": "static_selector_references_only",
+            "bytes_until_next_function_start": 68064,
+            "decoded_instructions": 17016,
+            "selector_references": [
+              "cancelRetryTimer",
+              "enumerateKeysAndObjectsUsingBlock:",
+              "handshakeURL",
+              "invalidateCurrentTask",
+              "notifyStatus:reason:",
+              "receiveNextForGeneration:",
+              "requestWithURL:",
+              "resume",
+              "webSocketTaskWithRequest:"
+            ],
+            "note": "Conservative basic-block register tracking. A reference does not prove runtime execution, call order, or a validation decision.",
+            "implementation": {
+              "unslid_vm_address": "0x15bfeac",
+              "file_offset": "0x15bfeac"
+            }
+          },
+          {
+            "class": "ASRealtimeSocket",
+            "method": "handshakeURL",
+            "status": "static_selector_references_only",
+            "bytes_until_next_function_start": 68992,
+            "decoded_instructions": 17248,
+            "selector_references": [
+              "URL",
+              "addObject:",
+              "array",
+              "componentsWithURL:resolvingAgainstBaseURL:",
+              "enumerateKeysAndObjectsUsingBlock:",
+              "hasSuffix:",
+              "isEqualToString:",
+              "length",
+              "lowercaseString",
+              "path",
+              "queryItemWithName:value:",
+              "scheme",
+              "setPath:",
+              "setQueryItems:",
+              "setScheme:",
+              "stringByAppendingString:",
+              "substringToIndex:"
+            ],
+            "note": "Conservative basic-block register tracking. A reference does not prove runtime execution, call order, or a validation decision.",
+            "implementation": {
+              "unslid_vm_address": "0x15d28f4",
+              "file_offset": "0x15d28f4"
+            }
+          },
+          {
+            "class": "ASRealtimeSocket",
+            "method": "handleEventFrame:",
+            "status": "static_selector_references_only",
+            "bytes_until_next_function_start": 128980,
+            "decoded_instructions": 32245,
+            "selector_references": [
+              "class",
+              "count",
+              "firstObject",
+              "isKindOfClass:",
+              "jsonObjectFrom:",
+              "objectForKeyedSubscript:",
+              "rangeOfString:",
+              "subarrayWithRange:",
+              "substringFromIndex:"
+            ],
+            "note": "Conservative basic-block register tracking. A reference does not prove runtime execution, call order, or a validation decision.",
+            "implementation": {
+              "unslid_vm_address": "0x1656a10",
+              "file_offset": "0x1656a10"
+            }
+          },
+          {
+            "class": "ASStatusView",
+            "method": "submitButtonTapped",
+            "status": "static_selector_references_only",
+            "bytes_until_next_function_start": 21976,
+            "decoded_instructions": 5494,
+            "selector_references": [
+              "keyTextField",
+              "onLoginSubmit",
+              "stringByTrimmingCharactersInSet:",
+              "text",
+              "whitespaceAndNewlineCharacterSet"
+            ],
+            "note": "Conservative basic-block register tracking. A reference does not prove runtime execution, call order, or a validation decision.",
+            "implementation": {
+              "unslid_vm_address": "0x1d68574",
+              "file_offset": "0x1d68574"
+            }
+          },
+          {
+            "class": "ASStatusView",
+            "method": "pasteButtonTapped",
+            "status": "static_selector_references_only",
+            "bytes_until_next_function_start": 23952,
+            "decoded_instructions": 5988,
+            "selector_references": [
+              "errorLabel",
+              "generalPasteboard",
+              "keyTextField",
+              "setHidden:",
+              "setText:",
+              "string"
+            ],
+            "note": "Conservative basic-block register tracking. A reference does not prove runtime execution, call order, or a validation decision.",
+            "implementation": {
+              "unslid_vm_address": "0x1d6db4c",
+              "file_offset": "0x1d6db4c"
+            }
+          },
+          {
+            "class": "ASStatusView",
+            "method": "showExpiredForm",
+            "status": "static_selector_references_only",
+            "bytes_until_next_function_start": 9844,
+            "decoded_instructions": 2461,
+            "selector_references": [
+              "expiredFormView",
+              "loginFormView",
+              "messageLabel",
+              "setHidden:",
+              "spinner",
+              "statusIconView"
+            ],
+            "note": "Conservative basic-block register tracking. A reference does not prove runtime execution, call order, or a validation decision.",
+            "implementation": {
+              "unslid_vm_address": "0x1d90e94",
+              "file_offset": "0x1d90e94"
+            }
+          },
+          {
+            "class": "ASStatusView",
+            "method": "countdownTimerFired",
+            "status": "static_selector_references_only",
+            "bytes_until_next_function_start": 20312,
+            "decoded_instructions": 5078,
+            "selector_references": [
+              "cancelCountdownTimer",
+              "countdownValue",
+              "exitAfterFlushWithStatus:",
+              "setCountdownValue:",
+              "sharedManager",
+              "updateCountdownLabel"
+            ],
+            "note": "Conservative basic-block register tracking. A reference does not prove runtime execution, call order, or a validation decision.",
+            "implementation": {
+              "unslid_vm_address": "0x1e03ea0",
+              "file_offset": "0x1e03ea0"
+            }
+          }
+        ],
+        "binary_sha256": "eaf3320a922ba693b3630c6398ffc8101b4634a4a35acb3106052170b51a5fae"
+      }
+    ],
+    "objc_category_metadata": [
+      {
+        "sample": "A",
+        "framework": "AWSCognito",
+        "categories": [
+          {
+            "category": "AESCrypt",
+            "instance_methods": [
+              "HMACWithAlgorithm:",
+              "HMACWithAlgorithm:key:",
+              "_runCryptor:result:",
+              "dataEncryptedUsingAlgorithm:key:error:",
+              "dataEncryptedUsingAlgorithm:key:options:error:",
+              "dataEncryptedUsingAlgorithm:key:initializationVector:options:error:",
+              "decryptedDataUsingAlgorithm:key:error:",
+              "decryptedDataUsingAlgorithm:key:options:error:",
+              "decryptedDataUsingAlgorithm:key:initializationVector:options:error:",
+              "AES256EncryptedDataUsingKey:error:",
+              "decryptedAES256DataUsingKey:error:",
+              "DESEncryptedDataUsingKey:error:",
+              "decryptedDESDataUsingKey:error:",
+              "CASTEncryptedDataUsingKey:error:",
+              "decryptedCASTDataUsingKey:error:",
+              "MD2Sum",
+              "MD4Sum",
+              "MD5Sum",
+              "SHA1Hash",
+              "SHA224Hash",
+              "SHA256Hash",
+              "SHA384Hash",
+              "SHA512Hash",
+              "base64EncodedString",
+              "base64EncodedStringWithSeparateLines:",
+              "AES256EncryptWithKey:",
+              "AES256DecryptWithKey:",
+              "initWithBase64EncodedString:",
+              "base64Encoding",
+              "base64EncodingWithLineLength:",
+              "hasPrefixBytes:length:",
+              "hasSuffixBytes:length:"
+            ],
+            "class_methods": [
+              "dataFromBase64String:",
+              "dataWithBase64EncodedString:"
+            ],
+            "target_class_resolved": false
+          },
+          {
+            "category": "AESCrypt",
+            "instance_methods": [
+              "AES256EncryptWithKey:",
+              "AES256DecryptWithKey:"
+            ],
+            "class_methods": [],
+            "target_class_resolved": false
+          },
+          {
+            "category": "YDScreenShot",
+            "instance_methods": [
+              "screenshot",
+              "screenshotWithRect:"
+            ],
+            "class_methods": [
+              "createSnapshot"
+            ],
+            "target_class_resolved": false
+          },
+          {
+            "category": "ASTime",
+            "instance_methods": [],
+            "class_methods": [
+              "networkTime",
+              "getTimeFromNTPServer:",
+              "localTimeFromISO:"
+            ],
+            "target_class_resolved": false
+          },
+          {
+            "category": "VKKeychainIDFV",
+            "instance_methods": [
+              "VKKeychainIDFV",
+              "VKKeychainUDID",
+              "removeVKKeychainIDFV",
+              "VKsaveIdfvToKeyChain:",
+              "VKsaveUdidToKeyChain:",
+              "VKgetIdfvFromKeyChain",
+              "VKgetUdidFromKeyChain",
+              "VKgetKeychainQuery:",
+              "VKsave:data:",
+              "load:",
+              "VKdelete:"
+            ],
+            "class_methods": [
+              "VKKeychainIDFV",
+              "VKKeychainUDID",
+              "removeVKKeychainIDFV",
+              "VKsaveUdidToKeyChain:"
+            ],
+            "target_class_resolved": false
+          },
+          {
+            "category": "CommonCryptoErrorDomain",
+            "instance_methods": [],
+            "class_methods": [
+              "errorWithCCCryptorStatus:"
+            ],
+            "target_class_resolved": false
+          }
+        ]
+      },
+      {
+        "sample": "B",
+        "framework": "AWSS3",
+        "categories": [
+          {
+            "category": "AESCrypt",
+            "instance_methods": [
+              "HMACWithAlgorithm:",
+              "HMACWithAlgorithm:key:",
+              "_runCryptor:result:",
+              "dataEncryptedUsingAlgorithm:key:error:",
+              "dataEncryptedUsingAlgorithm:key:options:error:",
+              "dataEncryptedUsingAlgorithm:key:initializationVector:options:error:",
+              "decryptedDataUsingAlgorithm:key:error:",
+              "decryptedDataUsingAlgorithm:key:options:error:",
+              "decryptedDataUsingAlgorithm:key:initializationVector:options:error:",
+              "AES256EncryptedDataUsingKey:error:",
+              "decryptedAES256DataUsingKey:error:",
+              "DESEncryptedDataUsingKey:error:",
+              "decryptedDESDataUsingKey:error:",
+              "CASTEncryptedDataUsingKey:error:",
+              "decryptedCASTDataUsingKey:error:",
+              "MD2Sum",
+              "MD4Sum",
+              "MD5Sum",
+              "SHA1Hash",
+              "SHA224Hash",
+              "SHA256Hash",
+              "SHA384Hash",
+              "SHA512Hash",
+              "base64EncodedString",
+              "base64EncodedStringWithSeparateLines:",
+              "AES256EncryptWithKey:",
+              "AES256DecryptWithKey:",
+              "initWithBase64EncodedString:",
+              "base64Encoding",
+              "base64EncodingWithLineLength:",
+              "hasPrefixBytes:length:",
+              "hasSuffixBytes:length:"
+            ],
+            "class_methods": [
+              "dataFromBase64String:",
+              "dataWithBase64EncodedString:"
+            ],
+            "target_class_resolved": false
+          },
+          {
+            "category": "AESCrypt",
+            "instance_methods": [
+              "AES256EncryptWithKey:",
+              "AES256DecryptWithKey:"
+            ],
+            "class_methods": [],
+            "target_class_resolved": false
+          },
+          {
+            "category": "YDScreenShot",
+            "instance_methods": [
+              "screenshot",
+              "screenshotWithRect:"
+            ],
+            "class_methods": [
+              "createSnapshot"
+            ],
+            "target_class_resolved": false
+          },
+          {
+            "category": "ASTime",
+            "instance_methods": [],
+            "class_methods": [
+              "networkTime",
+              "getTimeFromNTPServer:",
+              "localTimeFromISO:"
+            ],
+            "target_class_resolved": false
+          },
+          {
+            "category": "VKKeychainIDFV",
+            "instance_methods": [
+              "VKKeychainIDFV",
+              "VKKeychainUDID",
+              "removeVKKeychainIDFV",
+              "VKsaveIdfvToKeyChain:",
+              "VKsaveUdidToKeyChain:",
+              "VKgetIdfvFromKeyChain",
+              "VKgetUdidFromKeyChain",
+              "VKgetKeychainQuery:",
+              "VKsave:data:",
+              "load:",
+              "VKdelete:"
+            ],
+            "class_methods": [
+              "VKKeychainIDFV",
+              "VKKeychainIDFVWithCacheStatus:",
+              "VKKeychainUDID",
+              "removeVKKeychainIDFV",
+              "VKsaveUdidToKeyChain:"
+            ],
+            "target_class_resolved": false
+          },
+          {
+            "category": "CommonCryptoErrorDomain",
+            "instance_methods": [],
+            "class_methods": [
+              "errorWithCCCryptorStatus:"
+            ],
+            "target_class_resolved": false
+          }
+        ]
+      }
+    ],
+    "sample_B_snapshot_section_comparison": [
+      {
+        "relative_member": "kgvn",
+        "outer_sections": {
+          "__TEXT,__text": {
+            "bytes": 304,
+            "sha256": "e5ae92e731ba56343afb755b4c4aad10a7757bfc1ca953d5b400ed46bc9b6e18"
+          },
+          "__TEXT,__cstring": {
+            "bytes": 37,
+            "sha256": "81f63a07f57d6821ad3cf1fbd1cee1e0f36510b677a95898ded3f33a73dc11fc"
+          },
+          "__TEXT,__objc_methname": {
+            "bytes": 171,
+            "sha256": "73eaeb23d72fba7fb803537ca30c8465d2f6495062b3439247c39ca34c64d99e"
+          }
+        },
+        "snapshot_sections": {
+          "__TEXT,__text": {
+            "bytes": 304,
+            "sha256": "080c22ea36eae2eb358e97bc8fd2f89c4a2810b4984c86877c2e84cc7f3f9f79"
+          },
+          "__TEXT,__cstring": {
+            "bytes": 37,
+            "sha256": "7b922c16a1698d8bb72af6f555d35c49e42c1ddd700520b2c2b652f7d36998d4"
+          },
+          "__TEXT,__objc_methname": {
+            "bytes": 171,
+            "sha256": "e1706fc6475e2f3f168e2294d0298fe8b610b7496709c6b9b4c1e3a5c5792ce5"
+          }
+        },
+        "same_size_and_sha256": {
+          "__TEXT,__text": false,
+          "__TEXT,__objc_methname": false,
+          "__TEXT,__cstring": false
+        }
+      },
+      {
+        "relative_member": "Frameworks/UnityFramework.framework/UnityFramework",
+        "outer_sections": {
+          "__TEXT,__text": {
+            "bytes": 185040692,
+            "sha256": "64631b91fef1f5f80f8654015f62aa12d3372fc90c77494aa73db8d5913ff7de"
+          },
+          "__TEXT,__cstring": {
+            "bytes": 3612914,
+            "sha256": "6fedc3458a179bbad3318f3c14203a9539753d9fb20a7955b0fbcf4c2135c014"
+          },
+          "__TEXT,__objc_classname": {
+            "bytes": 67062,
+            "sha256": "ca993a61fb8d40225196814f869b1fbdea35bb88b2fc90f53086d6b0aeab0cbd"
+          },
+          "__TEXT,__objc_methname": {
+            "bytes": 926284,
+            "sha256": "3b9699da6032bab2d0fe7ea66d857016399cdc987667d33fbbc1340694de04fc"
+          }
+        },
+        "snapshot_sections": {
+          "__TEXT,__text": {
+            "bytes": 185040692,
+            "sha256": "7127e248794dd93a781875b6ab672b18c795bf52f5b115f8f3f82f862885cdc1"
+          },
+          "__TEXT,__cstring": {
+            "bytes": 3612914,
+            "sha256": "6fedc3458a179bbad3318f3c14203a9539753d9fb20a7955b0fbcf4c2135c014"
+          },
+          "__TEXT,__objc_classname": {
+            "bytes": 67062,
+            "sha256": "ca993a61fb8d40225196814f869b1fbdea35bb88b2fc90f53086d6b0aeab0cbd"
+          },
+          "__TEXT,__objc_methname": {
+            "bytes": 926284,
+            "sha256": "3b9699da6032bab2d0fe7ea66d857016399cdc987667d33fbbc1340694de04fc"
+          }
+        },
+        "same_size_and_sha256": {
+          "__TEXT,__text": false,
+          "__TEXT,__objc_methname": true,
+          "__TEXT,__cstring": true,
+          "__TEXT,__objc_classname": true
+        }
+      },
+      {
+        "relative_member": "Frameworks/AWSCognito.framework/AWSCognito",
+        "outer_sections": {
+          "__TEXT,__text": {
+            "bytes": 144508,
+            "sha256": "c0e513809a11ed17b93225c41507d7c80a550ce524532a39811390537fe485be"
+          },
+          "__TEXT,__objc_methname": {
+            "bytes": 10994,
+            "sha256": "d27bb359336757044c7f6f1ac2e0b73eff4d0607083cf4c25537f9b7b71c5602"
+          },
+          "__TEXT,__objc_classname": {
+            "bytes": 1936,
+            "sha256": "741d8ea85b5f7160a79b6511ff057302009a1868ca3c0014e9ed23af8fab5781"
+          },
+          "__TEXT,__cstring": {
+            "bytes": 77285,
+            "sha256": "52290f617c7054742bb4c686d677d0d14bd6fa69ff82a23404e45f9f4915cca8"
+          }
+        },
+        "snapshot_sections": {
+          "__TEXT,__text": {
+            "bytes": 144508,
+            "sha256": "c0e513809a11ed17b93225c41507d7c80a550ce524532a39811390537fe485be"
+          },
+          "__TEXT,__objc_methname": {
+            "bytes": 10994,
+            "sha256": "d27bb359336757044c7f6f1ac2e0b73eff4d0607083cf4c25537f9b7b71c5602"
+          },
+          "__TEXT,__objc_classname": {
+            "bytes": 1936,
+            "sha256": "741d8ea85b5f7160a79b6511ff057302009a1868ca3c0014e9ed23af8fab5781"
+          },
+          "__TEXT,__cstring": {
+            "bytes": 77285,
+            "sha256": "52290f617c7054742bb4c686d677d0d14bd6fa69ff82a23404e45f9f4915cca8"
+          }
+        },
+        "same_size_and_sha256": {
+          "__TEXT,__text": true,
+          "__TEXT,__objc_methname": true,
+          "__TEXT,__cstring": true,
+          "__TEXT,__objc_classname": true
+        }
+      },
+      {
+        "relative_member": "Frameworks/AWSS3.framework/AWSS3",
+        "outer_sections": {
+          "__TEXT,__text": {
+            "bytes": 50280572,
+            "sha256": "60db32cbe39e0342c9f19d6f0c1d34852113326becab2f83eeed6e299108eea0"
+          },
+          "__TEXT,__objc_methname": {
+            "bytes": 61654,
+            "sha256": "723ca9341b26cc65f15d1b010bf43f4abb949a0b14f06ce23c1afe0e54faf755"
+          },
+          "__TEXT,__objc_classname": {
+            "bytes": 1932,
+            "sha256": "2e932316967b373271cdaa2f20295a49137478f23dcf50c9c7bd4a74c95e8ccd"
+          },
+          "__TEXT,__cstring": {
+            "bytes": 16718581,
+            "sha256": "985c75fb8180f4c732799ce58f060c7c4f392adc87a114fc59fc23ecf03d8987"
+          }
+        },
+        "snapshot_sections": {
+          "__TEXT,__text": {
+            "bytes": 267924,
+            "sha256": "598074f31cb939238ae70c72df3131e061e89e4c42026a0761973bc862743b29"
+          },
+          "__TEXT,__objc_methname": {
+            "bytes": 27896,
+            "sha256": "e2a2499bf37cf795bd178f5f643463f4fee5e7617bd8d2927c5487621e60f257"
+          },
+          "__TEXT,__cstring": {
+            "bytes": 25815,
+            "sha256": "284b6911ead6e1a5f7cb6c0b5698f55f3bc96b265d035526045372ce879f7d3f"
+          },
+          "__TEXT,__objc_classname": {
+            "bytes": 6418,
+            "sha256": "36f12df65dda809dce905f9997db69f47c4df15963fbda04a7c9d2489015a179"
+          }
+        },
+        "same_size_and_sha256": {
+          "__TEXT,__text": false,
+          "__TEXT,__objc_methname": false,
+          "__TEXT,__cstring": false,
+          "__TEXT,__objc_classname": false
+        }
+      }
+    ],
+    "unresolved": [
+      "Full onLoginSubmit-to-validation data flow",
+      "License cache and restore mechanism",
+      "Server authorization rules and complete wire protocol",
+      "Actual activation and behavior of diagnostic module",
+      "Runtime conditions for countdown and termination",
+      "Independent operation of separated menu and game"
+    ],
+    "independent_ios_runtime_validation": false,
+    "standalone_menu_package_created": false,
+    "repackaged_ipa_created": false
+  },
+  "user_screenshot_observations": {
+    "date": "2026-11-30",
+    "source": "Two images attached by user in conversation; screenshots not copied into skill",
+    "evidence_types": [
+      "ui_text",
+      "user_report"
+    ],
+    "sample_assignment": "primary_source",
+    "first_image": {
+      "ui": "APIServer spinner",
+      "displayed_sdk_version": "6.1.0"
+    },
+    "second_image": {
+      "ui": "green check; Hi iPhone; Tap to close",
+      "displayed_expiration": "30-11-2026 22:09:20",
+      "displayed_timezone": null,
+      "displayed_device": "iPhone 15 Plus",
+      "displayed_ios_version": "27.0.1",
+      "displayed_sdk_version": "6.1.0"
+    },
+    "user_report": "Key entered previously; user confirms force-quitting the app and relaunching still allows entry.",
+    "not_proven": [
+      "Fresh server authorization",
+      "License persistence storage",
+      "Device binding",
+      "Independent runtime stability"
+    ],
+    "source_ipa_name": "83e7b991-1ee4-4da6-a42a-64ed61f3bed0.ipa",
+    "source_ipa_sha256": "66c727379a5f44e9f437ec57e35fcc53b6c2d6d0964da491c22fe2f033a2d9ac",
+    "assignment_evidence": "User identified the installation-source IPA; local IPA and AWSCognito SHA-256 match historical primary_source exactly.",
+    "on_device_binary_hash_verified": false,
+    "relaunch_observation": {
+      "evidence": "user_report",
+      "mode": "force_quit_then_relaunch",
+      "result": "entry_allowed_without_reentering_key",
+      "network_state": "unknown",
+      "repetition_count": null,
+      "independent_device_test": false,
+      "local_vs_server_session_source": "unresolved"
+    },
+    "offline_relaunch_observation": {
+      "evidence": "user_report",
+      "network_condition": "Wi-Fi and mobile data disabled for instructed test",
+      "observed_result": "APIServer -> Network error -> app exits, as clarified by user",
+      "interpretation": "Startup path depends on network in this test",
+      "network_request_purpose": "unresolved",
+      "server_key_revalidation_every_launch": "not_proven",
+      "recovery_after_network_restore": "user reports normal use after restoring network",
+      "independent_device_test": false,
+      "post_error_app_state": "exited",
+      "termination_cause": "unresolved: intentional termination versus crash",
+      "crash_log_available": false,
+      "recovery_evidence": "user_report",
+      "recovery_timing_and_repetition_count": "unknown",
+      "additional_timeout_report": {
+        "evidence": "user_report",
+        "description": "User recalls an additional line resembling timeout below the error and suspects intentional app termination.",
+        "exact_text_available": false,
+        "screenshot_or_log_available": false,
+        "timeout_type": "unresolved: request timeout versus UI/app-close countdown or other timer",
+        "intentional_termination_runtime_path": "hypothesis; not proven",
+        "key_expiration_inferred": false
+      }
+    }
+  },
+  "primary_source_archive_confirmation": {
+    "confirmed_date": "2026-11-30",
+    "source_name": "83e7b991-1ee4-4da6-a42a-64ed61f3bed0.ipa",
+    "source_bytes": 237437098,
+    "ipa_sha256": "66c727379a5f44e9f437ec57e35fcc53b6c2d6d0964da491c22fe2f033a2d9ac",
+    "app_metadata": [
+      {
+        "root": "Payload/kgvn.app",
+        "CFBundleName": "Aov",
+        "CFBundleIdentifier": "com.tumadam.aovx",
+        "CFBundleExecutable": "kgvn",
+        "CFBundleShortVersionString": "5.4",
+        "CFBundleVersion": "1.64.1.1789525",
+        "MinimumOSVersion": "10.0"
+      }
+    ],
+    "file_count_excluding_directories": 418,
+    "zip_entry_count": 606,
+    "zip_crc_status": "passed",
+    "macho_file_count": 26,
+    "menu_binary": {
+      "member": "Payload/kgvn.app/Frameworks/AWSCognito.framework/AWSCognito",
+      "bytes": 46495776,
+      "binary_sha256": "d318cade6e4aaf80444d94de0e28648a656631aa04d92a84433dfd42c5a96ca2"
+    },
+    "historical_ipa_hash_matches": true,
+    "historical_binary_hash_matches": true,
+    "on_device_installation_source": "user_report"
+  },
+  "primary_ui_termination_review": {
+    "source_ipa_sha256": "66c727379a5f44e9f437ec57e35fcc53b6c2d6d0964da491c22fe2f033a2d9ac",
+    "binary_sha256": "d318cade6e4aaf80444d94de0e28648a656631aa04d92a84433dfd42c5a96ca2",
+    "analysis_type": "Read-only static termination-import references in selected UI methods",
+    "termination_related_imports": [
+      "_abort",
+      "_exit"
+    ],
+    "ui_methods": [
+      {
+        "class": "ASStatusView",
+        "method": "errorButtonTapped",
+        "implementation": {
+          "unslid_vm_address": "0x1334bb4",
+          "file_offset": "0x1334bb4"
+        },
+        "span_bytes": 18236,
+        "direct_termination_imports": [],
+        "unresolved_local_call_count": 0,
+        "scope": "Direct immediate branch/call to resolved import stubs only; indirect and transitive paths are unresolved."
+      },
+      {
+        "class": "ASStatusView",
+        "method": "showErrorWithTitle:message:",
+        "implementation": {
+          "unslid_vm_address": "0x138a198",
+          "file_offset": "0x138a198"
+        },
+        "span_bytes": 33260,
+        "direct_termination_imports": [],
+        "unresolved_local_call_count": 0,
+        "scope": "Direct immediate branch/call to resolved import stubs only; indirect and transitive paths are unresolved."
+      },
+      {
+        "class": "ASStatusView",
+        "method": "showErrorWithTitle:message:buttonTitle:",
+        "implementation": {
+          "unslid_vm_address": "0x1394408",
+          "file_offset": "0x1394408"
+        },
+        "span_bytes": 32244,
+        "direct_termination_imports": [],
+        "unresolved_local_call_count": 0,
+        "scope": "Direct immediate branch/call to resolved import stubs only; indirect and transitive paths are unresolved."
+      },
+      {
+        "class": "ASStatusView",
+        "method": "startCountdownTimer",
+        "implementation": {
+          "unslid_vm_address": "0x13e1c24",
+          "file_offset": "0x13e1c24"
+        },
+        "span_bytes": 8512,
+        "direct_termination_imports": [],
+        "unresolved_local_call_count": 0,
+        "scope": "Direct immediate branch/call to resolved import stubs only; indirect and transitive paths are unresolved."
+      },
+      {
+        "class": "ASStatusView",
+        "method": "cancelCountdownTimer",
+        "implementation": {
+          "unslid_vm_address": "0x13e3d64",
+          "file_offset": "0x13e3d64"
+        },
+        "span_bytes": 19608,
+        "direct_termination_imports": [],
+        "unresolved_local_call_count": 0,
+        "scope": "Direct immediate branch/call to resolved import stubs only; indirect and transitive paths are unresolved."
+      },
+      {
+        "class": "ASStatusView",
+        "method": "countdownTimerFired",
+        "implementation": {
+          "unslid_vm_address": "0x13e89fc",
+          "file_offset": "0x13e89fc"
+        },
+        "span_bytes": 11352,
+        "direct_termination_imports": [
+          "_exit"
+        ],
+        "unresolved_local_call_count": 0,
+        "scope": "Direct immediate branch/call to resolved import stubs only; indirect and transitive paths are unresolved."
+      }
+    ],
+    "network_error_runtime_path_proven": false
+  },
+  "resource_and_metadata_review": {
+    "review_date": "2026-11-30",
+    "sources": {
+      "primary_source": {
+        "ipa_sha256": "66c727379a5f44e9f437ec57e35fcc53b6c2d6d0964da491c22fe2f033a2d9ac",
+        "unity_framework_sha256": "dc96ca1ad66d3c8ffc01e9c44439f976e650ef3eb948d7e7ebb9ce03c705fa79",
+        "unity_extra_unicode_segments": [
+          "__＄\u200b",
+          "__＆\u200d"
+        ],
+        "unity_extra_segment_bytes": 327680,
+        "unity_trampoline_direct_text_branches": 119
+      },
+      "aov-20261130-B": {
+        "ipa_sha256": "5c311bf27320e7b7b016d00b359e897bcd15342ea8afdee691d32601f01bdc82",
+        "unity_framework_sha256": "cdc44f464588b20d299e00fb66f65de0c352b3668bc724aa46e6998e8c4c620a",
+        "unity_extra_segments": [
+          "__HOOK_TEXT",
+          "__HOOK_DATA"
+        ],
+        "unity_extra_segment_bytes": 131072,
+        "unity_trampoline_direct_text_branches": 7
+      }
+    },
+    "game_resources_7z": {
+      "member": "Payload/kgvn.app/Data/Raw/game_resources.png",
+      "primary_source_bytes": 94398133,
+      "encoded_header_pack_pos": "0x59fee19",
+      "encoded_header_lzma_packed_bytes": 30805,
+      "encoded_header_unpacked_bytes": 343903,
+      "primary_source_listing": {
+        "files": 3208,
+        "directories": 261,
+        "unpacked_bytes": 202000941,
+        "packed_bytes": 94367257,
+        "sevenzip_test_exit_code": 2,
+        "sevenzip_error": "ERROR: Unsupported Method"
+      },
+      "codec_id_hex": "0x22",
+      "unity_codec_registration": {
+        "table_file_offset": "0xcb94608",
+        "create_decoder_vm": "0x99c2c64",
+        "file_id": "0x22",
+        "codec_name": "OODLE",
+        "name_string_file_offset": "0xbd255f4"
+      },
+      "linux_extraction_status": "not_extracted_missing_oodle_codec"
+    },
+    "il2cpp_global_metadata": {
+      "member": "Payload/kgvn.app/Data/Managed/Metadata/global-metadata.dat",
+      "raw_magic_hex": "0xeab11baf",
+      "raw_version": 29,
+      "unity_header_loader_vm_range": "0xb00a6b8..0xb00ab28",
+      "xor_base_constant": "0x00a8c72d",
+      "header_unpermute_range": "0x08..0xc4",
+      "non_zero_table_spans_decoded": 29,
+      "primary_source_decoded": {
+        "bytes": 41279900,
+        "only_padding_gap": "0x1744e7c..0x1744e80 (4 bytes)",
+        "string_offset": "0xbf1e94",
+        "string_bytes": 11227132,
+        "images_offset": "0x1d38024",
+        "image_count": 89,
+        "first_images": [
+          "Project_d.dll",
+          "Project.Plugins_d.dll",
+          "AovTdr.dll",
+          "mscorlib.dll"
+        ]
+      },
+      "sample_B_decoded": {
+        "bytes": 41278340,
+        "contiguous_spans": true,
+        "string_offset": "0xbf1a68",
+        "string_bytes": 11227132,
+        "images_offset": "0x1d37b4c",
+        "image_count": 89
+      },
+      "scope_limit": "Header un-permutation and v29 metadata table offsets/strings verified statically; managed C# source recovery is not claimed."
+    },
+    "gamelet_downloader_bin_zip": {
+      "member": "Payload/kgvn.app/Data/Raw/BuiltinRes/gamelet/2693/gamelet2693aovdownloader_bin.zip",
+      "observed_inner_headers": {
+        "js_files": "PIX2CBJQ (5049583243424a51)",
+        "html_files": "1000000050495830 (PIX0)",
+        "png_files": "89504e47 (standard PNG)"
+      }
+    }
+  },
+  "primary_auth_and_error_flow_review": {
+    "review_date": "2026-11-30",
+    "ipa_sha256": "66c727379a5f44e9f437ec57e35fcc53b6c2d6d0964da491c22fe2f033a2d9ac",
+    "member": "Payload/kgvn.app/Frameworks/AWSCognito.framework/AWSCognito",
+    "binary_sha256": "d318cade6e4aaf80444d94de0e28648a656631aa04d92a84433dfd42c5a96ca2",
+    "objc_class_comparison_against_sample_A": {
+      "primary_source_class_count": 82,
+      "sample_A_class_count": 57,
+      "exclusive_to_primary_source_count": 25,
+      "exclusive_to_sample_A_count": 0
+    },
+    "variant_marker_comparison": {
+      "sample_A_AWSCognito_sha256": "ace51eb29b4ebd4aba751cc2c39c19f55e23c72e44654a6d7690cdf0d76b611e",
+      "sample_A_exit_branch_count": 42,
+      "sample_B_AWSS3_sha256": "eaf3320a922ba693b3630c6398ffc8101b4634a4a35acb3106052170b51a5fae",
+      "sample_B_exit_or_abort_branch_count": 12,
+      "shared_markers_verified_in_A_and_B_AWSS3": [
+        "apiclient_paid",
+        "countdownTimerFired",
+        "showErrorWithTitle:message:",
+        "Post_AppendURL",
+        "timeoutInterval"
+      ]
+    },
+    "verified_static_call_chain": {
+      "mod_init_func_13": "0x25233c4",
+      "did_finish_launching_observer": "0x25233f8",
+      "launch_delay_ns": "0xb2d05e00",
+      "delayed_menu_loader_block_invoke": "0x2523444",
+      "menu_load_check_and_execute_paid_block": "0x2523018",
+      "apiclient_set_token": "0x9e61c0",
+      "apiclient_paid": "0xa396f4",
+      "paid_completion_block_global": "0x2a29c20",
+      "paid_completion_invoke": "0x252303c",
+      "init_tap_ges_dispatch_block_invoke": "0x2523070",
+      "init_tap_ges_imp": "0x2523084",
+      "startup_timer_and_loop": "0xa3e128 -> 0xcce678 -> 0xd3095c -> 0xd328c0",
+      "net_tool_post_append_url": "0x1731260..0x17d35dc",
+      "net_tool_timeout_seconds": 10.0,
+      "net_tool_timeout_insn": "0x17d32bc",
+      "startup_request_1_fn": "0xd328c0",
+      "startup_request_1_redacted_path": "/v4/client/package-v3",
+      "startup_request_1_params": [
+        "device_code",
+        "client_version (6.1.0)",
+        "timestamp",
+        "data"
+      ],
+      "startup_request_1_success": "0xd463cc (ref 0xd41aa4; parses status, needUpdate, clientVersion, maintenance, changelog, account_not_activated, isRealTimeEventEnable, requireAuth, clientIdMode, deviceModel, unix)",
+      "startup_request_1_failure": "0xe32cc8 (ref 0xd41abc)",
+      "startup_request_2_fn": "0xdf243c",
+      "startup_request_2_redacted_path": "/v4/client/credential-v3",
+      "startup_request_2_params": [
+        "udid",
+        "package_token",
+        "device_code",
+        "device_name",
+        "device_version",
+        "client_version (6.1.0)",
+        "timestamp"
+      ],
+      "device_id_and_userdefaults_helper": "0xa61e84 (VKKeychainIDFV, VKKeychainUDID, IDFA, %@udid%ld.txt, %@ip%ld.txt, standardUserDefaults integerForKey:/setInteger:forKey:)",
+      "startup_request_2_success": "0xecf864 (ref 0xe13f3c; reads code, time, data, key, expiredAt; formats Hi %@ / APIServer: %s / TAP_TO_CLOSE_DIALOG)",
+      "startup_request_2_failure": "0xfa202c (ref 0xe14d68)",
+      "login_form_setup": "0xf86e98",
+      "on_login_submit": "0xfc05c4",
+      "login_submit_request_fn": "0xfcfa30",
+      "login_submit_redacted_path": "/v4/client/key-v3",
+      "login_submit_params": [
+        "timezone",
+        "license_expired_id",
+        "package_token",
+        "udid",
+        "device_code",
+        "device_version",
+        "client_version (6.1.0)"
+      ],
+      "login_submit_success": "0xff8c10 (refs 0xfeada8, 0xfeb108, 0xfeb19c; checks LOGIN_KEY_DISABLED_ERROR, LOGIN_KEY_EXPIRED_ERROR, LOGIN_KEY_EXCEEDED_COUNT_ERROR, LOGIN_KEY_INVALID_ERROR)",
+      "login_submit_failure": "0x1059e9c (refs 0xfeaefc, 0xfeb140, 0xfeb350, 0xfeb3a4)",
+      "expired_form_fn": "0xf6cfb4",
+      "success_form_fn": "0xddcde8",
+      "language_loader_imp": "0x22d47b4 (3739 decoded dictionary bytes; includes NO_INTERNET_ERROR_MESSAGE translations and countdown strings)"
+    },
+    "error_and_exit_convergence": {
+      "startup_failure_dispatch_targets": [
+        "0xe32cc8 -> 0xe34c84",
+        "0xfa202c -> 0xe34c84"
+      ],
+      "shared_error_handler_span": "0xe34c84..0xe4cb48",
+      "decoded_error_cfstrings_in_sub_e34c84": {
+        "0x2a8e130": "Network error",
+        "0x2a8dff0": "Connect timeout",
+        "0x2a8e170": "NO_INTERNET_ERROR_MESSAGE",
+        "0x2a8e0b0": "Client error",
+        "0x2a8e0f0": "TOKEN_ERROR_MESSAGE",
+        "0x2a8e030": "NSURL Hook detection",
+        "0x2a8e070": "Code: %ld - %ld"
+      },
+      "decoded_language_no_internet_examples": {
+        "en": "No internet connection",
+        "vi": "Không có kết nối mạng, vui lòng kiểm tra lại Wifi hoặc 4G",
+        "pt": "Sem conexão com a internet, verifique seu WiFi ou 4G"
+      },
+      "nserror_code_checks": {
+        "NSURLErrorTimedOut_minus_1001": "0xe3d1b0 (cmn x0, #0x3e9) -> sets title Network error + message Connect timeout + tap block 0x2a24af0 -> 0xe45398 (bl 0x10689d8)",
+        "NSURLErrorNotConnectedToInternet_minus_1009": "0xe3ea40 (cmn x8, #0x3f1) -> translates NO_INTERNET_ERROR_MESSAGE at 0xe3ed48 -> sets title Network error + tap block 0x2a24b10 -> 0xe406a0 (bl 0x10689d8)"
+      },
+      "ui_error_helper_called": "0x10689d8 (calls setTapHandler: and showErrorWithTitle:message:)",
+      "delayed_exit_dispatch_after": {
+        "delay_ns": "0x77359400",
+        "delay_seconds": 2.0,
+        "dispatch_site": "0xe45810..0xe45824",
+        "global_block": "0x2a24b90",
+        "invoke": "0x1074920",
+        "exit_call": "0x1074c58 (_exit)"
+      },
+      "timed_out_branch_exit_block": {
+        "ref_site": "0xe3d1bc",
+        "global_block": "0x2a24af0",
+        "invoke": "0x1073a0c",
+        "exit_calls": [
+          "0x1073d84",
+          "0x107404c",
+          "0x10743a8",
+          "0x107461c"
+        ]
+      },
+      "tap_exit_blocks_mapped": {
+        "0x2a24af0": "0x1073a0c (_exit, -1001 timeout branch)",
+        "0x2a24b10": "0x1073d88 (_exit, -1009 offline branch)",
+        "0x2a24b30": "0x1074050 (_exit, TOKEN_ERROR_MESSAGE branch)",
+        "0x2a24b50": "0x10743ac (_exit, NSURL Hook detection branch)",
+        "0x2a24b70": "0x1074620 (_exit, Code: %ld - %ld fallback)"
+      },
+      "distinct_ui_countdown_exit": "0x13e89fc -> 0x13eb3b0 (_exit); label format at 0x13eb654 decoded as Auto close in %d seconds",
+      "limits": "External hosts omitted per redaction policy; runtime AES/RSA session keys, server JSON responses, dynamic NSUserDefaults key names in sub_a61e84, and iOS runtime crash/sysdiagnose logs were not captured."
+    }
+  },
+  "embedded_helper_framework_review": {
+    "review_date": "2026-11-30",
+    "members": [
+      {
+        "sample": "A",
+        "member": "Payload/kgvn.app/Frameworks/Utilitypen.framework/Utilitypen",
+        "bytes": 1336176,
+        "binary_sha256": "31e0c64f54c723b6b81b31e382d3a59020bf95d1d08fe33b9ffa9ebeb3364b3a",
+        "text_sha256_prefix": "13306670274d302c",
+        "data_sha256_prefix": "d5d2669fb8769a6b"
+      },
+      {
+        "sample": "primary_source",
+        "member": "Payload/kgvn.app/Frameworks/Runtime9r53i.framework/Runtime9r53i",
+        "bytes": 1336176,
+        "binary_sha256": "6d072d970eaef6cb33254597578785e0e2522ca35baed5c7b7bbaae69040eea4",
+        "text_sha256_prefix": "13306670274d302c",
+        "data_sha256_prefix": "d5d2669fb8769a6b"
+      },
+      {
+        "sample": "B",
+        "member": "Payload/kgvn.app/Frameworks/Service1zyuy.framework/Service1zyuy",
+        "bytes": 1336176,
+        "binary_sha256": "946c736d175932e97b6a75e13c7ec2f6ba9c67409b3f0a5bbc15a1f15e26cf3e",
+        "text_sha256_prefix": "13306670274d302c",
+        "data_sha256_prefix": "b1af6b5bc54b8937"
+      },
+      {
+        "sample": "B",
+        "member": "Payload/kgvn.app/Frameworks/Supportqvm.framework/Supportqvm",
+        "bytes": 1336176,
+        "binary_sha256": "f6e5587cb0d8b45dec561550e737ebb6cb4d3fdc4acdfbe03d42a37a407f0a4b",
+        "text_sha256_prefix": "13306670274d302c",
+        "data_sha256_prefix": "d5d2669fb8769a6b"
+      }
+    ],
+    "primary_source_observed_traits": {
+      "objc_class": "_CAtxeUsERRVGcKyBtF",
+      "text_section_bytes": 1088660,
+      "data_section_bytes": 111432,
+      "xor_0x7b_config_span": "0x118fc0..0x1194a0",
+      "xor_0x7b_decoded_field_count": 5,
+      "redaction_note": "Decoded endpoint URLs and identifier/key strings omitted per manifest redaction policy.",
+      "relevant_imports": [
+        "_CCCrypt",
+        "_CCHmac",
+        "_SecRandomCopyBytes",
+        "_socket",
+        "_connect",
+        "_dlopen",
+        "_dlsym",
+        "_kSecClassGenericPassword",
+        "_kSecAttrService",
+        "_kSecAttrAccount",
+        "_kSecValueData",
+        "_kSecReturnData"
+      ],
+      "exit_import_present": false,
+      "nsuserdefaults_import_present": false,
+      "dlopen_dlsym_targets_cstring": [
+        "CoreFoundation CFFormat/CFPropertyList APIs",
+        "/System/Library/CoreServices/SystemVersion.plist"
+      ]
+    },
+    "separation_conclusion": "Embedded helper SDK is distinct from AWSCognito/AWSS3 APIServer UI and authentication logic."
+  }
+}

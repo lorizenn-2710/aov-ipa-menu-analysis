@@ -1,0 +1,13 @@
+{
+  "skill_frontmatter_valid": true,
+  "all_skill_reference_paths_exist": true,
+  "inspector_stdlib_only": true,
+  "inspector_ipa_and_binary_outputs_match": true,
+  "original_source_hash_scope_matches": true,
+  "parsed_class_pointer_count": 82,
+  "parsed_function_start_count": 4399,
+  "parsed_TDMenuController_method_count": 153,
+  "no_unresolved_selected_method_lists": true,
+  "ios_runtime_tested_independently": false,
+  "user_reported_app_usable": true
+}
