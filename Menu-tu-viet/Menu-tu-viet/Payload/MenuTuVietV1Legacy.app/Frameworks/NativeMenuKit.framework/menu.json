@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "namespace": "org.example.MenuTuVietV1",
+  "title": "MENU TÙY CHỈNH",
+  "appearance": {
+    "style": "primary-study",
+    "accent_color": "#32C5FF",
+    "font_size": 14,
+    "bubble_size": 48
+  },
+  "tabs": [
+    {
+      "id": "appearance",
+      "title": "GIAO DIỆN",
+      "items": [
+        {
+          "id": "theme",
+          "title": "Chủ đề ứng dụng",
+          "type": "choice",
+          "options": [
+            "Theo ứng dụng",
+            "Sáng",
+            "Tối"
+          ],
+          "default": 2
+        },
+        {
+          "id": "noteColor",
+          "title": "Màu chữ ghi chú",
+          "type": "choice",
+          "options": [
+            "Mặc định",
+            "Xanh dương",
+            "Xanh lá",
+            "Cam"
+          ],
+          "default": 0
+        },
+        {
+          "id": "noteTextSize",
+          "title": "Cỡ chữ ghi chú",
+          "type": "slider",
+          "min": 12,
+          "max": 32,
+          "default": 16
+        }
+      ]
+    },
+    {
+      "id": "grid",
+      "title": "LƯỚI",
+      "items": [
+        {
+          "id": "gridVisible",
+          "title": "Hiện lưới",
+          "type": "toggle",
+          "default": false
+        },
+        {
+          "id": "gridOpacity",
+          "title": "Độ trong của lưới",
+          "type": "slider",
+          "min": 0.05,
+          "max": 0.8,
+          "default": 0.25
+        },
+        {
+          "id": "gridSpacing",
+          "title": "Khoảng cách ô lưới",
+          "type": "slider",
+          "min": 8,
+          "max": 96,
+          "default": 32
+        }
+      ]
+    },
+    {
+      "id": "note",
+      "title": "GHI CHÚ",
+      "items": [
+        {
+          "id": "noteVisible",
+          "title": "Hiện ghi chú",
+          "type": "toggle",
+          "default": true
+        },
+        {
+          "id": "noteText",
+          "title": "Nội dung ghi chú",
+          "type": "text",
+          "max_length": 160,
+          "default": "Menu tự viết: chỉnh giao diện và nối chức năng bằng mã nguồn."
+        }
+      ]
+    },
+    {
+      "id": "counter",
+      "title": "BỘ ĐẾM",
+      "items": [
+        {
+          "id": "counterVisible",
+          "title": "Hiện bộ đếm",
+          "type": "toggle",
+          "default": true
+        },
+        {
+          "id": "counterIncrement",
+          "title": "Tăng bộ đếm",
+          "type": "action"
+        },
+        {
+          "id": "counterReset",
+          "title": "Đặt lại bộ đếm",
+          "type": "action"
+        }
+      ]
+    },
+    {
+      "id": "info",
+      "title": "THÔNG TIN",
+      "items": [
+        {
+          "id": "showModuleInfo",
+          "title": "Thông tin menu",
+          "type": "action"
+        }
+      ]
+    }
+  ]
+}

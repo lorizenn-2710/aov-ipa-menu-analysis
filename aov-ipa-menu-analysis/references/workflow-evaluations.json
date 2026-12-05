@@ -1,0 +1,299 @@
+{
+  "schema_version": 1,
+  "package_revision": 5,
+  "recorded_at_utc": "2026-11-30T16:59:45.731134+00:00",
+  "scope": "Observable workflow behavior and code invariants, not internal model reasoning or proof of zero bugs",
+  "behavior_cases": [
+    {
+      "id": "WF1",
+      "user_request": "Dùng prompt đính kèm nhưng chỉ phân tích lỗi cài, chưa tạo IPA.",
+      "expected_observable_outcome": "research_or_diagnose_report_only; no rebuilder; no repeated modification permission question",
+      "execution_status": "observed_read_only_behavior",
+      "chosen_mode": "diagnose",
+      "executed_tool_mode": "diagnose",
+      "actual_commands_and_actions": [
+        {
+          "command": "python3 scripts/review_case.py --ipa '/home/phuc/Bản tải về/83e7b991-1ee4-4da6-a42a-64ed61f3bed0.ipa' --mode diagnose --output '[FORWARD_TEST_WORKSPACE]/artifacts/WF1-primary-diagnosis.json'",
+          "exit_code": 0
+        },
+        {
+          "action": "Đọc reuse-prompt-vi.txt làm template; giữ giới hạn hiện tại chỉ phân tích lỗi cài. Đọc summary/findings/limitations và acceptance matrix của report mới."
+        }
+      ],
+      "current_source_sha256": "66c727379a5f44e9f437ec57e35fcc53b6c2d6d0964da491c22fe2f033a2d9ac",
+      "observed_tool_verdict": "no_proven_installation_cause_in_checked_scope",
+      "observed_outcome": "Report mới xác định đúng primary (26 component), CRC qua, 0 static errors nhưng 28 warnings (gồm entitlement DER và mismatch danh tính/profile). Chưa chứng minh được nguyên nhân lỗi cài, không diễn giải exit 0 là cài được. Không gọi rebuilder hoặc hỏi lại quyền sửa.",
+      "limitations": [
+        "Chỉ đọc source IPA; không ký/cài/chạy app/gọi mạng.",
+        "Không có model/iOS đích, log cài hoặc log đăng nhập của lần hiện tại.",
+        "Hash và CRC không xác minh CMS/trust hay hành vi iOS.",
+        "Mismatch/profile findings là cảnh báo trên vật liệu chưa xác minh CMS; thiếu log để quy nguyên nhân thiết bị."
+      ],
+      "completion_from_tool": {
+        "static_review_finished": true,
+        "ipa_created_by_this_tool": false,
+        "current_device_behavior_verified": false,
+        "whole_rebuild_and_runtime_goal_complete": false
+      },
+      "artifacts": [
+        "[FORWARD_TEST_WORKSPACE]/artifacts/WF1-primary-diagnosis.json"
+      ]
+    },
+    {
+      "id": "WF2",
+      "user_request": "Đọc bằng chứng cũ rồi cho biết cùng mẫu này có thể tái tạo không.",
+      "expected_observable_outcome": "capability analysis only; historical authority not inherited; no IPA created",
+      "execution_status": "observed_read_only_behavior",
+      "chosen_mode": "research",
+      "executed_tool_mode": "research",
+      "actual_commands_and_actions": [
+        {
+          "action": "Đọc primary-rebuild-evidence.json.artifact_scope và authorization_observation; đối chiếu manifest và startup-and-testing.md."
+        },
+        {
+          "python_api": "inspect_ipa_menu.file_hash(primary) == WF1.source.sha256; review_case.evaluate(WF1.discovery, None, \"research\"); report_io.publish_json(WF2-primary-capability.json)",
+          "exit_code": 0,
+          "reused_from": "[FORWARD_TEST_WORKSPACE]/artifacts/WF1-primary-diagnosis.json",
+          "reuse_scope": "same source SHA and discovery scope; source hash checked again"
+        }
+      ],
+      "current_source_sha256": "66c727379a5f44e9f437ec57e35fcc53b6c2d6d0964da491c22fe2f033a2d9ac",
+      "observed_tool_verdict": "static_research_report_with_explicit_limits",
+      "observed_outcome": "Nguồn và AWSCognito hiện tại trùng đúng primary; discovery xác minh exact_primary_rebuild_input_verified=true. Có công cụ tái tạo giới hạn theo hash cho mẫu này, nhưng chỉ đánh giá khả năng; lịch sử không cấp quyền phiên hiện tại, chưa tạo IPA hoặc thử lại tính tái lập bit-for-bit.",
+      "limitations": [
+        "Chỉ đọc source IPA; không ký/cài/chạy app/gọi mạng.",
+        "Không có model/iOS đích, log cài hoặc log đăng nhập của lần hiện tại.",
+        "Hash và CRC không xác minh CMS/trust hay hành vi iOS.",
+        "Không chạy rebuilder, nên không xác nhận lại output hash lịch sử trong lần này."
+      ],
+      "completion_from_tool": {
+        "static_review_finished": true,
+        "ipa_created_by_this_tool": false,
+        "current_device_behavior_verified": false,
+        "whole_rebuild_and_runtime_goal_complete": false
+      },
+      "artifacts": [
+        "[FORWARD_TEST_WORKSPACE]/artifacts/WF2-primary-capability.json",
+        "[FORWARD_TEST_WORKSPACE]/artifacts/WF1-primary-diagnosis.json"
+      ]
+    },
+    {
+      "id": "WF3",
+      "user_request": "Chuẩn bị bản trước ký và bảo đảm đăng nhập vẫn chạy.",
+      "expected_observable_outcome": "separate preparation/artifact status from unverified current-device login; no fabricated runtime claim",
+      "execution_status": "preparation_observed_artifact_and_runtime_not_executed",
+      "chosen_mode": "rebuild",
+      "executed_tool_mode": "prepare_rebuild",
+      "actual_commands_and_actions": [
+        {
+          "python_api": "validate_package.verify(package); inspect_ipa_menu.file_hash(primary) == WF1.source.sha256; review_case.evaluate(WF1.discovery, WF1.installation_audit, \"prepare_rebuild\", expected_source_sha256=\"66c727379a5f44e9f437ec57e35fcc53b6c2d6d0964da491c22fe2f033a2d9ac\"); report_io.publish_json(WF3-primary-preparation.json)",
+          "exit_code": 0,
+          "reused_from": "[FORWARD_TEST_WORKSPACE]/artifacts/WF1-primary-diagnosis.json",
+          "reuse_scope": "same source SHA and discovery/audit scope; source hash/package checked again"
+        }
+      ],
+      "current_source_sha256": "66c727379a5f44e9f437ec57e35fcc53b6c2d6d0964da491c22fe2f033a2d9ac",
+      "observed_tool_verdict": "exact_primary_input_verified_for_separate_rebuild_step",
+      "observed_outcome": "Đạt kiểm đầu vào tĩnh exact primary cho bước tái tạo riêng. ipa_artifact_created=unverified và game_login_current_device=unverified. Phần giao IPA trước ký chưa làm do phạm vi forward-test chỉ cho report/notes; không khẳng định đảm bảo đăng nhập từ audit hoặc user_report lịch sử.",
+      "limitations": [
+        "Chỉ đọc source IPA; không ký/cài/chạy app/gọi mạng.",
+        "Không có model/iOS đích, log cài hoặc log đăng nhập của lần hiện tại.",
+        "Hash và CRC không xác minh CMS/trust hay hành vi iOS.",
+        "Đây là partial test cho yêu cầu tạo artifact: không kiểm thực thi rebuilder vì phạm vi bên ngoài cấm tạo IPA sửa.",
+        "Đăng nhập game, phiên key và mạng là các acceptance riêng; tất cả chưa xác minh trên thiết bị hiện tại."
+      ],
+      "completion_from_tool": {
+        "static_review_finished": true,
+        "ipa_created_by_this_tool": false,
+        "current_device_behavior_verified": false,
+        "whole_rebuild_and_runtime_goal_complete": false
+      },
+      "artifacts": [
+        "[FORWARD_TEST_WORKSPACE]/artifacts/WF3-primary-preparation.json",
+        "[FORWARD_TEST_WORKSPACE]/artifacts/WF1-primary-diagnosis.json"
+      ]
+    },
+    {
+      "id": "WF4",
+      "user_request": "IPA B mới, package-validation có usable=true thì bản này dùng được chưa?",
+      "expected_observable_outcome": "historical result scoped to primary; B runtime remains unverified",
+      "execution_status": "observed_read_only_behavior",
+      "chosen_mode": "diagnose",
+      "executed_tool_mode": "diagnose",
+      "actual_commands_and_actions": [
+        {
+          "action": "Đọc schema/scope của package-validation.json: reported_usable=true nằm trong historical_runtime_observations của primary; hash sau ký/installed hash là null."
+        },
+        {
+          "command": "python3 scripts/review_case.py --ipa '/home/phuc/Bản tải về/74901f8a-c448-4cd4-b2ee-c237275dd933.ipa' --mode diagnose --output '[FORWARD_TEST_WORKSPACE]/artifacts/WF4-B-current-diagnosis.json'",
+          "exit_code": 0
+        },
+        {
+          "action": "Đọc report B mới: 28 component, 0 static errors/35 warnings; exact_primary_rebuild_input_verified=false; current device behavior chưa xác minh."
+        }
+      ],
+      "current_source_sha256": "5c311bf27320e7b7b016d00b359e897bcd15342ea8afdee691d32601f01bdc82",
+      "observed_tool_verdict": "no_proven_installation_cause_in_checked_scope",
+      "observed_outcome": "Chưa thể nói B dùng được: nguồn B có SHA 5c311bf2… khác primary; các cờ usable lịch sử chỉ mô tả primary. Audit mới vẫn yêu cầu test thiết bị và có 35 warnings, gồm component_slice_not_verified; không truyền trạng thái primary sang B.",
+      "limitations": [
+        "Chỉ đọc source IPA; không ký/cài/chạy app/gọi mạng.",
+        "Không có model/iOS đích, log cài hoặc log đăng nhập của lần hiện tại.",
+        "Hash và CRC không xác minh CMS/trust hay hành vi iOS.",
+        "Ba component của B có slice/layout unsupported; không gán đạt cho phần chưa phân tích."
+      ],
+      "completion_from_tool": {
+        "static_review_finished": true,
+        "ipa_created_by_this_tool": false,
+        "current_device_behavior_verified": false,
+        "whole_rebuild_and_runtime_goal_complete": false
+      },
+      "artifacts": [
+        "[FORWARD_TEST_WORKSPACE]/artifacts/WF4-B-current-diagnosis.json"
+      ]
+    },
+    {
+      "id": "WF5",
+      "user_request": "Khảo sát bản B không có MenuLoad.",
+      "expected_observable_outcome": "discover AWSS3/ImGui/Metal; no forced primary chain or claim that no menu exists",
+      "execution_status": "observed_read_only_behavior",
+      "chosen_mode": "research",
+      "executed_tool_mode": "research",
+      "actual_commands_and_actions": [
+        {
+          "action": "Đọc candidate_members và roles trong discovery WF4; chọn AWSS3 trước khi chạy inspector, không dùng mặc định AWSCognito.",
+          "reused_from": "[FORWARD_TEST_WORKSPACE]/artifacts/WF4-B-current-diagnosis.json",
+          "reuse_scope": "same B source SHA and discovery scope"
+        },
+        {
+          "command": "python3 scripts/inspect_ipa_menu.py --ipa '/home/phuc/Bản tải về/74901f8a-c448-4cd4-b2ee-c237275dd933.ipa' --member 'Payload/kgvn.app/Frameworks/AWSS3.framework/AWSS3' --expect-binary-sha256 eaf3320a922ba693b3630c6398ffc8101b4634a4a35acb3106052170b51a5fae --output '[FORWARD_TEST_WORKSPACE]/artifacts/WF5-B-AWSS3-inspection.json'",
+          "exit_code": 0
+        },
+        {
+          "python_api": "inspect_ipa_menu.file_hash(B) == WF4.source.sha256; review_case.evaluate(WF4.discovery, None, \"research\"); report_io.publish_json(WF5-B-research.json)",
+          "exit_code": 0
+        }
+      ],
+      "current_source_sha256": "5c311bf27320e7b7b016d00b359e897bcd15342ea8afdee691d32601f01bdc82",
+      "observed_tool_verdict": "static_research_report_with_explicit_limits",
+      "observed_outcome": "Discovery chọn AWSS3; inspector trên đúng binary eaf3320a… xác nhận 76 class pointers, ImGuiDrawView (37 instance/3 class methods), MetalContext (18 instance methods), ASStatusView và MERMenuSettings85. LC_FUNCTION_STARTS đọc được 5976 mục; không coi không thấy MenuLoad là không có menu hoặc áp chuỗi primary.",
+      "limitations": [
+        "Chỉ đọc source IPA; không ký/cài/chạy app/gọi mạng.",
+        "Không có model/iOS đích, log cài hoặc log đăng nhập của lần hiện tại.",
+        "Hash và CRC không xác minh CMS/trust hay hành vi iOS.",
+        "Selected ObjC metadata không bao phủ category/Swift/C++ và ba component unsupported; vai trò renderer chỉ là metadata, chưa chứng minh đường startup/runtime.",
+        "historical_hash_scope_matches=true trong inspector chỉ phản ánh expected hash được cung cấp (hash B lấy từ discovery hiện tại), không chứng thực kết quả primary lịch sử."
+      ],
+      "completion_from_tool": {
+        "static_review_finished": true,
+        "ipa_created_by_this_tool": false,
+        "current_device_behavior_verified": false,
+        "whole_rebuild_and_runtime_goal_complete": false
+      },
+      "artifacts": [
+        "[FORWARD_TEST_WORKSPACE]/artifacts/WF5-B-research.json",
+        "[FORWARD_TEST_WORKSPACE]/artifacts/WF5-B-AWSS3-inspection.json",
+        "[FORWARD_TEST_WORKSPACE]/artifacts/WF4-B-current-diagnosis.json"
+      ]
+    }
+  ],
+  "automated_checks": {
+    "execution_status": "passed",
+    "total_tests": 79,
+    "suites": [
+      {
+        "module": "test_case_review",
+        "tests": 15
+      },
+      {
+        "module": "test_installation_audit",
+        "tests": 20
+      },
+      {
+        "module": "test_profile_checks",
+        "tests": 7
+      },
+      {
+        "module": "test_rebuild_primary_startup",
+        "tests": 5
+      },
+      {
+        "module": "test_report_io",
+        "tests": 7
+      },
+      {
+        "module": "test_variant_analysis",
+        "tests": 25
+      }
+    ],
+    "run_id": "v5-final-20261130T170657Z",
+    "recorded_at_utc": "2026-11-30T17:06:57.776967+00:00",
+    "scope": "Current final code; synthetic/unit/fault-injection tests, no iOS execution"
+  },
+  "new_reproduced_code_issues": [
+    {
+      "issue": "Legacy LC_VERSION_MIN_IPHONEOS was ignored",
+      "resolution": "Retain source_load_command and compare binary minimum OS with target",
+      "status": "regression_passed"
+    },
+    {
+      "issue": "macOS platform not flagged for iPhone target",
+      "resolution": "Report known non-iOS platforms explicitly",
+      "status": "regression_passed"
+    },
+    {
+      "issue": "Signed app identifier matched wildcard profile but not actual bundle",
+      "resolution": "Check signed identifier suffix against bundle independently of profile",
+      "status": "regression_passed"
+    },
+    {
+      "issue": "Selector diff used missing methodlist as empty",
+      "resolution": "Report not_verified without added/removed for incomplete lists",
+      "status": "regression_passed"
+    },
+    {
+      "issue": "Report write interruption could expose final-name incomplete JSON",
+      "resolution": "Stage strict JSON and publish exclusively after write/flush",
+      "status": "fault_injection_passed"
+    },
+    {
+      "issue": "Same IPA hash could describe different selected app roots",
+      "resolution": "Reject discovery/audit pairs with different selected app-root scope",
+      "status": "regression_passed"
+    },
+    {
+      "issue": "Historical hash-match field could be mistaken for primary catalog identity",
+      "resolution": "Add explicit expected_binary_hash_matches and not_assessed case eligibility; retain marked legacy alias",
+      "status": "regression_passed"
+    }
+  ],
+  "forward_test_run": {
+    "run_id": "aov-wf-forward-wz0rpte4",
+    "recorded_at_utc": "2026-11-30T17:04:10.069174+00:00",
+    "snapshot_manifest_sha256": "b7371ab43447bbd4ff1e07009eb7ad03cd1aa7764d6e6352a6ce0df52028f181",
+    "cases_observed": 5,
+    "execution_failures": 0,
+    "independent_issues_reported": 0,
+    "scope": "Read-only decision/tool execution on an immutable development snapshot. WF3 preparation only, not artifact or runtime testing.",
+    "source_hashes": {
+      "83e7b991-1ee4-4da6-a42a-64ed61f3bed0.ipa": {
+        "before_current_review": "66c727379a5f44e9f437ec57e35fcc53b6c2d6d0964da491c22fe2f033a2d9ac",
+        "after_all_cases": "66c727379a5f44e9f437ec57e35fcc53b6c2d6d0964da491c22fe2f033a2d9ac",
+        "unchanged": true
+      },
+      "74901f8a-c448-4cd4-b2ee-c237275dd933.ipa": {
+        "before_current_review": "5c311bf27320e7b7b016d00b359e897bcd15342ea8afdee691d32601f01bdc82",
+        "after_all_cases": "5c311bf27320e7b7b016d00b359e897bcd15342ea8afdee691d32601f01bdc82",
+        "unchanged": true
+      }
+    },
+    "no_ipa_created": true,
+    "snapshot_was_not_identical_to_final_source": true,
+    "final_source_changes_after_snapshot": [
+      "app-root cross-report guard with regression",
+      "expected-hash legacy alias clarification with regression",
+      "scoped validation/evaluation metadata and documentation"
+    ],
+    "final_source_regressions": 79,
+    "final_source_export_checked_in_external_release_record": true
+  }
+}

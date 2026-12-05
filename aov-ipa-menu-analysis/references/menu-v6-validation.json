@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "package_revision": 6,
+  "recorded_at_utc": "2026-12-01T04:42:01.937720+00:00",
+  "scope": "Current research, structural export and original UIKit source preparation. No IPA modification or native build.",
+  "fresh_input_verification": {
+    "report_directory": "artifacts/reports/menu-v6-20261201T042922Z",
+    "report": "inputs.json",
+    "paths": 4,
+    "unique_ipa_hashes": 3,
+    "duplicate_inputs": 1,
+    "macho_components": {
+      "primary": 26,
+      "A": 26,
+      "B": 28
+    },
+    "after_report": "artifacts/reports/menu-v6-20261201T042922Z/source-after.json",
+    "all_four_sources_unchanged_after_work": true
+  },
+  "deep_code_research": {
+    "report": "artifacts/reports/menu-core-research-v6.json",
+    "bytes": 2071393,
+    "sha256": "05068043a3f3389fc85d396754952b208347b7980ae3c03e921200d8ae9aa384",
+    "objc_methods_inspected": 90,
+    "additional_configuration_helpers": 2,
+    "objc_method_full_windows": 89,
+    "objc_method_truncated_windows": 1,
+    "source_hashes_unchanged": true,
+    "source": "references/menu-core-research-v6.md"
+  },
+  "structural_exports": {
+    "execution_status": "observed_current_sources",
+    "reports": {
+      "primary": {
+        "path": "artifacts/reports/menu-v6-20261201T042922Z/primary-menu-model.json",
+        "bytes": 1732915,
+        "sha256": "07b4c8d18f9525e6bd9b5c7da26e2a65e83a36bf19dc2357449bfe173a638275",
+        "inventory_classes": 82,
+        "selected_classes": 18,
+        "methods": 417,
+        "properties": 138,
+        "ivars": 131,
+        "method_types_parsed": 417,
+        "fingerprinted_intervals": 417,
+        "slice_status": "partial",
+        "unresolved_categories": 7
+      },
+      "A": {
+        "path": "artifacts/reports/menu-v6-20261201T042922Z/A-menu-model.json",
+        "bytes": 1490367,
+        "sha256": "195b5cc0b47e76b6093b7620c8344c73be6e1011062b8b3a0d37e5934bc5db15",
+        "inventory_classes": 57,
+        "selected_classes": 15,
+        "methods": 381,
+        "properties": 130,
+        "ivars": 123,
+        "method_types_parsed": 381,
+        "fingerprinted_intervals": 381,
+        "slice_status": "partial",
+        "unresolved_categories": 6
+      },
+      "B": {
+        "path": "artifacts/reports/menu-v6-20261201T042922Z/B-menu-model.json",
+        "bytes": 713606,
+        "sha256": "f629009388a6f9984437cda7fda134bcbf213518157b6dbbbace2206af24b6cd",
+        "inventory_classes": 76,
+        "selected_classes": 3,
+        "methods": 62,
+        "properties": 18,
+        "ivars": 14,
+        "method_types_parsed": 62,
+        "fingerprinted_intervals": 62,
+        "slice_status": "partial",
+        "unresolved_categories": 6
+      }
+    },
+    "metadata_not_semantic_feature_proof": true
+  },
+  "python_regressions": {
+    "path": "artifacts/reports/menu-v6-20261201T042922Z/python-regressions.json",
+    "bytes": 2059,
+    "sha256": "01bc9e51cb5ef7f86f9234d89cfafd39713e142826e39f348cc4a5499c3d38a6",
+    "execution_status": "passed",
+    "tests": 111,
+    "suites": {
+      "test_case_review": 15,
+      "test_installation_audit": 20,
+      "test_menu_model": 19,
+      "test_native_menu": 13,
+      "test_profile_checks": 7,
+      "test_rebuild_primary_startup": 5,
+      "test_report_io": 7,
+      "test_variant_analysis": 25
+    },
+    "native_tests_included_in_count": false
+  },
+  "forward_test": {
+    "path": "artifacts/reports/menu-v6-20261201T042922Z/independent-forward-test.json",
+    "bytes": 12604,
+    "sha256": "3cb3dd3962dd5b52a503085a41ac46331e466f9abdc592b61aa175d19e3122c7",
+    "execution_status": "observed",
+    "case_count": 10,
+    "custom_config_tabs": 3,
+    "custom_config_items": 4,
+    "config_not_copied_from_example": true,
+    "native_build_or_ipa_integration_tested": false,
+    "durable_generated_source_directory": "artifacts/generated/native-menu-v6-custom",
+    "scope": "Source preparer/exporter behavior on final Python/native source snapshot. Final validation metadata/docs and release packaging are separate checks."
+  },
+  "native_menu_kit": {
+    "original_source_created": true,
+    "json_schema_version": 1,
+    "example_tabs": 5,
+    "example_controls": 9,
+    "ios_minimum": "13.0",
+    "objective_c_compile_verified": false,
+    "native_xctest_cases_provided": 6,
+    "native_xctest_executed": false,
+    "simulator_or_iphone_execution": false,
+    "original_game_features_implemented": false
+  },
+  "integration": {
+    "source_preparation": "observed_example_and_custom_schema",
+    "target_assessment_only": true,
+    "universal_binary_injector_created": false,
+    "any_ipa_modified": false,
+    "signing_performed": false,
+    "native_visual_qa_performed": false,
+    "example_preparation": {
+      "path": "artifacts/generated/native-menu-v6-primary/menu-preparation.json",
+      "bytes": 9012,
+      "sha256": "5065e9638ab11305ce34ed20f05947d087092dbfba5b2a257ab1473b300aac6d"
+    },
+    "custom_preparation": {
+      "path": "artifacts/generated/native-menu-v6-custom/menu-preparation.json",
+      "bytes": 10281,
+      "sha256": "df8f65b6227e17de4a103d136a022adf927a72e87488c57838a9f5c1160be022"
+    }
+  },
+  "remaining_limits": [
+    "Full Objective-C/C++/IL2CPP source recovery not achieved.",
+    "External category bindings, chained fixups/PAC and dynamic providers remain unresolved.",
+    "The large B renderer was only partially scanned.",
+    "Feature consumers and game behavior were not fully reconstructed.",
+    "Native source integration needs host source/APIs, Xcode/iOS SDK, signing and device tests."
+  ],
+  "documentation_checks": {
+    "local_markdown_links_checked": 47,
+    "missing_local_links": 0,
+    "skill_frontmatter_quick_validate": "passed",
+    "privacy_plist_and_example_json_parsed": true,
+    "native_source_static_review_only": true
+  }
+}

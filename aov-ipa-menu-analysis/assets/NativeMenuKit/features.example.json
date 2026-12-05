@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "features": [
+    {"id": "gridVisible", "type": "toggle"},
+    {"id": "gridOpacity", "type": "slider"},
+    {"id": "gridSpacing", "type": "slider"},
+    {"id": "theme", "type": "choice"},
+    {"id": "noteText", "type": "text"},
+    {"id": "noteVisible", "type": "toggle"},
+    {"id": "noteTextSize", "type": "slider"},
+    {"id": "noteColor", "type": "choice"},
+    {"id": "counterVisible", "type": "toggle"},
+    {"id": "counterIncrement", "type": "action"},
+    {"id": "counterReset", "type": "action"},
+    {"id": "showModuleInfo", "type": "action"}
+  ]
+}

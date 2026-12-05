@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "namespace": "org.example.NativeMenuCustomV8",
+  "title": "My custom tools",
+  "appearance": {"style": "system", "accent_color": "#6154D9", "panel_width": 360, "panel_height": 540, "font_size": 16, "bubble_size": 52},
+  "tabs": [
+    {"id": "badge", "title": "Badge", "items": [
+      {"id": "badgeVisible", "title": "Show badge", "type": "toggle", "default": true},
+      {"id": "badgeText", "title": "Badge text", "type": "text", "max_length": 80, "default": "My own feature"},
+      {"id": "badgeIncrement", "title": "Increment badge count", "type": "action"},
+      {"id": "badgeReset", "title": "Reset badge count", "type": "action"}
+    ]},
+    {"id": "pending", "title": "Host adapter", "items": [
+      {"id": "hostIntegrationPending", "title": "App-specific integration", "type": "action", "enabled": false, "disabled_reason": "This control requires an app-owned API and has no feature adapter in this example."}
+    ]}
+  ]
+}

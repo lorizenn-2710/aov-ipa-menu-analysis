@@ -16,10 +16,70 @@
   "control_factory_binding_candidates": 27,
   "runtime_validation": {
     "user_reported_usable": true,
-    "independently_tested_each_feature_on_ios": false
+    "independently_tested_each_feature_on_ios": false,
+    "latest_reproduced_primary_user_reported_install_succeeded": true,
+    "latest_reproduced_primary_signed_hash_verified": false,
+    "latest_reproduced_primary_per_feature_results_available": false
   },
   "limits": [
     "Counts include getters/setters, labels, notes and keys; they are not counts of independently working gameplay features.",
     "Dynamic catalog/macro entries and indirect consumers may not be fully resolved."
-  ]
+  ],
+  "scope": "Historical primary menu catalog counts; v6 exports and kit have separate coverage below.",
+  "v6_research_and_menu_source": {
+    "evidence": "references/menu-v6-validation.json",
+    "structural_methods_by_source": {
+      "primary": 417,
+      "A": 381,
+      "B": 62
+    },
+    "deep_objc_method_windows": 90,
+    "configuration_helpers": 2,
+    "truncated_method_windows": 1,
+    "menu_kit_max_tabs": 8,
+    "menu_kit_control_types": [
+      "toggle",
+      "slider",
+      "choice",
+      "action"
+    ],
+    "native_runtime_verified": false
+  },
+  "v7_native_integration": {
+    "evidence": "references/menu-v7-validation.json",
+    "additional_primary_state_keys_reviewed": 8,
+    "additional_bounded_code_windows": 19,
+    "native_compile_link_verified": true,
+    "target_ipas_created": 3,
+    "original_demo_ipas_created": 2,
+    "native_xctest_executed": false,
+    "iOS_runtime_verified": false,
+    "core_game_logic_fully_recovered": false,
+    "demo_basic_interactions_user_reported": true,
+    "demo_user_report_reference": "references/demo-device-observation-v7.json",
+    "target_game_runtime_verified": false
+  },
+  "v8_custom_features_and_layout": {
+    "evidence": "references/menu-v8-validation.json",
+    "control_types": [
+      "toggle",
+      "slider",
+      "choice",
+      "action",
+      "text"
+    ],
+    "default_handlers": 12,
+    "custom_example_handlers": 4,
+    "independent_custom_factory_handlers": 3,
+    "bounded_original_ui_methods": 24,
+    "readable_instruction_records": 15722,
+    "ui_api_argument_records": 106,
+    "framework_variants_compiled_linked": 3,
+    "own_demo_ipas_packaged": 6,
+    "independent_forward_demo_ipas_packaged": 2,
+    "native_xctest_executed": false,
+    "v8_ios_runtime_observed": false,
+    "original_full_source_recovered": false,
+    "pixel_identity_verified": false
+  }
 }

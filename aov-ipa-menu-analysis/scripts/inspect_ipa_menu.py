@@ -14,7 +14,9 @@ import re
 import struct
 import sys
 import zipfile
+import zlib
 import plistlib
+from xml.parsers.expat import ExpatError
 
 
 MAX_SOURCE = 4 * 1024**3
@@ -31,6 +33,10 @@ DEFAULT_LABELS = (
 )
 SELECTOR = re.compile(r'(?:[A-Za-z_$][A-Za-z0-9_$:]{0,255}|\.cxx_(?:construct|destruct))\Z')
 CLASS_NAME = re.compile(r'[A-Za-z_$][A-Za-z0-9_$.]{0,255}\Z')
+RESEARCH_CLASSES = frozenset({
+    'ASStatusView', 'APIClientOverlayViewController', 'APIClientOverlayWindow',
+    'ImGuiDrawView', 'MetalContext', 'ASRealtimeSocket', 'ASTime',
+})
 
 
 class Unsupported(ValueError):
@@ -156,7 +162,7 @@ def macho_slices(data):
 
 
 class Mach64:
-    def __init__(self, whole, base, size):
+    def __init__(self, whole, base, size, *, parse_functions=True):
         self.data = memoryview(whole)[base:base + size]
         self.base = base
         magic = bytes(self.data[:4])
@@ -224,7 +230,17 @@ class Mach64:
             position += length
         if position != 32 + command_bytes:
             self.warnings.append('Load-command bytes contain trailing data')
-        self.read_function_starts()
+        self.function_parse_status = 'not_parsed'
+        self.function_parse_error = None
+        if parse_functions:
+            try:
+                self.read_function_starts()
+                self.function_parse_status = 'parsed' if self.function_info else 'absent'
+            except Unsupported as error:
+                self.function_starts = []
+                self.function_parse_status = 'unsupported'
+                self.function_parse_error = str(error)
+                self.warnings.append('Function-start parsing unsupported; header/metadata inspection continues')
 
     def unpack(self, fmt, offset):
         return struct.unpack(self.endian + fmt,
@@ -256,8 +272,8 @@ class Mach64:
         stream = checked_region(self.data, offset, size)
         text = next((s for s in self.segments if s['name'] == '__TEXT'), None)
         if not text:
-            self.warnings.append('Function-start data has no __TEXT segment base')
-            return
+            raise Unsupported('Function-start data has no __TEXT segment base')
+        terminated = False
         position, address = 0, text['va']
         while position < len(stream):
             delta, shift = 0, 0
@@ -273,12 +289,15 @@ class Mach64:
             else:
                 raise Unsupported('Oversized function-start ULEB128')
             if delta == 0:
+                terminated = True
                 break
             address += delta
             self.va_offset(address)
             self.function_starts.append(address)
             if len(self.function_starts) > MAX_FUNCTIONS:
                 raise Unsupported('Function-start count exceeds its limit')
+        if not terminated:
+            raise Unsupported('Function-start stream has no terminating zero')
 
     def address_record(self, address):
         result = {'unslid_vm_address': hex(address)}
@@ -286,6 +305,9 @@ class Mach64:
             result['file_offset'] = hex(self.base + self.va_offset(address))
         except Unsupported:
             result['file_offset'] = None
+        if self.function_parse_status != 'parsed':
+            result['listed_in_lc_function_starts'] = None
+            return result
         index = bisect.bisect_left(self.function_starts, address)
         exact = index < len(self.function_starts) and self.function_starts[index] == address
         result['listed_in_lc_function_starts'] = exact
@@ -344,7 +366,7 @@ class Mach64:
             try:
                 address, = self.va_unpack('Q', section['va'] + i * 8)
                 name, isa, methods = self.class_record(address)
-                if 'menu' not in name.lower() and name not in {'ASStatusView', 'APIClientOverlayViewController', 'APIClientOverlayWindow'}:
+                if 'menu' not in name.lower() and name not in RESEARCH_CLASSES:
                     continue
                 item = {'name': name, 'class_metadata': self.address_record(address)}
                 try:
@@ -358,7 +380,7 @@ class Mach64:
                 unresolved += 1
         return {'class_pointer_count': section['size'] // 8, 'selected_classes': result,
                 'unresolved_class_count': unresolved,
-                'scope': 'Class names containing menu, plus selected status/overlay classes; categories are not parsed'}
+                'scope': 'Class names containing menu, plus selected status/overlay/renderer classes; categories are not parsed'}
 
     def labels(self, allowed):
         result = []
@@ -395,7 +417,9 @@ class Mach64:
                 'encryption_commands': self.encryption,
                 'fairplay_note': 'cryptid=0 means no active marker in that command; it does not exclude custom protection',
                 'section_count': len(self.sections), 'symbol_record_count': self.sym_count,
-                'lc_function_start_count': len(self.function_starts),
+                'lc_function_start_count': len(self.function_starts) if self.function_parse_status == 'parsed' else None,
+                'function_starts_status': self.function_parse_status,
+                'function_starts_error': self.function_parse_error,
                 'objc_menu_metadata': self.menu_classes(), 'allowlisted_labels': self.labels(labels),
                 'warnings': self.warnings}
 
@@ -407,7 +431,7 @@ def main():
     sources.add_argument('--binary', type=Path)
     parser.add_argument('--member', help='Explicit ZIP member to inspect; only valid with --ipa')
     parser.add_argument('--label', action='append', default=[], help='Additional exact public UI label, at most 80 characters')
-    parser.add_argument('--expect-binary-sha256', help='Optional hash scope for historical case references')
+    parser.add_argument('--expect-binary-sha256', help='Compare with a caller-supplied hash; does not establish historical catalog applicability')
     parser.add_argument('--output', type=Path, help='New JSON report; an existing file is never overwritten')
     args = parser.parse_args()
     if args.member and not args.ipa:
@@ -426,6 +450,9 @@ def main():
         report = {'schema_version': 1, 'tool': 'read-only-ipa-menu-inspector', 'source': source,
                   'binary_sha256': binary_hash, 'expected_binary_sha256': expected,
                   'historical_hash_scope_matches': binary_hash == expected if expected else None,
+                  'expected_binary_hash_matches': binary_hash == expected if expected else None,
+                  'historical_hash_scope_field_is_legacy_expected_hash_alias': True,
+                  'case_reference_eligibility': 'not_assessed',
                   'address_convention': 'unslid VM addresses are slice virtual addresses; file offsets include the fat-slice base',
                   'slices': [],
                   'limits': {'no_extraction': True, 'no_network': True, 'no_execution': True,
@@ -437,14 +464,13 @@ def main():
             except Unsupported as error:
                 report['slices'].append({'slice_file_offset': hex(base), 'slice_bytes': size,
                                          'unsupported': str(error)})
-        text = json.dumps(report, ensure_ascii=False, indent=2) + '\n'
         if args.output:
-            with args.output.open('x', encoding='utf-8') as stream:
-                stream.write(text)
+            from report_io import publish_json
+            publish_json(args.output, report)
         else:
-            sys.stdout.write(text)
+            sys.stdout.write(json.dumps(report, ensure_ascii=False, indent=2, allow_nan=False) + '\n')
         return 0
-    except (OSError, ValueError, zipfile.BadZipFile, plistlib.InvalidFileException, struct.error) as error:
+    except (OSError, ValueError, RuntimeError, zlib.error, zipfile.BadZipFile, plistlib.InvalidFileException, ExpatError, struct.error) as error:
         print(json.dumps({'error_type': type(error).__name__, 'message': str(error)}), file=sys.stderr)
         return 2
 

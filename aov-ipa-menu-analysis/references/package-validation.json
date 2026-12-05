@@ -1,13 +1,360 @@
 {
-  "skill_frontmatter_valid": true,
-  "all_skill_reference_paths_exist": true,
-  "inspector_stdlib_only": true,
-  "inspector_ipa_and_binary_outputs_match": true,
-  "original_source_hash_scope_matches": true,
-  "parsed_class_pointer_count": 82,
-  "parsed_function_start_count": 4399,
-  "parsed_TDMenuController_method_count": 153,
-  "no_unresolved_selected_method_lists": true,
-  "ios_runtime_tested_independently": false,
-  "user_reported_app_usable": true
+  "schema_version": 2,
+  "package_revision": 8,
+  "interpretation": "These are scoped verification records. Inventory verification does not rerun assertions or validate package origin. Historical runtime observations and authorization are not current-run evidence.",
+  "current_toolchain_validation": {
+    "run_id": "v8-final-20261201T120210Z",
+    "recorded_at_utc": "2026-12-01T12:02:10.926370+00:00",
+    "scope": "Python regression, actual native feature registry builds and original standalone demo packaging; independent custom-factory forward test. No v8 signing or iOS execution.",
+    "regression_tests": 168,
+    "all_passed": true,
+    "suites": [
+      {
+        "module": "test_build_native_menu",
+        "tests": 5
+      },
+      {
+        "module": "test_case_review",
+        "tests": 15
+      },
+      {
+        "module": "test_embed_native_menu",
+        "tests": 18
+      },
+      {
+        "module": "test_feature_manifest",
+        "tests": 6
+      },
+      {
+        "module": "test_installation_audit",
+        "tests": 20
+      },
+      {
+        "module": "test_menu_demo",
+        "tests": 3
+      },
+      {
+        "module": "test_menu_layout",
+        "tests": 14
+      },
+      {
+        "module": "test_menu_model",
+        "tests": 19
+      },
+      {
+        "module": "test_menu_schema_v8",
+        "tests": 8
+      },
+      {
+        "module": "test_menu_study",
+        "tests": 3
+      },
+      {
+        "module": "test_native_menu",
+        "tests": 13
+      },
+      {
+        "module": "test_profile_checks",
+        "tests": 7
+      },
+      {
+        "module": "test_rebuild_primary_startup",
+        "tests": 5
+      },
+      {
+        "module": "test_report_io",
+        "tests": 7
+      },
+      {
+        "module": "test_variant_analysis",
+        "tests": 25
+      }
+    ],
+    "evidence_reference": "references/menu-v8-validation.json",
+    "native_compile_verified": true,
+    "native_link_verified": true,
+    "target_ipa_artifacts": 1,
+    "original_demo_ipa_artifacts": 6,
+    "independent_new_factory_forward_test": true,
+    "public_class_consumer_link_verified": true,
+    "native_xctest_cases_provided": 23,
+    "native_xctest_executed": false,
+    "device_menu_visible_or_interaction_verified": false,
+    "signing_or_device_trust_verified": false,
+    "full_user_runtime_goal_complete": false,
+    "original_source_recovered": false,
+    "pixel_exact_original_ui_verified": false,
+    "export_verification_record": "External artifacts/reports/menu-v8/release.json binds the exported package and relocated verification; not included recursively."
+  },
+  "historical_validation_snapshots": [
+    {
+      "package_revision": 4,
+      "recorded_at_utc": "2026-11-30T16:48:21.901329+00:00",
+      "scope": "Assertions accumulated through package revision 4; primary runtime flags refer only to the historical primary artifact",
+      "evidence_references": [
+        "references/primary-rebuild-evidence.json",
+        "references/variant-research.json",
+        "references/installation-evidence.json"
+      ],
+      "assertions": {
+        "skill_frontmatter_valid": true,
+        "all_skill_reference_paths_exist": true,
+        "inspector_stdlib_only": true,
+        "inspector_ipa_and_binary_outputs_match": true,
+        "original_source_hash_scope_matches": true,
+        "parsed_class_pointer_count": 82,
+        "parsed_function_start_count": 4399,
+        "parsed_TDMenuController_method_count": 153,
+        "no_unresolved_selected_method_lists": true,
+        "ios_runtime_tested_independently": false,
+        "user_reported_app_usable": true,
+        "package_revision": 4,
+        "python_minimum": "3.11",
+        "rebuild_script_stdlib_only": true,
+        "validator_script_stdlib_only": true,
+        "reproduced_historical_ipa_and_binary": true,
+        "original_source_unchanged_after_rebuild": true,
+        "only_expected_member_changed": true,
+        "source_hash_mismatch_rejected": true,
+        "existing_output_directory_rejected": true,
+        "latest_user_reported_iphone_install_succeeded": true,
+        "latest_user_reported_usable": true,
+        "latest_user_report_is_not_independent_runtime_verification": true,
+        "self_contained_relocated_forward_test_passed": true,
+        "forward_test_python": "3.14.4",
+        "independent_archive_and_instruction_diff_check_passed": true,
+        "package_validator_detects_tampered_missing_and_unlisted_files": true,
+        "reusable_prompt_paths_exist": true,
+        "variant_discovery_stdlib_only": true,
+        "variant_analysis_inputs": 3,
+        "variant_component_counts": {
+          "primary": 26,
+          "A": 26,
+          "B": 28
+        },
+        "variant_regression_tests_passed": 22,
+        "variant_independent_cli_and_error_review_passed": true,
+        "function_start_error_preserves_header_and_null_count": true,
+        "unknown_variants_not_automatically_patchable": true,
+        "primary_rebuilder_relocated_forward_test_revision": 2,
+        "profile_regression_tests_passed": 6,
+        "installation_regression_tests_passed": 16,
+        "rebuild_regression_tests_passed": 5,
+        "total_shipped_regression_tests": 49,
+        "all_regression_tests_passed": true,
+        "installation_auditor_stdlib_only": true,
+        "signature_hash_checks_are_not_cms_trust_verification": true,
+        "original_and_before_resign_output_audited": true,
+        "new_ios_runtime_tests_performed": false
+      }
+    },
+    {
+      "package_revision": 5,
+      "scope": "Previous v5 validation record, preserved during v6 update",
+      "validation_record": {
+        "run_id": "v5-final-20261130T170657Z",
+        "recorded_at_utc": "2026-11-30T17:06:57.776967+00:00",
+        "scope": "Current shipped toolchain source, bound to file hashes in manifest. No new production IPA rebuild or iOS test.",
+        "regression_tests": 79,
+        "all_passed": true,
+        "suites": [
+          {
+            "module": "test_case_review",
+            "tests": 15
+          },
+          {
+            "module": "test_installation_audit",
+            "tests": 20
+          },
+          {
+            "module": "test_profile_checks",
+            "tests": 7
+          },
+          {
+            "module": "test_rebuild_primary_startup",
+            "tests": 5
+          },
+          {
+            "module": "test_report_io",
+            "tests": 7
+          },
+          {
+            "module": "test_variant_analysis",
+            "tests": 25
+          }
+        ],
+        "evidence_reference": "references/workflow-evaluations.json",
+        "independent_behavior_cases_observed": 5,
+        "behavior_scope": "Development snapshot; WF3 preparation only. Final code regressions and export are separate checks.",
+        "export_verification_record": "External release report bound to the final ZIP SHA-256; not a self-attestation inside this package."
+      }
+    },
+    {
+      "package_revision": 6,
+      "scope": "V6 source-generation and static research validation, retained separately from v7 native builds",
+      "validation_record": {
+        "run_id": "v6-final-20261201T043916Z",
+        "recorded_at_utc": "2026-12-01T04:39:16.004756+00:00",
+        "scope": "V6 current toolchain sources, fresh IPA research and original menu source preparation; native compilation/signing/device execution not performed.",
+        "regression_tests": 111,
+        "all_passed": true,
+        "suites": [
+          {
+            "module": "test_case_review",
+            "tests": 15
+          },
+          {
+            "module": "test_installation_audit",
+            "tests": 20
+          },
+          {
+            "module": "test_menu_model",
+            "tests": 19
+          },
+          {
+            "module": "test_native_menu",
+            "tests": 13
+          },
+          {
+            "module": "test_profile_checks",
+            "tests": 7
+          },
+          {
+            "module": "test_rebuild_primary_startup",
+            "tests": 5
+          },
+          {
+            "module": "test_report_io",
+            "tests": 7
+          },
+          {
+            "module": "test_variant_analysis",
+            "tests": 25
+          }
+        ],
+        "evidence_reference": "references/menu-v6-validation.json",
+        "independent_behavior_cases_observed": 10,
+        "behavior_scope": "Custom 3-tab config, target B, structural export, strict invalid schema and no-clobber checks; metadata-only changes after forward snapshot are separate.",
+        "native_xctest_cases_provided": 6,
+        "native_xctest_executed": false,
+        "native_compile_or_ios_runtime_verified": false,
+        "export_verification_record": "External release report bound to final ZIP hash; not self-attested by package inventory."
+      }
+    },
+    {
+      "package_revision": 7,
+      "scope": "Prior v7 validation preserved during v8 update; user reports apply only to named v7 artifacts.",
+      "validation_record": {
+        "run_id": "v7-final-20261201T051238Z",
+        "recorded_at_utc": "2026-12-01T05:12:38.764262+00:00",
+        "scope": "V7 Python toolchain, actual native cross-compilation/link, separate IPA packaging, independent static checks. No signing or iOS execution.",
+        "regression_tests": 134,
+        "all_passed": true,
+        "suites": [
+          {
+            "module": "test_build_native_menu",
+            "tests": 5
+          },
+          {
+            "module": "test_case_review",
+            "tests": 15
+          },
+          {
+            "module": "test_embed_native_menu",
+            "tests": 18
+          },
+          {
+            "module": "test_installation_audit",
+            "tests": 20
+          },
+          {
+            "module": "test_menu_model",
+            "tests": 19
+          },
+          {
+            "module": "test_native_menu",
+            "tests": 13
+          },
+          {
+            "module": "test_profile_checks",
+            "tests": 7
+          },
+          {
+            "module": "test_rebuild_primary_startup",
+            "tests": 5
+          },
+          {
+            "module": "test_report_io",
+            "tests": 7
+          },
+          {
+            "module": "test_variant_analysis",
+            "tests": 25
+          }
+        ],
+        "evidence_reference": "references/menu-v7-validation.json",
+        "native_compile_verified": true,
+        "native_link_verified": true,
+        "target_ipa_artifacts": 3,
+        "original_demo_ipa_artifacts": 2,
+        "public_class_consumer_link_verified": true,
+        "native_xctest_cases_provided": 7,
+        "native_xctest_executed": false,
+        "device_menu_visible_or_interaction_verified": false,
+        "signing_or_device_trust_verified": false,
+        "full_user_runtime_goal_complete": false,
+        "export_verification_record": "External release report bound to ZIP hash, separate from in-package metadata.",
+        "user_reported_demo_basic_interactions": true,
+        "user_report_reference": "references/demo-device-observation-v7.json"
+      }
+    }
+  ],
+  "historical_runtime_observations": [
+    {
+      "sample_id": "primary",
+      "evidence_type": "user_report",
+      "source_ipa_sha256": "66c727379a5f44e9f437ec57e35fcc53b6c2d6d0964da491c22fe2f033a2d9ac",
+      "delivered_pre_resign_ipa_sha256": "b0387a7a942e9c970aeb7717c65fc7eaf252d02fdbdce3cbb0fded7ac08bf6bb",
+      "signed_installed_ipa_sha256": null,
+      "installed_binary_sha256": null,
+      "reported_install_succeeded": true,
+      "reported_usable": true,
+      "independently_tested_on_ios": false,
+      "per_feature_results": null,
+      "reference": "references/primary-rebuild-evidence.json",
+      "current_session_authorization": false,
+      "applies_to_new_source_or_installation": false
+    },
+    {
+      "sample_id": "native_menu_v7_demo_legacy_context_association",
+      "evidence_type": "user_report",
+      "reference": "references/demo-device-observation-v7.json",
+      "reported_install_succeeded": true,
+      "reported_basic_menu_interactions_passed": true,
+      "signing_tool_reported": "ESign",
+      "signed_installed_ipa_sha256": null,
+      "installed_binary_sha256": null,
+      "independently_tested_on_ios": false,
+      "applies_to_target_game_ipas": false
+    },
+    {
+      "sample_id": "v7_primary_added_overlay_context_association",
+      "evidence_type": "user_report",
+      "reference": "references/primary-device-observation-v7.json",
+      "reported_host_launch_and_added_menu_work": true,
+      "original_device_code_key_prompt_still_present": true,
+      "original_menu_functional_extraction_achieved": false,
+      "signed_installed_ipa_sha256": null,
+      "independently_tested_on_ios": false
+    }
+  ],
+  "documentation_integration": {
+    "recorded_at_utc": "2026-12-03T13:51:29.146712+00:00",
+    "scope": "Documentation-only integration of execution modes, checkpoint reconciliation and file delivery into the project-local skill. No tool code or IPA changed.",
+    "entrypoint": "SKILL.md",
+    "session_reference": "references/research-session.md",
+    "external_gemini_dependency": false,
+    "new_native_build_or_runtime_test": false,
+    "historical_toolchain_validation_rerun": false
+  }
 }

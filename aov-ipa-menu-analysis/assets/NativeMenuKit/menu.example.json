@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "namespace": "org.example.NativeMenuDemo",
+  "title": "Workspace menu",
+  "tabs": [
+    {
+      "id": "display", "title": "Display",
+      "items": [
+        {"id": "showGrid", "title": "Show layout grid", "type": "toggle", "default": false},
+        {"id": "previewScale", "title": "Preview scale", "type": "slider", "min": 0.5, "max": 2, "default": 1},
+        {"id": "theme", "title": "Preview theme", "type": "choice", "options": ["System", "Light", "Dark"], "default": 0}
+      ]
+    },
+    {
+      "id": "audio", "title": "Audio",
+      "items": [
+        {"id": "soundEnabled", "title": "Preview sound", "type": "toggle", "default": true},
+        {"id": "previewVolume", "title": "Preview volume", "type": "slider", "min": 0, "max": 1, "default": 0.5}
+      ]
+    },
+    {
+      "id": "layout", "title": "Layout",
+      "items": [
+        {"id": "spacing", "title": "Card spacing", "type": "choice", "options": ["Compact", "Comfortable", "Wide"], "default": 1}
+      ]
+    },
+    {
+      "id": "preview", "title": "Preview",
+      "items": [
+        {"id": "animatePreview", "title": "Animate preview", "type": "toggle", "default": false},
+        {"id": "refreshPreview", "title": "Refresh preview", "type": "action"}
+      ]
+    },
+    {
+      "id": "tools", "title": "Tools",
+      "items": [
+        {"id": "showHelp", "title": "Show in-app help", "type": "action"}
+      ]
+    }
+  ]
+}

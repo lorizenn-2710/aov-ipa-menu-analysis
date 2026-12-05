@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "namespace": "org.example.NativeMenuEmbedded",
+  "title": "Native menu",
+  "tabs": [
+    {
+      "id": "appearance",
+      "title": "Appearance",
+      "items": [
+        {"id": "theme", "title": "Appearance", "type": "choice", "options": ["Host default", "Light", "Dark"], "default": 0},
+        {"id": "gridVisible", "title": "Show layout grid", "type": "toggle", "default": false},
+        {"id": "gridOpacity", "title": "Grid opacity", "type": "slider", "min": 0.05, "max": 0.8, "default": 0.25}
+      ]
+    },
+    {
+      "id": "module",
+      "title": "Module",
+      "items": [
+        {"id": "showModuleInfo", "title": "Show module info", "type": "action"}
+      ]
+    }
+  ]
+}

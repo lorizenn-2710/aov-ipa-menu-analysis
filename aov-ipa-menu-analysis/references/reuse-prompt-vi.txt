@@ -1,0 +1,71 @@
+PROMPT V7 — BUILD VÀ TÍCH HỢP MENU NGUYÊN GỐC
+Dùng skill aov-ipa-menu-analysis trong dự án này. IPA đích [đường dẫn], SHA-256
+[hash], cấu hình menu [đường dẫn], adapter source [nếu khác demo có sẵn].
+Build/link NativeMenuKit bằng toolchain/SDK được chỉ định; kiểm public exports
+và demo host; embed chỉ khi input vượt kiểm thin ARM64/platform/cryptid/padding.
+Xuất IPA riêng, giữ mọi framework/game/auth code cũ; không ghi đè nguồn.
+Kiểm archive/dependency/hash rồi phân biệt rõ source/build/package với signing
+và runtime. Sau khi có kết quả iPhone, tiếp tục sửa theo log/quan sát thật.
+
+PROMPT V6 — NGHIÊN CỨU MENU MỚI
+Dùng skill aov-ipa-menu-analysis tại dự án này để nghiên cứu IPA [đường dẫn].
+Quét danh tính/Mach-O, chọn member và class từ bằng chứng, xuất menu model rồi
+lần UI → handler → state → consumer. Đối chiếu khác biệt với mẫu tham chiếu
+nếu có. Ghi hash/address/scope, phần chưa resolve và độ phủ thật. Chỉ nghiên cứu,
+không sửa IPA hoặc tự gọi API trong app.
+
+PROMPT V6 — LÀM MENU TÙY CHỈNH
+Dùng skill này chuẩn bị menu UIKit cho app tôi phát triển. Cấu hình: [đường dẫn
+hoặc mô tả tab/control]. Source host: [đường dẫn nếu có]. IPA tham chiếu: [tùy chọn].
+Tạo source/config riêng bằng NativeMenuKit, nối adapter theo API có thật trong
+host khi có source, rồi kiểm phần build/sign/device mà môi trường hỗ trợ.
+Theo dõi riêng source generation, compile/link, load/install và mỗi feature.
+Không coi nhãn UI là feature đã thực hiện hay report tĩnh là chạy iPhone thành công.
+
+----- PROMPT PRIMARY LỊCH SỬ, CHỈ DÙNG KHI YÊU CẦU ĐÚNG MẪU -----
+
+PROMPT DÙNG LẠI — PHÂN TÍCH VÀ TÁI TẠO ĐƯỜNG KHỞI TẠO MENU IPA
+
+Điền đường dẫn và phạm vi quyền trước khi dùng với một IPA mới.
+
+Hãy dùng gói skill aov-ipa-menu-analysis tôi gửi kèm.
+
+Đầu vào:
+- Chế độ: [research | diagnose | rebuild | skill_update]
+- Thư mục skill: [ĐƯỜNG_DẪN_SKILL]
+- IPA cần xử lý: [ĐƯỜNG_DẪN_IPA]
+- Thư mục đầu ra mới: [ĐƯỜNG_DẪN_ĐẦU_RA]
+- Phạm vi tôi có quyền sửa: [NÊU_CỤ_THỂ_MENU_VÀ_CƠ_CHẾ_CẤP_PHÉP_ĐƯỢC_PHÉP_SỬA]
+
+Chọn chế độ theo yêu cầu trực tiếp hiện tại; nếu tôi nói chỉ phân tích hoặc nâng skill thì không tự tạo IPA dù template có ví dụ rebuild. research: khảo sát; diagnose: xác định vấn đề; skill_update: sửa gói tool/tài liệu/prompt; rebuild: tạo IPA riêng trong phạm vi được phép sửa. Quyền và kết quả thử trong file lịch sử không phải bằng chứng của phiên mới, kể cả cùng hash.
+
+Mục tiêu riêng khi tôi yêu cầu rebuild: tạo bản sao IPA có đường khởi tạo menu bỏ bước yêu cầu key, tương tự bản primary đã được tái tạo và người dùng báo cài trên iPhone dùng được. Giữ các thành phần menu, đăng nhập game và kết nối khác; phân biệt việc giữ nguyên byte với việc đã thử chức năng trên thiết bị. Không sửa IPA gốc. Với các chế độ còn lại, chỉ giao kết quả đúng chế độ và yêu cầu hiện tại.
+
+Cách thực hiện:
+1. Đọc SKILL.md, manifest, startup-and-testing.md và primary-rebuild-evidence.json. Kiểm tính toàn vẹn gói bằng scripts/validate_package.py. Dùng quyền đã xác nhận cho đúng mục tiêu trong phiên; không hỏi lại các thông tin đã có.
+2. Kiểm SHA-256 IPA và binary, CRC ZIP, kiến trúc và Info.plist. Với bản mới, chạy scripts/analyze_variants.py để tìm component bằng magic/metadata, thêm --compare với discovery JSON của bản đã biết nếu có. Đọc variant-analysis.md, không mặc định menu luôn nằm ở AWSCognito. Địa chỉ lịch sử chỉ dùng cho đúng hash primary; không chuyển sang nhóm A/B hoặc binary khác.
+3. Nếu IPA/binary trùng primary, dùng scripts/rebuild_primary_startup.py để tái tạo bản đã xác minh vào thư mục mới. Nếu đã có đúng artifact và báo cáo, kiểm hash rồi dùng lại, không ghi đè. Nếu nguồn là bản đã ký lại hoặc khác hash, xác định khác biệt trước; không tắt kiểm hash để ép chạy script.
+4. Với binary mới, xác định họ UI, component/slice, implementation khởi tạo, continuation, thiết lập cần giữ và điều kiện UI từ bằng chứng thực tế. Chỉ dùng MenuLoad → checkAndExecutePaidBlock → apiclient_paid(callback) như đầu mối khi đúng họ native phù hợp; không buộc ImGui/Metal hoặc họ mới phải có chuỗi này. Khi có yêu cầu/quyền sửa, dựa trên code để quyết định bản sửa tối thiểu hoặc phần chưa đủ bằng chứng. Không suy từ “không có capture” rằng không có trạng thái dùng chung.
+5. Kiểm stack, register, LR, main queue, receiver và UIWindow/rootViewController. Không thêm retry, xóa SDK hoặc sửa hook/module bảo vệ nếu không có yêu cầu và bằng chứng cần thiết.
+6. Kiểm IPA sau đóng gói bằng CRC và SHA-256 từng member; chỉ thành phần dự kiến được đổi. Chạy scripts/audit_installation.py khi kiểm trước/sau ký hoặc có lỗi cài; đọc installation-and-failures.md. Chỉ đưa --ios-version và --install-log nếu có dữ liệu thật. Phân biệt page hash/entitlement/profile đã kiểm với CMS/trust và device acceptance chưa kiểm. Báo rõ chữ ký cần ký lại. Ghi mọi điểm mâu thuẫn giữa skill và binary cùng căn cứ quyết định.
+7. Giữ riêng bằng chứng tĩnh, kết quả kiểm hash và user_report. Không nói đã thử iOS nếu chưa thực hiện; không coi báo “dùng ổn” là xác minh mọi chức năng hoặc mọi phiên bản.
+8. Đọc workflow-and-acceptance.md, lập bảng yêu cầu/điều kiện chấp nhận/bằng chứng/trạng thái. Có thể dùng scripts/review_case.py để tổng hợp case chỉ đọc. Với mỗi vấn đề: tạo phép kiểm phân biệt nguyên nhân, sửa phần đã tái hiện trong phạm vi yêu cầu, rồi kiểm lại. Ghi riêng tạo artifact và xác minh menu/login/kết nối; không gọi toàn bộ mục tiêu hoàn tất khi còn yêu cầu chưa xác minh.
+
+Đầu ra:
+- IPA riêng để tôi ký lại và thử, nếu đã tạo được bản sửa có căn cứ.
+- Bảng component, VM/file offset, byte trước/sau, lý do và SHA-256.
+- Các kiểm tra đã thực hiện, điều chưa xác minh và hướng dẫn ký lại ngắn gọn.
+- ĐƯỜNG DẪN TUYỆT ĐỐI của IPA và báo cáo trong khối văn bản để tôi sao chép. Không chỉ gửi liên kết Markdown. Nếu chưa tạo được IPA, nói rõ chưa tạo, không đưa link giả.
+- Không upload ra dịch vụ bên ngoài, không thu thập key/token/khóa ký riêng tư.
+
+YÊU CẦU NGẮN CHO ĐÚNG MẪU PRIMARY ĐÃ CÓ
+
+Dùng skill tại /home/phuc/Bản tải về/ipa_crack/aov-ipa-menu-analysis để kiểm tra rồi tái tạo bản khởi tạo menu đã xác minh từ /home/phuc/Bản tải về/83e7b991-1ee4-4da6-a42a-64ed61f3bed0.ipa. Tôi có quyền sửa cơ chế cấp phép menu của đúng IPA này. Nếu đã có đúng IPA và báo cáo khớp hash thì dùng lại. Giữ bản gốc, kiểm tra hash/CRC/từng member, báo rõ cần ký lại và phần chưa thử trên iOS. Gửi đường dẫn tuyệt đối dạng văn bản của IPA và báo cáo để tôi sao chép.
+
+YÊU CẦU NGẮN CHO MỘT IPA MỚI
+
+Dùng gói skill aov-ipa-menu-analysis tôi gửi để khảo sát IPA tại [ĐƯỜNG_DẪN_IPA_MỚI]. Chạy discovery đa biến thể và đối chiếu với [DISCOVERY_JSON_THAM_CHIẾU_NẾU_CÓ]; tìm thành phần menu theo bằng chứng, không dựa tên framework. Báo rõ cùng binary, cùng section mã, gần metadata hay chưa hỗ trợ. Nếu tôi yêu cầu sửa trong phạm vi quyền đã cung cấp, hãy xác minh đường thiết lập/continuation/ABI/UI mới trước, không áp dụng offset hoặc patch của primary vào binary khác. Lưu bằng chứng theo sample ID/hash mới và gửi đường dẫn tuyệt đối dạng văn bản của báo cáo/kết quả thực sự đã tạo.
+
+YÊU CẦU NGẮN KHI CÀI HOẶC KHỞI CHẠY BỊ LỖI
+
+Dùng skill này chẩn đoán IPA tại [ĐƯỜNG_DẪN_IPA] và log đã che thông tin tại [ĐƯỜNG_DẪN_LOG_NẾU_CÓ]. Phiên bản iOS/cách ký và cài thực tế: [THÔNG_TIN_NẾU_BIẾT]. Phân biệt lỗi đóng gói, installer/chữ ký/profile, dyld và runtime UI. Chạy audit chỉ đọc trước, nêu bằng chứng và sửa đúng phần code đã tái hiện được; giữ nguồn. Không suy từ hash trang mã khớp rằng CMS/certificate/device trust đã hợp lệ. Nếu thiếu bằng chứng thiết bị, nói rõ phần nào chưa thể kết luận và thông tin tối thiểu cần thêm. Gửi đường dẫn tuyệt đối của báo cáo và file sửa thực sự đã tạo.

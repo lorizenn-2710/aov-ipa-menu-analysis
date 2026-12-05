@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "namespace": "org.example.NativeMenuFunctionalV8",
+  "title": "Native feature menu",
+  "appearance": {"style": "compact-dark", "accent_color": "#4C9AFF", "panel_width": 380, "panel_height": 600, "font_size": 15, "bubble_size": 48},
+  "tabs": [
+    {"id": "appearance", "title": "Appearance", "items": [
+      {"id": "theme", "title": "Host appearance", "type": "choice", "options": ["Host default", "Light", "Dark"], "default": 0},
+      {"id": "noteColor", "title": "Note color", "type": "choice", "options": ["Label", "Blue", "Green", "Orange"], "default": 0},
+      {"id": "noteTextSize", "title": "Note text size", "type": "slider", "min": 12, "max": 32, "default": 16}
+    ]},
+    {"id": "grid", "title": "Grid", "items": [
+      {"id": "gridVisible", "title": "Show layout grid", "type": "toggle", "default": false},
+      {"id": "gridOpacity", "title": "Grid opacity", "type": "slider", "min": 0.05, "max": 0.8, "default": 0.25},
+      {"id": "gridSpacing", "title": "Grid spacing", "type": "slider", "min": 8, "max": 96, "default": 32}
+    ]},
+    {"id": "note", "title": "Note", "items": [
+      {"id": "noteVisible", "title": "Show my note", "type": "toggle", "default": true},
+      {"id": "noteText", "title": "Edit note", "type": "text", "max_length": 160, "default": "This note belongs to the new module."}
+    ]},
+    {"id": "counter", "title": "Counter", "items": [
+      {"id": "counterVisible", "title": "Show local counter", "type": "toggle", "default": true},
+      {"id": "counterIncrement", "title": "Increment counter", "type": "action"},
+      {"id": "counterReset", "title": "Reset counter", "type": "action"}
+    ]},
+    {"id": "info", "title": "Info", "items": [
+      {"id": "showModuleInfo", "title": "Show module info", "type": "action"}
+    ]}
+  ]
+}

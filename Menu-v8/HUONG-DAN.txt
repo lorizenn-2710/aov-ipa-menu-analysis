@@ -1,0 +1,29 @@
+MENU V8 — BẢN ĐỂ THỬ BẰNG ESIGN
+
+1. Thử 01-Menu-chuc-nang.ipa trước. Đây là app demo riêng, không chứa game/UID/key gốc.
+   Có lưới (hiện/ẩn, độ trong, khoảng cách), chủ đề, ghi chú (nội dung, hiện/ẩn,
+   cỡ chữ, màu), bộ đếm (tăng/reset/hiện) và thông tin module: 12 handler.
+2. 02-Menu-custom.ipa dùng bộ 4 handler riêng: chữ trên nhãn, hiện/ẩn, tăng/reset.
+   Cùng loader generic, ID riêng. Có một mục disabled được ghi rõ chưa triển khai.
+3. 03-Menu-giao-dien-nghien-cuu.ipa để đối chiếu cấu trúc 5 tab, công thức layout
+   và một số màu của menu gốc. 28 mục chưa có handler được disable.
+
+Các IPA trước ký, iOS 13+, bạn ký/cài bằng ESign như đã dùng. Chạm ≡ để mở;
+nhập chữ rồi nhấn Xong; thử đổi tab, picker tìm kiếm, kéo/đóng/mở panel.
+Ba app có identity riêng để cài song song. Chưa có kiểm thử thao tác v8 trên iPhone.
+
+Thêm chức năng bằng code:
+  aov-ipa-menu-analysis/assets/NativeMenuKit/NMKCustomFeatures.example.m
+  aov-ipa-menu-analysis/assets/NativeMenuKit/features.custom-example.json
+  aov-ipa-menu-analysis/assets/NativeMenuKit/menu.custom-features-example.json
+  aov-ipa-menu-analysis/references/menu-customization-v8.md
+Build dùng --features-source và --features-manifest, không cần sửa loader.
+Chức năng thật cần handler và API/code tương ứng; đặt tên nút không tự sinh chức năng.
+
+Bản game primary gắn 12 chức năng hiển thị mới:
+/home/phuc/Bản tải về/ipa_crack/artifacts/builds/primary-native-menu-v8-functional/NativeMenuKit-embedded-resign-required.ipa
+Bản này vẫn giữ nguyên xác thực/UID/key và mã game. Cần ký lại.
+
+Mã từ IPA gốc đã đọc có listing ARM64 tại:
+/home/phuc/Bản tải về/ipa_crack/artifacts/generated/original-ui-study-v8/disassembly
+Đây không phải source Objective-C khôi phục đầy đủ, cũng chưa phải bản giống từng pixel.

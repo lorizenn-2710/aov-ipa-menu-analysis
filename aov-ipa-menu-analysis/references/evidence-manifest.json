@@ -12,34 +12,195 @@
   "known_related_test_artifact": {
     "ipa_sha256": "b0387a7a942e9c970aeb7717c65fc7eaf252d02fdbdce3cbb0fded7ac08bf6bb",
     "binary_sha256": "e135d0750e83442a0c4248935c24dfa78a7d94c2741399c7ab30406e5538c851",
-    "relation": "Earlier experimental startup-continuation variant; user reported usable. No feature-by-feature independent iOS verification."
+    "relation": "Historical startup-continuation variant reproduced with identical IPA and binary SHA-256. User subsequently reported iPhone install and usability; no independent per-feature iOS verification.",
+    "reproduction_evidence": "references/primary-rebuild-evidence.json"
   },
   "hash_scope_note": "Changing bundle metadata, signing, or binary content can change hashes. Re-identify methods and references before reusing historical addresses.",
   "redaction": "Evidence copies omit sample API-token values and external URLs. Upload-administration data is excluded.",
   "files_except_this_manifest": {
     "README-vi.txt": {
-      "bytes": 1473,
-      "sha256": "911a3149d8f7b409847a89091d9725d9cc414fba5a94a88d71dc476b200f4433"
+      "bytes": 6262,
+      "sha256": "ab34ea90ab4451848f73212e883de65841f95198fc646244f6cc0419d8b1044f"
     },
     "SKILL.md": {
-      "bytes": 30765,
-      "sha256": "dd412bb46abd0c97b38a1cec6cfe405df8dc2180e33bc54cb60f19cee557c90b"
+      "bytes": 13318,
+      "sha256": "e005fc4a1a54644ff6ad03ec1961e9e86887b76d37b2758e322f1e4e17e7ff1e"
+    },
+    "assets/NativeMenuKit/HostExample.m": {
+      "bytes": 3959,
+      "sha256": "470334ccab3234b50c356a7d3664a94420e0e653b46a9bc223d90f955d24f363"
+    },
+    "assets/NativeMenuKit/NMKAutoLoader.m": {
+      "bytes": 11490,
+      "sha256": "448881f79fdbe5a3343bb558956513bdb16fe0c7df49a7de034582596d9db3c3"
+    },
+    "assets/NativeMenuKit/NMKCustomFeatures.example.m": {
+      "bytes": 3594,
+      "sha256": "72b286f7f6ae03056b2f1f90f6df44d00ca9ad76893a137de458e2577733f0c7"
+    },
+    "assets/NativeMenuKit/NMKDemoApp.m": {
+      "bytes": 4210,
+      "sha256": "9a2d343d570890ca3d5a2d240e12dc1fc3e64c160296c0598d6a3c62e4ee4728"
+    },
+    "assets/NativeMenuKit/NMKDemoFeatures.m": {
+      "bytes": 10338,
+      "sha256": "6a22f5e04f63396cf0f5d40b10acb0ef03ef97821879d0af5f980c8c82946f30"
+    },
+    "assets/NativeMenuKit/NMKFeatureRegistry.h": {
+      "bytes": 2693,
+      "sha256": "c1fc62dedb750b1a57d65f445fadfce66df613321f8648fb60e4674af9bf67d8"
+    },
+    "assets/NativeMenuKit/NMKFeatureRegistry.m": {
+      "bytes": 13946,
+      "sha256": "63bfaeeb33a03e0829c67ca574fcc366ebac4e2e41bf3fd1c9f562a3127e7d19"
+    },
+    "assets/NativeMenuKit/NMKFeatureRegistryTests.m": {
+      "bytes": 7500,
+      "sha256": "c77ef8a6d44754634a46d9287b165a4e21954ab7608349c6f1fcf103aec453b1"
+    },
+    "assets/NativeMenuKit/NMKMenuController.h": {
+      "bytes": 2271,
+      "sha256": "1c3f9196b308a8e8a6ba635dd3b4ff8b99e86bb60a3382715fa06c75f93ce8b8"
+    },
+    "assets/NativeMenuKit/NMKMenuController.m": {
+      "bytes": 47161,
+      "sha256": "f923d3fad254fad8733d69d96282e28057681baca05b83bdee60de8f87013a3c"
+    },
+    "assets/NativeMenuKit/NMKMenuControllerTests.m": {
+      "bytes": 18233,
+      "sha256": "d0e78df5e99f4e8c99b1238979f7a6a6aed17b14de6982f4b7a62dab5b169dcf"
+    },
+    "assets/NativeMenuKit/NMKStudyFeatures.m": {
+      "bytes": 4380,
+      "sha256": "a047dd86a400590781270d24ada97f374e369fa830ee0cde522b750f2328eec2"
+    },
+    "assets/NativeMenuKit/NMKStudyFeaturesV2.m": {
+      "bytes": 7236,
+      "sha256": "8d593bfa390f26382b669aaf1ccd82599fbc90e3faf7d54c068138ffd23354cf"
+    },
+    "assets/NativeMenuKit/PrivacyInfo.xcprivacy": {
+      "bytes": 623,
+      "sha256": "b267716076963c159b3c25394b6a58aba0e620fe1e81aab51dc078d4a48f7f23"
+    },
+    "assets/NativeMenuKit/features.custom-example.json": {
+      "bytes": 225,
+      "sha256": "d4847d74898844d68fe8d6b5ebbef4665753b5f403f1510b37359f279098a4f5"
+    },
+    "assets/NativeMenuKit/features.example.json": {
+      "bytes": 586,
+      "sha256": "e7cd3b779da73b519882b0be8f1b5b0ab683824673dd20918e5335c092d6ce18"
+    },
+    "assets/NativeMenuKit/features.study-example.json": {
+      "bytes": 274,
+      "sha256": "58b1ef0a7e1038cd406f6e8e8736493e7d4bfb1545e1665baa03e1c0fea519f1"
+    },
+    "assets/NativeMenuKit/features.study-v2.json": {
+      "bytes": 557,
+      "sha256": "0bd1ab51123cae3b4ad1782ffcbac51752c7e6136b8b8d24aad79682b35073b8"
+    },
+    "assets/NativeMenuKit/menu.custom-features-example.json": {
+      "bytes": 962,
+      "sha256": "454447a430f309854aa660f6f1d4b3b854eb64051f6795817397429820046d8b"
+    },
+    "assets/NativeMenuKit/menu.embedded-example.json": {
+      "bytes": 712,
+      "sha256": "09397d4d0b352c032185a10c7e511940f72446813293765490500cc724fefe64"
+    },
+    "assets/NativeMenuKit/menu.example.json": {
+      "bytes": 1425,
+      "sha256": "32975480c58a3828666e099ad16f1dbbf0566e410d76b6a7611e129a53f4510e"
+    },
+    "assets/NativeMenuKit/menu.functional-example.json": {
+      "bytes": 1808,
+      "sha256": "76db969d7d7c3175b2e13d165d4f17f298da0ea7dc4ace543bc613ec4ba02b28"
+    },
+    "assets/NativeMenuKit/menu.study-example.json": {
+      "bytes": 911,
+      "sha256": "2fd00b3bb7a70d1d5e2ef96b96b3300f6a62d2d5d53d56e0594a42f7ea66db02"
+    },
+    "assets/NativeMenuKit/menu.study-v2.json": {
+      "bytes": 1874,
+      "sha256": "db28248be2ac725b74cd234732621c56a9921a85056b8c56c5cc08b92d47d05f"
     },
     "references/IPA-components-vi.txt": {
       "bytes": 28973,
       "sha256": "79e0a8ddacea29bfad7014f730b375499c0a1de40e57daaea7969d347a939728"
     },
+    "references/android-zelow-reference.md": {
+      "bytes": 4601,
+      "sha256": "b271e5597b8061511ecc600887419c38f1d938510380e0f782154b485291977a"
+    },
+    "references/arm64-decoder-contracts.md": {
+      "bytes": 4744,
+      "sha256": "1bedb8ab0cc0eafbd993eee3ad19da23e47e4a19a7461dcb19af815f6a8fd528"
+    },
+    "references/auth-bypass-and-antitamper-checklist.md": {
+      "bytes": 11484,
+      "sha256": "d27149c914baf206b318ae29bb9c0ae56e1c09f1fa9a9ef1b9b4b45c1d9fc7f6"
+    },
+    "references/binary-menu-integration.md": {
+      "bytes": 8592,
+      "sha256": "a86cac998773facdad55fa0ed4cc408e528cadce61e974ad063d87031735a9f3"
+    },
     "references/coverage.json": {
-      "bytes": 727,
-      "sha256": "2b9f2481c5ff6c2813990374ca27db41e1c2e43909451b193f801cde9d63f628"
+      "bytes": 2786,
+      "sha256": "f8cae6fbeea15381bb851745fdf7d14a21752c9c7ccac062065f8547d1df08cb"
+    },
+    "references/cross-runtime-workflow.md": {
+      "bytes": 8309,
+      "sha256": "b5e771389629989b2f2fc7c3f257ec3cc5d79b1d781e032eb58015ce5ee238fa"
+    },
+    "references/demo-device-observation-v7.json": {
+      "bytes": 1759,
+      "sha256": "b3eea71cecf9015a52025d0bd58c8c9fe1aa207ab8b943d844846e7f47b6ec93"
+    },
+    "references/historical-case-notes-v5.md": {
+      "bytes": 35118,
+      "sha256": "73736af786383ba4184d3f6d995d04878b6e3a1e7f32ee4f36a58520d16611fc"
+    },
+    "references/injectfix-decoder-validation.md": {
+      "bytes": 4338,
+      "sha256": "df91994ea804139822fa737a9f71fbeeb1a574393f7627fb1aebdcec74b6df6d"
+    },
+    "references/installation-and-failures.md": {
+      "bytes": 10087,
+      "sha256": "b24c3bcd3d242b7a9ea098b1a9e2230129512cc9c14f390dfabcd799d40f6008"
+    },
+    "references/installation-evidence.json": {
+      "bytes": 337260,
+      "sha256": "f72bb656983861c70b1dc4c87f5d5316e35a24cc493dd7b2f135d7bd3ceb3ba9"
     },
     "references/menu-catalog.json": {
       "bytes": 340665,
       "sha256": "c7d460af6c9a73c2b2e2b3cd3a20eae10602aa6083d0c30d537fb6e027dff26a"
     },
+    "references/menu-core-research-v6.md": {
+      "bytes": 15949,
+      "sha256": "e428ad8728f0503fdefa709b88959087567b5794df8d42d9b3dd70d4d3eea7a5"
+    },
+    "references/menu-customization-v8.md": {
+      "bytes": 7126,
+      "sha256": "ffff70df9f226c81e6efa90ef11acdd2b6b42ccb9394ff8b49b13ef2222d1643"
+    },
+    "references/menu-failure-matrix.md": {
+      "bytes": 5502,
+      "sha256": "77196c699cd1b283224564cbf69f02e336e8aae0ecd2076b52b922d1f6b9b0c4"
+    },
     "references/menu-guide-vi.md": {
       "bytes": 12680,
       "sha256": "7ba8018eb7af60096a9b98d7a81a6708669e0d3e52196a8f58e54af169339762"
+    },
+    "references/menu-model-extraction.md": {
+      "bytes": 10259,
+      "sha256": "af75f3318b80205522cdc5b2f4c2245afac44880ce43282eb015e47b7e48f5c2"
+    },
+    "references/menu-reconstruction-and-integration.md": {
+      "bytes": 11242,
+      "sha256": "60b56f38a5b11e6533383c8e563f822dbcb621fcae1724ab2b7aa4ea230a8fc1"
+    },
+    "references/menu-state-consumers-v7.md": {
+      "bytes": 11901,
+      "sha256": "d2625042c0fb7c56a889a3c96e3bc01b6a5bd4c5d37b0c4958bfef88136dfe0e"
     },
     "references/menu-state.json": {
       "bytes": 39252,
@@ -49,17 +210,217 @@
       "bytes": 1235455,
       "sha256": "366429bb9536e6700323bddfaee4176103feeaa03577f16017c0926fa5120c2d"
     },
+    "references/menu-v6-validation.json": {
+      "bytes": 5787,
+      "sha256": "f7a90bca982a6b5611471d8c0604435c6de9caf8074df2c569b545d59e4ed1e8"
+    },
+    "references/menu-v7-validation.json": {
+      "bytes": 12903,
+      "sha256": "edad322eba2ee5e1d1824d42c4294c658ad7680e7168698ee533361e1b71eb84"
+    },
+    "references/menu-v8-validation.json": {
+      "bytes": 58908,
+      "sha256": "4c7406ce5e4da3891ac1b8d40643bffabdd58cd66d82729cc07d60a4c9bf9ec4"
+    },
+    "references/native-menu-autoload.md": {
+      "bytes": 8048,
+      "sha256": "0e907b121e165201a29d7a04d31992ab80d86b22159155bf129490dd1227f937"
+    },
+    "references/native-menu-demo.md": {
+      "bytes": 5782,
+      "sha256": "3e41f35450dfcf90981ee7be1ef1b465f3002fc0eeac8ea064ad656a6ffdbe96"
+    },
+    "references/native-menu-features-v8.md": {
+      "bytes": 12786,
+      "sha256": "8b359ea7571ebd4737e2f61ff1a52c402778c69f4357b477a5788b0107458246"
+    },
+    "references/native-menu-kit.md": {
+      "bytes": 14495,
+      "sha256": "d0bbfe475b1d5bb82f8f339cc9104e5729d4ff1c4440d27a05f0f5b7088368dd"
+    },
+    "references/native-menu-renderer-v8.md": {
+      "bytes": 6352,
+      "sha256": "6a95db3eb74b0d53b42ba3bf3ba66207af65b7e90f7dcdf18245604ea2372947"
+    },
+    "references/nsmod-native-and-hotfix.md": {
+      "bytes": 8851,
+      "sha256": "00918c6349e923a4afd27cd0b646ad4739b7eb63a22541db271f04d046ff6bab"
+    },
+    "references/original-menu-layout-v8.md": {
+      "bytes": 9972,
+      "sha256": "d8f4bd5dbd4714c817c87c20740baca23ff36256edd9b37abf03fdd0da9a9001"
+    },
     "references/package-validation.json": {
-      "bytes": 460,
-      "sha256": "1cec4b001bc0ffe91e3c3621afe7ec3479c63a0f88a26a7915c4ee2aa14158bb"
+      "bytes": 13247,
+      "sha256": "6ded4367f0fef0ca88e736c74b8b6ba972da570d25f460d75b79c5268f2b10a2"
+    },
+    "references/primary-device-observation-v7.json": {
+      "bytes": 1803,
+      "sha256": "ac5ee10d8f59d8d293c9ba275d14b5ab2c59d5d58d636e9153ae053d29226c3e"
+    },
+    "references/primary-rebuild-evidence.json": {
+      "bytes": 223646,
+      "sha256": "3e687a758c4583433de12aa0bf48c9660f435d60977fb68f6a632de2091527c0"
+    },
+    "references/research-session.md": {
+      "bytes": 6565,
+      "sha256": "c0a62ff9330d7982c2df6bee6032ab11072c0b91f2192ff734a60ecdeb543bf8"
+    },
+    "references/reuse-prompt-vi.txt": {
+      "bytes": 9430,
+      "sha256": "30d452aa6c090a609af670a61c90870ce9fdf4fa5f72efa0802a6983734bdbc0"
     },
     "references/startup-and-testing.md": {
-      "bytes": 3186,
-      "sha256": "16b8b1c52a13cdfe006deaa80db65a11c3f46c389fbc45f20bb5c625f8b2af4f"
+      "bytes": 10888,
+      "sha256": "d3b16aefdad6d31e2cd9e76e4084aec034502413e792e3b13a8023baf5365f2f"
+    },
+    "references/variant-analysis.md": {
+      "bytes": 8654,
+      "sha256": "92c44fafbec064d44769aa5b0692c8a43b132623979fc9d45299813e2fea5a0b"
+    },
+    "references/variant-research.json": {
+      "bytes": 202149,
+      "sha256": "3035916b688e07e5c8a842298bb7aa714f706729a6472223430461b1c70c06e7"
+    },
+    "references/workflow-and-acceptance.md": {
+      "bytes": 12394,
+      "sha256": "bc0e5533ccbb35575298b6a335dea13b0ebf93143731865c3e2d96681d1cde68"
+    },
+    "references/workflow-evaluations.json": {
+      "bytes": 16633,
+      "sha256": "ef35c5c4adcf0e84504a58598af8fde0c51fd676d9c8bc31a92217f09cd12b89"
+    },
+    "scripts/analyze_variants.py": {
+      "bytes": 21152,
+      "sha256": "36b3a3793b1bb71e70916f4772e9b5e02b03740dbbe5df2a9c00c2b83228bd00"
+    },
+    "scripts/audit_installation.py": {
+      "bytes": 24150,
+      "sha256": "e82dca20750456c6115a923689665e6af1a321c98b7b23f29322b2b1537209ba"
+    },
+    "scripts/build_menu_demo.py": {
+      "bytes": 14251,
+      "sha256": "7a3819edd3d3b380f97d075f7d229f57fcbeb59ca6544d1747a9556195e9475e"
+    },
+    "scripts/build_native_menu.py": {
+      "bytes": 14680,
+      "sha256": "34f293200863cec4fc7da3fe977b4a2eeeecf70cf27ec0e1fa43ffe686640316"
+    },
+    "scripts/create_menu_study.py": {
+      "bytes": 8693,
+      "sha256": "7de4444d628b5ea18aeb7e450030bc73ee8f2b6c8e8cc6de18ff920e7677f366"
+    },
+    "scripts/embed_native_menu.py": {
+      "bytes": 24672,
+      "sha256": "c9282bb4be45dc2cfa342e5227e8fbb840270b0e86a89de1c629000eb4a822b2"
+    },
+    "scripts/export_menu_model.py": {
+      "bytes": 26682,
+      "sha256": "30c38b242ced630e0c6eee3b9587778f75e565cc0cbcb95c0eb09a1f51cf9064"
+    },
+    "scripts/inspect_arm64_operands.py": {
+      "bytes": 4523,
+      "sha256": "255cd8326585dab31bcb8c8b66f5cc8bdfe0308ec5cb91958871379de8155b9a"
     },
     "scripts/inspect_ipa_menu.py": {
-      "bytes": 23243,
-      "sha256": "36aacc785910df3a014195b4ebdcc79ecd2f0e465c2f9b1deeeec002bb09b3da"
+      "bytes": 24774,
+      "sha256": "4ac905745593c4bbadfcda3ee69466872682089c98e88c3ae47efda854d8642c"
+    },
+    "scripts/inspect_menu_layout.py": {
+      "bytes": 28426,
+      "sha256": "e2a0591483585c545366d2c8d03f764b17f24aef164817bed8a625de775fdaf6"
+    },
+    "scripts/prepare_native_menu.py": {
+      "bytes": 15953,
+      "sha256": "04df72aa1b3c821b2e1cf0ba00d29848549ce33405bc53be48e05c1ad20f0f91"
+    },
+    "scripts/profile_checks.py": {
+      "bytes": 10322,
+      "sha256": "3837a8a51582a58db532b902b0255173a143ac891c0969503c9b1e70fcfa1359"
+    },
+    "scripts/rebuild_primary_startup.py": {
+      "bytes": 10312,
+      "sha256": "fba8f97a7ecc3b3722ad966f0466f1f08ec6f7f98c6a09038a2cc34ac05ac487"
+    },
+    "scripts/report_io.py": {
+      "bytes": 1371,
+      "sha256": "1a2b3ceee2412704f757fabbdfdb1ff8e1d990ed28c418f3650acff7e92ad907"
+    },
+    "scripts/review_case.py": {
+      "bytes": 12805,
+      "sha256": "90a14767d066371734b22992111f8b82893735199b1b8e4997dc2559f7646468"
+    },
+    "scripts/signature_checks.py": {
+      "bytes": 7851,
+      "sha256": "1219abbafc874059f07071e190d2e29584489b2a51559ce1e961bff50bd6e1dd"
+    },
+    "scripts/test_arm64_operands.py": {
+      "bytes": 2542,
+      "sha256": "f92656118b439e75a1324ad51621ec137ff54ca2973ce040d4030f36d48f2916"
+    },
+    "scripts/test_build_native_menu.py": {
+      "bytes": 2091,
+      "sha256": "c45de410326d62285a6d3366c8be28f5f4d13863cbf72c6dff1b70b280e38958"
+    },
+    "scripts/test_case_review.py": {
+      "bytes": 7149,
+      "sha256": "169b61731b6b02c5a2fe11c1eb9eece78aa929ccd1a6cd5121eac533800e5043"
+    },
+    "scripts/test_embed_native_menu.py": {
+      "bytes": 14461,
+      "sha256": "868849b08c62d9d21e7b15d4eeb7c257b7355d0f869f375a283966c13e7d6744"
+    },
+    "scripts/test_feature_manifest.py": {
+      "bytes": 3076,
+      "sha256": "993c4e01e6e4f0a1c5491db466864c9e6d8d98fb85490c5ae35c06395a940879"
+    },
+    "scripts/test_installation_audit.py": {
+      "bytes": 13544,
+      "sha256": "5fe340d22d9a045d0702f6520ff0613d891befb5c22b06e4d6ea714971d7dc7f"
+    },
+    "scripts/test_menu_demo.py": {
+      "bytes": 1163,
+      "sha256": "18a8ce45d933dd1edb70018893582797a89ebb7043e82c2fbc778795bb82ca66"
+    },
+    "scripts/test_menu_layout.py": {
+      "bytes": 8816,
+      "sha256": "d4cb792a716bd52d20ce555dfdd2f86ed26e9e5d6dcd9309beff70724a7270ca"
+    },
+    "scripts/test_menu_model.py": {
+      "bytes": 14292,
+      "sha256": "e728e9c0cad257da4651848bfe359d894b0b9a3f571ffb7f985b21ab8e0ff09e"
+    },
+    "scripts/test_menu_schema_v8.py": {
+      "bytes": 4246,
+      "sha256": "8645e7f1db61944551d05a89a1d8d12f6f5ad2d3a8ceb8bf665a38a4a2f0a9dd"
+    },
+    "scripts/test_menu_study.py": {
+      "bytes": 2055,
+      "sha256": "2feec885be73fcf928f6badaafd5e577744038bde6cb46a5dc4ffe430ded5354"
+    },
+    "scripts/test_native_menu.py": {
+      "bytes": 7635,
+      "sha256": "ba8e9b1ed400e464a82808a361fab9b5cba03843d62575da9086b72df9bde25b"
+    },
+    "scripts/test_profile_checks.py": {
+      "bytes": 7125,
+      "sha256": "6b176b806de59896ae9976ab40cdb6fb6b90ed3480175f65b50e387c62a563b4"
+    },
+    "scripts/test_rebuild_primary_startup.py": {
+      "bytes": 6703,
+      "sha256": "f0e131842364caccb06d67e916dad3348d85d64b58bfb8a3cb8a23627515cdc0"
+    },
+    "scripts/test_report_io.py": {
+      "bytes": 2829,
+      "sha256": "ab04a4053f5d1c3039585b46bff03b33edfc0c59c80b054e98e3c1e62057686e"
+    },
+    "scripts/test_variant_analysis.py": {
+      "bytes": 17126,
+      "sha256": "fa0d03665b7f76e6bee34e3fbf84e8e11e0e205a8033747a23c4a15f5b7ebb52"
+    },
+    "scripts/validate_package.py": {
+      "bytes": 2595,
+      "sha256": "0cf2621df2020ed352a9e3c64009c2a5e85fb86cb8a9a8da095272cf151571ac"
     }
   },
   "additional_sources": [
@@ -137,12 +498,13 @@
       },
       "resource_7z_codec_reported": "22",
       "resource_7z_content_status": "unsupported_method",
-      "il2cpp_metadata_status": "nonstandard_header_not_decoded",
+      "il2cpp_metadata_status": "header_tables_decoded",
       "runtime_verification": "not_tested_on_ios",
-      "historical_menu_catalog_applies": false
+      "historical_menu_catalog_applies": false,
+      "il2cpp_metadata_decode_scope": "Header/table spans decoded as documented in resource_and_metadata_review.il2cpp_global_metadata.sample_B_decoded; not recovered C# source."
     }
   ],
-  "last_skill_update_date": "2026-11-30",
+  "last_skill_update_date": "2026-12-03",
   "separation_and_auth_review": {
     "review_date": "2026-11-30",
     "scope": "Unmodified analysis copies, Objective-C class/category metadata, selected symbol names, load commands, bounded static selector references and arm64 section hashes. No app execution or service interaction.",
@@ -1195,8 +1557,8 @@
         "ipa_sha256": "66c727379a5f44e9f437ec57e35fcc53b6c2d6d0964da491c22fe2f033a2d9ac",
         "unity_framework_sha256": "dc96ca1ad66d3c8ffc01e9c44439f976e650ef3eb948d7e7ebb9ce03c705fa79",
         "unity_extra_unicode_segments": [
-          "__＄\u200b",
-          "__＆\u200d"
+          "__＄​",
+          "__＆‍"
         ],
         "unity_extra_segment_bytes": 327680,
         "unity_trampoline_direct_text_branches": 119
@@ -1480,5 +1842,123 @@
       ]
     },
     "separation_conclusion": "Embedded helper SDK is distinct from AWSCognito/AWSS3 APIServer UI and authentication logic."
+  },
+  "package_revision": 8,
+  "last_skill_update_utc": "2026-12-01T12:04:25.565904+00:00",
+  "primary_startup_reproduction": {
+    "evidence_file": "references/primary-rebuild-evidence.json",
+    "procedure_file": "references/startup-and-testing.md",
+    "script": "scripts/rebuild_primary_startup.py",
+    "prompt_file": "references/reuse-prompt-vi.txt",
+    "input_ipa_sha256": "66c727379a5f44e9f437ec57e35fcc53b6c2d6d0964da491c22fe2f033a2d9ac",
+    "output_ipa_sha256": "b0387a7a942e9c970aeb7717c65fc7eaf252d02fdbdce3cbb0fded7ac08bf6bb",
+    "output_binary_sha256": "e135d0750e83442a0c4248935c24dfa78a7d94c2741399c7ab30406e5538c851",
+    "matches_historical_ipa_and_binary": true,
+    "changed_member_count": 1,
+    "instruction_bytes": 4,
+    "user_reported_iphone_install_succeeded": true,
+    "user_reported_usable": true,
+    "ios_runtime_tested_independently": false,
+    "signed_installed_hash_verified": false,
+    "source_ipa_unchanged": true,
+    "evidence_scope": "Historical primary reproduction before user resigning; not a current-run or authorization attestation"
+  },
+  "variant_analysis": {
+    "procedure": "references/variant-analysis.md",
+    "evidence": "references/variant-research.json",
+    "discovery_script": "scripts/analyze_variants.py",
+    "regression_tests": "scripts/test_variant_analysis.py",
+    "inspected_unique_ipas": 3,
+    "component_counts": {
+      "primary": 26,
+      "A": 26,
+      "B": 28
+    },
+    "unknown_binary_automatic_patch_supported": false,
+    "new_A_or_B_patches_created": false,
+    "new_ios_runtime_tests": false
+  },
+  "installation_diagnostics": {
+    "guide": "references/installation-and-failures.md",
+    "evidence": "references/installation-evidence.json",
+    "script": "scripts/audit_installation.py",
+    "profile_module": "scripts/profile_checks.py",
+    "signature_module": "scripts/signature_checks.py",
+    "total_regression_tests": 49,
+    "new_ios_execution": false,
+    "cms_or_certificate_trust_verified": false,
+    "previously_delivered_ipa_unchanged": true
+  },
+  "workflow_review": {
+    "guide": "references/workflow-and-acceptance.md",
+    "evaluation": "references/workflow-evaluations.json",
+    "review_script": "scripts/review_case.py",
+    "report_publisher": "scripts/report_io.py",
+    "current_mode_wins_over_template_defaults": true,
+    "historical_assertions_are_not_live_results": true,
+    "review_tool_can_modify_ipa": false,
+    "regression_tests": 79,
+    "independent_behavior_cases_observed": 5,
+    "wf3_artifact_or_runtime_executed": false,
+    "historical_validation_schema": 2
+  },
+  "last_skill_update_date_timezone": "Asia/Ho_Chi_Minh",
+  "menu_reconstruction_v6": {
+    "guide": "references/menu-reconstruction-and-integration.md",
+    "core_research": "references/menu-core-research-v6.md",
+    "structural_exporter": "scripts/export_menu_model.py",
+    "preparer": "scripts/prepare_native_menu.py",
+    "original_sources": "assets/NativeMenuKit/",
+    "validation": "references/menu-v6-validation.json",
+    "historical_knowledge_preserved": "references/historical-case-notes-v5.md",
+    "native_compilation_verified": false,
+    "new_ios_runtime_execution": false,
+    "universal_injection_supported": false,
+    "full_game_source_recovered": false,
+    "python_regressions": 111,
+    "independent_behavior_cases": 10
+  },
+  "menu_integration_v7": {
+    "builder": "scripts/build_native_menu.py",
+    "embedder": "scripts/embed_native_menu.py",
+    "demo_builder": "scripts/build_menu_demo.py",
+    "autoload": "assets/NativeMenuKit/NMKAutoLoader.m",
+    "integration_guide": "references/binary-menu-integration.md",
+    "autoload_guide": "references/native-menu-autoload.md",
+    "state_research": "references/menu-state-consumers-v7.md",
+    "validation": "references/menu-v7-validation.json",
+    "native_compile_link_verified": true,
+    "iOS_runtime_verified": false,
+    "original_game_or_auth_code_modified": false,
+    "supported_binary_layout": "Pinned thin ARM64 iOS cryptid0 with sufficient all-zero header padding; no section/file-offset changes.",
+    "python_regressions": 134,
+    "final_independent_static_review_passed": true,
+    "demo_user_report": "references/demo-device-observation-v7.json",
+    "demo_basic_interactions_user_reported": true,
+    "primary_overlay_user_report": "references/primary-device-observation-v7.json",
+    "original_menu_functional_extraction_achieved": false
+  },
+  "menu_customization_v8": {
+    "guide": "references/menu-customization-v8.md",
+    "registry": "assets/NativeMenuKit/NMKFeatureRegistry.h",
+    "features_guide": "references/native-menu-features-v8.md",
+    "renderer_guide": "references/native-menu-renderer-v8.md",
+    "layout_guide": "references/original-menu-layout-v8.md",
+    "validation": "references/menu-v8-validation.json",
+    "native_builds_observed": true,
+    "v8_device_runtime_verified": false,
+    "original_source_recovery_or_game_feature_port_complete": false,
+    "validation_reference": "references/menu-v8-validation.json",
+    "control_types": [
+      "toggle",
+      "slider",
+      "choice",
+      "action",
+      "text"
+    ],
+    "regression_tests_passed": 168,
+    "independent_artifact_checks_passed": 121,
+    "independent_custom_factory_compiled_without_loader_change": true,
+    "ios_runtime_observed": false
   }
 }

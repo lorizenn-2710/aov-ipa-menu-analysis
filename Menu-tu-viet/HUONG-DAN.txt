@@ -1,0 +1,23 @@
+MENU TỰ VIẾT V1
+
+Menu được viết bằng UIKit. Giao diện tối, sidebar 5 tab, bubble kéo được,
+panel kéo được, switch, slider, danh sách tìm kiếm và ô nhập chữ.
+Dùng preset responsive primary-study đã có trong bộ mã tự viết.
+12 mục đều nối với handler hiển thị thực, không có mục placeholder.
+Không chứa code/binary game hay yêu cầu UID/key của game.
+Chưa phải bản sao giống từng pixel và chưa thử tương tác v1 trên iPhone.
+
+Cài Menu-tu-viet.ipa bằng ESign. Chạm ≡, thử lưới, ghi chú và bộ đếm.
+Muốn đổi tên, tab, màu, lựa chọn, giá trị mặc định: sửa menu.json rồi build lại.
+Muốn chức năng mới: viết handler native trong source factory, cập nhật
+features manifest và thêm mục UI. Không chỉ đổi nhãn để có chức năng mới.
+
+Trong ZIP mã nguồn có gói v8 đã được kiểm inventory; đặt menu.json ở thư mục
+ngoài gói để không sửa inventory của bản phát hành. Ví dụ từ thư mục giải nén:
+python3 -B aov-ipa-menu-analysis/scripts/build_native_menu.py --clang /path/clang --sdk /path/iPhoneOS.sdk --config menu.json --output-dir /path/new-framework
+python3 -B aov-ipa-menu-analysis/scripts/build_menu_demo.py --clang /path/clang --sdk /path/iPhoneOS.sdk --framework-dir /path/new-framework/NativeMenuKit.framework --app-prefix MenuRieng --output-dir /path/new-demo
+
+Mã giao diện: aov-ipa-menu-analysis/assets/NativeMenuKit/NMKMenuController.m
+Mã chức năng: aov-ipa-menu-analysis/assets/NativeMenuKit/NMKDemoFeatures.m
+Mẫu factory riêng: aov-ipa-menu-analysis/assets/NativeMenuKit/NMKCustomFeatures.example.m
+Hướng dẫn mở rộng: aov-ipa-menu-analysis/references/menu-customization-v8.md

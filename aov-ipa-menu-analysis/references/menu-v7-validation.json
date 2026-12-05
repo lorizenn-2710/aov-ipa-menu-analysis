@@ -1,0 +1,313 @@
+{
+  "schema_version": 1,
+  "package_revision": 7,
+  "recorded_at_utc": "2026-12-01T05:13:23.739730+00:00",
+  "scope": "Actual native cross-compile/link, original visible module, bounded IPA integration and static verification. Device handoff remains required.",
+  "framework_build": {
+    "path": "artifacts/builds/native-menu-v7-framework-final/native-build.json",
+    "bytes": 3953,
+    "sha256": "a09b0ddd5e0923dfa45bf25eec152fb33347a066a94ffcfa8fd94659a874c757",
+    "binary_sha256": "68140ffe99c6f328b3b2da1f1251fb56dfe7cd827adb2c6d6ed5f046bc26fcc7",
+    "native_compile_succeeded": true,
+    "native_link_succeeded": true,
+    "compiler_stderr_empty": true,
+    "platform": "iOS device ARM64",
+    "minimum_ios": "13.0",
+    "public_exports_verified": true,
+    "toolchain_provenance": "artifacts/toolchains/ios-linux/provenance.json"
+  },
+  "embedded_ipa_artifacts": {
+    "primary": {
+      "ipa": {
+        "path": "/home/phuc/Bản tải về/ipa_crack/artifacts/builds/primary-native-menu-v7-final/NativeMenuKit-embedded-resign-required.ipa",
+        "bytes": 237474406,
+        "sha256": "9c980556c3b3bdff23a33f1750a050e44b3dc1a1685277e565e5f411f1f431cb"
+      },
+      "report": {
+        "path": "artifacts/builds/primary-native-menu-v7-final/embedding-verification.json",
+        "bytes": 364199,
+        "sha256": "485d35144470c284a86f682566efcc4279f2bf2d8265856ae306cf695bd8dcbb"
+      },
+      "changed_existing_members": [
+        "Payload/kgvn.app/Info.plist",
+        "Payload/kgvn.app/kgvn"
+      ],
+      "added_members": 5,
+      "integration": {
+        "main_executable": "Payload/kgvn.app/kgvn",
+        "header_change": {
+          "existing_command_count": 62,
+          "added_command_index": 62,
+          "existing_dependency_count": 44,
+          "existing_dependency_ordinals_preserved": true,
+          "load_name": "@executable_path/Frameworks/NativeMenuKit.framework/NativeMenuKit",
+          "load_command_file_offset": 5480,
+          "load_command_bytes": 96,
+          "available_zero_padding_bytes": 10904,
+          "file_size_unchanged": true,
+          "other_executable_bytes_unchanged": true,
+          "minimum_os": [
+            13,
+            0,
+            0
+          ]
+        },
+        "loader_dependency_present": true,
+        "framework_member_prefix": "Payload/kgvn.app/Frameworks/NativeMenuKit.framework/",
+        "framework_binary_sha256": "68140ffe99c6f328b3b2da1f1251fb56dfe7cd827adb2c6d6ed5f046bc26fcc7",
+        "framework_source_unchanged": true,
+        "minimum_os_before": "10.0.0",
+        "minimum_os_after": "13.0.0",
+        "minimum_os_raised": true
+      },
+      "validation": {
+        "source_zip_crc": "passed",
+        "output_zip_crc": "passed",
+        "all_member_hashes_checked": true,
+        "existing_dependency_ordinals_preserved": true,
+        "auth_game_existing_framework_code_changed": false,
+        "codesign_valid_after_modification": false,
+        "resigning_required": true,
+        "ios_runtime_tested": false,
+        "menu_visible_on_current_device": "unverified"
+      },
+      "audit_summary": {
+        "components": 27,
+        "static_errors": 2,
+        "warnings": 29,
+        "device_installation_test_required": true
+      }
+    },
+    "A": {
+      "ipa": {
+        "path": "/home/phuc/Bản tải về/ipa_crack/artifacts/builds/A-native-menu-v7/NativeMenuKit-embedded-resign-required.ipa",
+        "bytes": 234301755,
+        "sha256": "99886d40f06a252038dbe47f1f2c09a63c940abbb388d7fea347a334dea6a160"
+      },
+      "report": {
+        "path": "artifacts/builds/A-native-menu-v7/embedding-verification.json",
+        "bytes": 363753,
+        "sha256": "3540772e11dde88bc4bbefb9155b460c8836361588d69f9476e80209d7ef27dc"
+      },
+      "changed_existing_members": [
+        "Payload/kgvn.app/Info.plist",
+        "Payload/kgvn.app/kgvn"
+      ],
+      "added_members": 5,
+      "integration": {
+        "main_executable": "Payload/kgvn.app/kgvn",
+        "header_change": {
+          "existing_command_count": 62,
+          "added_command_index": 62,
+          "existing_dependency_count": 44,
+          "existing_dependency_ordinals_preserved": true,
+          "load_name": "@executable_path/Frameworks/NativeMenuKit.framework/NativeMenuKit",
+          "load_command_file_offset": 5480,
+          "load_command_bytes": 96,
+          "available_zero_padding_bytes": 10904,
+          "file_size_unchanged": true,
+          "other_executable_bytes_unchanged": true,
+          "minimum_os": [
+            13,
+            0,
+            0
+          ]
+        },
+        "loader_dependency_present": true,
+        "framework_member_prefix": "Payload/kgvn.app/Frameworks/NativeMenuKit.framework/",
+        "framework_binary_sha256": "68140ffe99c6f328b3b2da1f1251fb56dfe7cd827adb2c6d6ed5f046bc26fcc7",
+        "framework_source_unchanged": true,
+        "minimum_os_before": "10.0.0",
+        "minimum_os_after": "13.0.0",
+        "minimum_os_raised": true
+      },
+      "validation": {
+        "source_zip_crc": "passed",
+        "output_zip_crc": "passed",
+        "all_member_hashes_checked": true,
+        "existing_dependency_ordinals_preserved": true,
+        "auth_game_existing_framework_code_changed": false,
+        "codesign_valid_after_modification": false,
+        "resigning_required": true,
+        "ios_runtime_tested": false,
+        "menu_visible_on_current_device": "unverified"
+      },
+      "audit_summary": {
+        "components": 27,
+        "static_errors": 2,
+        "warnings": 29,
+        "device_installation_test_required": true
+      }
+    },
+    "B": {
+      "ipa": {
+        "path": "/home/phuc/Bản tải về/ipa_crack/artifacts/builds/B-native-menu-v7/NativeMenuKit-embedded-resign-required.ipa",
+        "bytes": 474892594,
+        "sha256": "2afcd31e25928da4cb7450c6b68ef39809998f1bbc28dafe13a231ab2f050aab"
+      },
+      "report": {
+        "path": "artifacts/builds/B-native-menu-v7/embedding-verification.json",
+        "bytes": 434797,
+        "sha256": "5ff5f9abe0dc6de81fbaa946ab3b4befe1af95808ed62745b430aa7fe0d8229c"
+      },
+      "changed_existing_members": [
+        "Payload/kgvn.app/Info.plist",
+        "Payload/kgvn.app/kgvn"
+      ],
+      "added_members": 5,
+      "integration": {
+        "main_executable": "Payload/kgvn.app/kgvn",
+        "header_change": {
+          "existing_command_count": 63,
+          "added_command_index": 63,
+          "existing_dependency_count": 45,
+          "existing_dependency_ordinals_preserved": true,
+          "load_name": "@executable_path/Frameworks/NativeMenuKit.framework/NativeMenuKit",
+          "load_command_file_offset": 5568,
+          "load_command_bytes": 96,
+          "available_zero_padding_bytes": 10816,
+          "file_size_unchanged": true,
+          "other_executable_bytes_unchanged": true,
+          "minimum_os": [
+            13,
+            0,
+            0
+          ]
+        },
+        "loader_dependency_present": true,
+        "framework_member_prefix": "Payload/kgvn.app/Frameworks/NativeMenuKit.framework/",
+        "framework_binary_sha256": "68140ffe99c6f328b3b2da1f1251fb56dfe7cd827adb2c6d6ed5f046bc26fcc7",
+        "framework_source_unchanged": true,
+        "minimum_os_before": "10.0.0",
+        "minimum_os_after": "13.0.0",
+        "minimum_os_raised": true
+      },
+      "validation": {
+        "source_zip_crc": "passed",
+        "output_zip_crc": "passed",
+        "all_member_hashes_checked": true,
+        "existing_dependency_ordinals_preserved": true,
+        "auth_game_existing_framework_code_changed": false,
+        "codesign_valid_after_modification": false,
+        "resigning_required": true,
+        "ios_runtime_tested": false,
+        "menu_visible_on_current_device": "unverified"
+      },
+      "audit_summary": {
+        "components": 29,
+        "static_errors": 2,
+        "warnings": 36,
+        "device_installation_test_required": true
+      }
+    }
+  },
+  "original_demo_apps": {
+    "path": "artifacts/builds/native-menu-v7-demo/demo-verification.json",
+    "bytes": 16101,
+    "sha256": "2de416fe9fe9751646d19980d7ec93fbca6f4048f01c98c6f32305310e2b7dcc",
+    "variants": [
+      {
+        "variant": "legacy",
+        "ipa": "/home/phuc/Bản tải về/ipa_crack/artifacts/builds/native-menu-v7-demo/NativeMenuDemoLegacy.ipa",
+        "bytes": 45026,
+        "sha256": "f11329bf8c8853aae9aa4fcc6da1ede33f91036daa8ab42c45790dc0ed07b10c",
+        "scene_manifest_present": false,
+        "archive_entries": 7,
+        "exact_framework_embedded": true,
+        "unsigned": true
+      },
+      {
+        "variant": "scene",
+        "ipa": "/home/phuc/Bản tải về/ipa_crack/artifacts/builds/native-menu-v7-demo/NativeMenuDemoScene.ipa",
+        "bytes": 46242,
+        "sha256": "5ead2ed4e46af415c367ecf76b15c3a8c614444600e4230de6a8a232e7503298",
+        "scene_manifest_present": true,
+        "archive_entries": 7,
+        "exact_framework_embedded": true,
+        "unsigned": true
+      }
+    ],
+    "public_class_reference_link_verified": true,
+    "hidden_export_regression": {
+      "negative_compile_failed_as_expected": true,
+      "log": "artifacts/builds/native-menu-v7-demo-hidden-rejection/legacy-compiler-log.json",
+      "no_ipa_or_complete_marker": true
+    }
+  },
+  "new_state_research": {
+    "path": "artifacts/reports/menu-state-consumers-v7.json",
+    "bytes": 159035,
+    "sha256": "d977a7862d0875c86bb7be2af143a6228dc13fddb1c01505a6a3ad8cf9894f0d",
+    "guide": "references/menu-state-consumers-v7.md",
+    "primary_keys": 8,
+    "bounded_code_windows": 19,
+    "source_unmodified": true,
+    "scope": "Typed state/migration/UI consumers; gameplay effects not fully resolved."
+  },
+  "python_regressions": {
+    "path": "artifacts/reports/menu-v7/python-regressions.json",
+    "bytes": 2547,
+    "sha256": "d0620d78039a46b34a1e5dc960e18eef3baf223cb34b3b7fbfbb9f45b8ab0348",
+    "execution_status": "passed",
+    "tests": 134,
+    "native_tests_included_in_count": false
+  },
+  "independent_verification": {
+    "path": "artifacts/reports/menu-v7-final-independent-review.json",
+    "bytes": 480703,
+    "sha256": "9842f5593ac64c60e31cf4cb36ea595b3bd85d671f7e10c36101ded44ff99c68",
+    "execution_status": "passed_actual_final_artifacts",
+    "observed_target_ipas": 3,
+    "observed_original_demo_ipas": 2,
+    "native_runtime_observed": false,
+    "prototype_review_is_separate": "artifacts/reports/native-menu-v7-independent-review.json"
+  },
+  "device": {
+    "ios_runtime_tested": false,
+    "menu_visible_verified": false,
+    "native_xctest_cases_provided": 7,
+    "native_xctest_executed": false,
+    "signing_performed": false,
+    "cms_certificate_or_device_trust_verified": false,
+    "connection": "No usable iOS session observed (idevice_id return255; no identifiers recorded).",
+    "user_signing_install_workflow": "ESign (user report)",
+    "independent_verification_scope": "Existing false verification flags describe independent agent/device checks, not the separate user report.",
+    "demo_install_launch_menu_grid_opacity_user_reported": true
+  },
+  "remaining_work": [
+    "Correct scope: operational added overlay does not satisfy original menu/core-feature extraction; resolve actual feature consumers and standalone dependency closure.",
+    "Verify the signed primary target on iPhone; optionally check demo cold launch/persistence, theme and module-info action.",
+    "Run scene demo and corresponding signed target IPA; distinguish module behavior from host app.",
+    "Review crash/dyld/UIKit logs if a test fails and continue fixes against observed evidence.",
+    "Original game dynamic providers and gameplay feature consumers are not fully reconstructed."
+  ],
+  "completion": {
+    "native_source_built_and_linked": true,
+    "separate_target_ipas_created": true,
+    "all_original_game_framework_bytes_preserved": true,
+    "device_menu_behavior_verified": false,
+    "user_whole_runtime_goal_complete": false,
+    "demo_basic_interaction_acceptance": "user_reported_pass",
+    "target_game_runtime_acceptance": "host_launch_and_added_overlay_user_reported_only",
+    "original_menu_functional_extraction": "not_achieved"
+  },
+  "documentation_checks": {
+    "local_links_checked": 63,
+    "missing": 0
+  },
+  "latest_device_observation": {
+    "reference": "references/demo-device-observation-v7.json",
+    "recorded_at_utc": "2026-12-01T05:24:59.968720+00:00",
+    "evidence_type": "user_report",
+    "demo_basic_interactions": "user_reported_pass",
+    "target_ipa_runtime": "unverified"
+  },
+  "latest_target_device_observation": {
+    "reference": "references/primary-device-observation-v7.json",
+    "recorded_at_utc": "2026-12-01T05:31:55.470643+00:00",
+    "evidence_type": "user_report",
+    "host_launch_and_added_menu": "user_reported_pass",
+    "original_auth_prompts": "user_reported_present",
+    "original_menu_functional_extraction": "not_achieved"
+  }
+}

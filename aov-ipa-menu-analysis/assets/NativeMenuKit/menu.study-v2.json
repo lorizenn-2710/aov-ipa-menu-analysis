@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "namespace": "vn.phuc.MenuStudy.v2",
+  "title": "Menu nghiên cứu V2",
+  "appearance": {
+    "style": "compact-dark",
+    "accent_color": "#7367F0",
+    "panel_width": 340,
+    "panel_height": 500,
+    "font_size": 16,
+    "bubble_size": 52
+  },
+  "tabs": [
+    {
+      "id": "display",
+      "title": "Hiển thị",
+      "items": [
+        {
+          "id": "studyCaption",
+          "title": "Nội dung",
+          "type": "text",
+          "max_length": 80,
+          "default": "Menu nghiên cứu"
+        },
+        {
+          "id": "studyVisible",
+          "title": "Hiện bảng trạng thái",
+          "type": "toggle",
+          "default": false
+        },
+        {
+          "id": "studyOpacity",
+          "title": "Độ đậm bảng trạng thái",
+          "type": "slider",
+          "min": 0.2,
+          "max": 1.0,
+          "default": 0.9
+        },
+        {
+          "id": "studyFontSize",
+          "title": "Cỡ chữ bảng trạng thái",
+          "type": "slider",
+          "min": 12,
+          "max": 24,
+          "default": 17
+        },
+        {
+          "id": "studyPalette",
+          "title": "Màu bảng trạng thái",
+          "type": "choice",
+          "options": [
+            "Tím",
+            "Xanh",
+            "Xám"
+          ],
+          "default": 0
+        },
+        {
+          "id": "studyElapsed",
+          "title": "Hiện thời gian phiên menu",
+          "type": "toggle",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "actions",
+      "title": "Thao tác",
+      "items": [
+        {
+          "id": "studyIncrement",
+          "title": "Tăng bộ đếm",
+          "type": "action"
+        },
+        {
+          "id": "studyReset",
+          "title": "Đặt lại bộ đếm",
+          "type": "action"
+        }
+      ]
+    }
+  ]
+}

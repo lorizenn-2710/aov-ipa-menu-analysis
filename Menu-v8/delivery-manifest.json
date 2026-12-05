@@ -1,0 +1,37 @@
+{
+  "recorded_at_utc": "2026-12-01T12:03:31.425266+00:00",
+  "artifacts": [
+    {
+      "source": "/home/phuc/Bản tải về/ipa_crack/artifacts/builds/native-menu-v8-demo-functional-final/MenuV8FuncLegacy.ipa",
+      "delivery_path": "/home/phuc/Bản tải về/ipa_crack/Menu-v8/01-Menu-chuc-nang.ipa",
+      "sha256": "40b80d4212b84767eb84e796721bd3e2f85eb8854079703f8739a4ee8519db98",
+      "signed": false,
+      "v8_ios_runtime_observed": false
+    },
+    {
+      "source": "/home/phuc/Bản tải về/ipa_crack/artifacts/builds/native-menu-v8-demo-custom-final/MenuV8CustomLegacy.ipa",
+      "delivery_path": "/home/phuc/Bản tải về/ipa_crack/Menu-v8/02-Menu-custom.ipa",
+      "sha256": "47e0f5ed20fc119bece79919b15e31fe268e8b5e26018181467ea2302a119ba9",
+      "signed": false,
+      "v8_ios_runtime_observed": false
+    },
+    {
+      "source": "/home/phuc/Bản tải về/ipa_crack/artifacts/builds/native-menu-v8-demo-original_ui-final/MenuV8StudyLegacy.ipa",
+      "delivery_path": "/home/phuc/Bản tải về/ipa_crack/Menu-v8/03-Menu-giao-dien-nghien-cuu.ipa",
+      "sha256": "2c8493d4e856f61a604e7f3f57af5c116750fc70584c66bcea7911ce44fb9fce",
+      "signed": false,
+      "v8_ios_runtime_observed": false
+    }
+  ],
+  "skill_package": {
+    "path": "/home/phuc/Bản tải về/ipa_crack/Menu-v8/aov-ipa-menu-analysis-v8.zip",
+    "sha256": "ddba6803d1b913dcabf9ec480dd55ac4a70ee7342154ddefad51ff5b888a32dd",
+    "files": 86,
+    "extracted_inventory_verified": true,
+    "extracted_python_regressions_passed": 168
+  },
+  "instructions": {
+    "path": "/home/phuc/Bản tải về/ipa_crack/Menu-v8/HUONG-DAN.txt",
+    "sha256": "306c49fb9352a6d9838149604f4b910bd4e5edeaee7fdd2db1187db0635a6844"
+  }
+}

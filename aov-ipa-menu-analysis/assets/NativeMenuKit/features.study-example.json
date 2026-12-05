@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "features": [
+    {"id": "studyCaption", "type": "text"},
+    {"id": "studyVisible", "type": "toggle"},
+    {"id": "studyOpacity", "type": "slider"},
+    {"id": "studyIncrement", "type": "action"},
+    {"id": "studyReset", "type": "action"}
+  ]
+}

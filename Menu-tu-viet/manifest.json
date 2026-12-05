@@ -1,0 +1,47 @@
+{
+  "recorded_at_utc": "2026-12-01T12:11:17.363265+00:00",
+  "scope": "Original UIKit menu in a similar dark sidebar style;12 source-defined display handlers. New Vietnamese configuration; existing v8 native source unchanged.",
+  "native_compile_link_verified": true,
+  "ipa_signing_performed": false,
+  "ios_runtime_tested": false,
+  "pixel_identity_claimed": false,
+  "original_game_features_claimed": false,
+  "files": [
+    {
+      "path": "/home/phuc/Bản tải về/ipa_crack/Menu-tu-viet/Menu-tu-viet.ipa",
+      "source": "artifacts/builds/native-menu-tu-viet-v1-demo/MenuTuVietV1Legacy.ipa",
+      "bytes": 81180,
+      "sha256": "6a9ef00edb6a5f0f45411aaae1abed02695c5fcdb4927f53ae4f10d891878416"
+    },
+    {
+      "path": "/home/phuc/Bản tải về/ipa_crack/Menu-tu-viet/Menu-tu-viet-Scene.ipa",
+      "source": "artifacts/builds/native-menu-tu-viet-v1-demo/MenuTuVietV1Scene.ipa",
+      "bytes": 82353,
+      "sha256": "66e8266353e8e3f3c94ef061c31f434a8f25a77019f82a00f10876c4c2cc814d"
+    },
+    {
+      "path": "/home/phuc/Bản tải về/ipa_crack/Menu-tu-viet/Menu-tu-viet-ma-nguon.zip",
+      "source": "artifacts/generated/menu-tu-viet-v1/Menu-tu-viet-ma-nguon.zip",
+      "bytes": 463714,
+      "sha256": "9a705a1358cecff3a73c5c1d148f408ecd3758bea099f487bd50aaaab5cba8a1"
+    },
+    {
+      "path": "/home/phuc/Bản tải về/ipa_crack/Menu-tu-viet/menu.json",
+      "source": "artifacts/generated/menu-tu-viet-v1/menu.json",
+      "bytes": 2852,
+      "sha256": "ef15321dc1293eea67c37890fc306da49fadd85400be10aca00a564d6808f9f8"
+    },
+    {
+      "path": "/home/phuc/Bản tải về/ipa_crack/Menu-tu-viet/HUONG-DAN.txt",
+      "source": "artifacts/generated/menu-tu-viet-v1/README-vi.txt",
+      "bytes": 1802,
+      "sha256": "abd39556abe25652eea680716e127c4d64968bf6d9b8f93072886b807140234b"
+    }
+  ],
+  "independent_artifact_review": {
+    "path": "artifacts/reports/menu-tu-viet-v1-review.json",
+    "sha256": "0b351d015a964514dfb71e4fa495a05e331120c04469f25e09733329c511e031",
+    "checks_passed": 38,
+    "overall_passed": true
+  }
+}

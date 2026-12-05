@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "features": [
+    {"id": "badgeText", "type": "text"},
+    {"id": "badgeVisible", "type": "toggle"},
+    {"id": "badgeIncrement", "type": "action"},
+    {"id": "badgeReset", "type": "action"}
+  ]
+}

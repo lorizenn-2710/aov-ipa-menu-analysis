@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "namespace": "vn.phuc.MenuStudy.v1",
+  "title": "Menu nghiên cứu",
+  "appearance": {"style": "compact-dark", "accent_color": "#7367F0", "panel_width": 340, "panel_height": 420, "font_size": 16, "bubble_size": 52},
+  "tabs": [
+    {"id": "display", "title": "Hiển thị", "items": [
+      {"id": "studyCaption", "title": "Nội dung", "type": "text", "max_length": 80, "default": "Menu nghiên cứu"},
+      {"id": "studyVisible", "title": "Hiện bảng trạng thái", "type": "toggle", "default": false},
+      {"id": "studyOpacity", "title": "Độ đậm bảng trạng thái", "type": "slider", "min": 0.2, "max": 1.0, "default": 0.9}
+    ]},
+    {"id": "actions", "title": "Thao tác", "items": [
+      {"id": "studyIncrement", "title": "Tăng bộ đếm", "type": "action"},
+      {"id": "studyReset", "title": "Đặt lại bộ đếm", "type": "action"}
+    ]}
+  ]
+}

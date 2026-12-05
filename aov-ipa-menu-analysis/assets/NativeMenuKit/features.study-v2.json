@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "features": [
+    {
+      "id": "studyCaption",
+      "type": "text"
+    },
+    {
+      "id": "studyVisible",
+      "type": "toggle"
+    },
+    {
+      "id": "studyOpacity",
+      "type": "slider"
+    },
+    {
+      "id": "studyIncrement",
+      "type": "action"
+    },
+    {
+      "id": "studyReset",
+      "type": "action"
+    },
+    {
+      "id": "studyFontSize",
+      "type": "slider"
+    },
+    {
+      "id": "studyPalette",
+      "type": "choice"
+    },
+    {
+      "id": "studyElapsed",
+      "type": "toggle"
+    }
+  ]
+}

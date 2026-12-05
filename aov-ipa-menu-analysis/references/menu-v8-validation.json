@@ -1,0 +1,1599 @@
+{
+  "schema_version": 1,
+  "package_revision": 8,
+  "recorded_at_utc": "2026-12-01T12:04:25.564190+00:00",
+  "scope": "Configurable native feature handlers, original UI layout research and standalone original demos. Native execution not yet observed for v8.",
+  "execution_status": "native_builds_forward_test_and_independent_artifact_checks_passed_v8_device_test_pending",
+  "framework_variants": {
+    "functional": {
+      "path": "artifacts/builds/native-menu-v8-functional/native-build.json",
+      "sha256": "32fabab28a2f373dff0dfd36b7361d1e6fbda884fc53edcc50d97980d84943af",
+      "binary_sha256": "e2441cc2a495e87a664ca1747c9bb4fccfb747eba434f821875a00636c5251b1",
+      "configuration": {
+        "schema_version": 1,
+        "tabs": 5,
+        "items": 12,
+        "disabled_items": 0,
+        "control_types": {
+          "toggle": 3,
+          "slider": 3,
+          "choice": 2,
+          "action": 3,
+          "text": 1
+        }
+      },
+      "feature_factory": {
+        "path": "/home/phuc/Bản tải về/ipa_crack/aov-ipa-menu-analysis/assets/NativeMenuKit/NMKDemoFeatures.m",
+        "sha256": "6a22f5e04f63396cf0f5d40b10acb0ef03ef97821879d0af5f980c8c82946f30",
+        "manifest_path": "/home/phuc/Bản tải về/ipa_crack/aov-ipa-menu-analysis/assets/NativeMenuKit/features.example.json",
+        "manifest_sha256": "e7cd3b779da73b519882b0be8f1b5b0ab683824673dd20918e5335c092d6ce18",
+        "contract": {
+          "declared_features": 12,
+          "enabled_menu_items": 12,
+          "disabled_menu_items": 0,
+          "native_registry_registration_checked_here": false
+        },
+        "bundled_examples": true
+      },
+      "native_compile_link": {
+        "native_compilation_succeeded": true,
+        "native_link_succeeded": true,
+        "ipa_modified": false,
+        "signing_identity_or_device_trust_verified": false,
+        "native_xctest_executed": false,
+        "ios_runtime_tested": false
+      }
+    },
+    "custom": {
+      "path": "artifacts/builds/native-menu-v8-custom/native-build.json",
+      "sha256": "ea73f664a112c69b84e3c5d0c9793ed12777a68ceebf287c944c2dd64b40b233",
+      "binary_sha256": "dc0ad6a24de76e649aff9ee9227be7ef121e4d384333462726f3229c6a5ac5f1",
+      "configuration": {
+        "schema_version": 1,
+        "tabs": 2,
+        "items": 5,
+        "disabled_items": 1,
+        "control_types": {
+          "toggle": 1,
+          "slider": 0,
+          "choice": 0,
+          "action": 3,
+          "text": 1
+        }
+      },
+      "feature_factory": {
+        "path": "/home/phuc/Bản tải về/ipa_crack/aov-ipa-menu-analysis/assets/NativeMenuKit/NMKCustomFeatures.example.m",
+        "sha256": "72b286f7f6ae03056b2f1f90f6df44d00ca9ad76893a137de458e2577733f0c7",
+        "manifest_path": "/home/phuc/Bản tải về/ipa_crack/aov-ipa-menu-analysis/assets/NativeMenuKit/features.custom-example.json",
+        "manifest_sha256": "d4847d74898844d68fe8d6b5ebbef4665753b5f403f1510b37359f279098a4f5",
+        "contract": {
+          "declared_features": 4,
+          "enabled_menu_items": 4,
+          "disabled_menu_items": 1,
+          "native_registry_registration_checked_here": false
+        },
+        "bundled_examples": false
+      },
+      "native_compile_link": {
+        "native_compilation_succeeded": true,
+        "native_link_succeeded": true,
+        "ipa_modified": false,
+        "signing_identity_or_device_trust_verified": false,
+        "native_xctest_executed": false,
+        "ios_runtime_tested": false
+      }
+    },
+    "original_ui_study": {
+      "path": "artifacts/builds/native-menu-v8-original-study/native-build.json",
+      "sha256": "86ad50f193e5c0642e6f5532572430697de261593ba05062262eef3b4bed02c3",
+      "binary_sha256": "e2441cc2a495e87a664ca1747c9bb4fccfb747eba434f821875a00636c5251b1",
+      "configuration": {
+        "schema_version": 1,
+        "tabs": 5,
+        "items": 29,
+        "disabled_items": 28,
+        "control_types": {
+          "toggle": 11,
+          "slider": 1,
+          "choice": 0,
+          "action": 17,
+          "text": 0
+        }
+      },
+      "feature_factory": {
+        "path": "/home/phuc/Bản tải về/ipa_crack/aov-ipa-menu-analysis/assets/NativeMenuKit/NMKDemoFeatures.m",
+        "sha256": "6a22f5e04f63396cf0f5d40b10acb0ef03ef97821879d0af5f980c8c82946f30",
+        "manifest_path": "/home/phuc/Bản tải về/ipa_crack/aov-ipa-menu-analysis/assets/NativeMenuKit/features.example.json",
+        "manifest_sha256": "e7cd3b779da73b519882b0be8f1b5b0ab683824673dd20918e5335c092d6ce18",
+        "contract": {
+          "declared_features": 12,
+          "enabled_menu_items": 1,
+          "disabled_menu_items": 28,
+          "native_registry_registration_checked_here": false
+        },
+        "bundled_examples": true
+      },
+      "native_compile_link": {
+        "native_compilation_succeeded": true,
+        "native_link_succeeded": true,
+        "ipa_modified": false,
+        "signing_identity_or_device_trust_verified": false,
+        "native_xctest_executed": false,
+        "ios_runtime_tested": false
+      }
+    }
+  },
+  "demo_variants": {
+    "functional": {
+      "path": "artifacts/builds/native-menu-v8-demo-functional-final/demo-verification.json",
+      "sha256": "5f8133069291ffa86a910cdd9fde2c47698aaf085803906642ee4199b18fdc10",
+      "variants": [
+        {
+          "variant": "legacy",
+          "ipa": "/home/phuc/Bản tải về/ipa_crack/artifacts/builds/native-menu-v8-demo-functional-final/MenuV8FuncLegacy.ipa",
+          "bytes": 80989,
+          "sha256": "40b80d4212b84767eb84e796721bd3e2f85eb8854079703f8739a4ee8519db98",
+          "bundle_identifier": "org.example.MenuV8FuncLegacy",
+          "scene_manifest_present": false,
+          "archive_entries": 9,
+          "archive_crc": "passed",
+          "native_link": {
+            "cpu": 16777228,
+            "subtype": 0,
+            "filetype": 2,
+            "flags": 2097285,
+            "dependencies": [
+              "@rpath/NativeMenuKit.framework/NativeMenuKit",
+              "/System/Library/Frameworks/UIKit.framework/UIKit",
+              "/System/Library/Frameworks/Foundation.framework/Foundation",
+              "/usr/lib/libobjc.A.dylib",
+              "/usr/lib/libSystem.B.dylib",
+              "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+            ],
+            "rpaths": [
+              "@executable_path/Frameworks"
+            ],
+            "build_versions": [
+              {
+                "platform": 2,
+                "minimum": [
+                  13,
+                  0,
+                  0
+                ],
+                "sdk": [
+                  16,
+                  5,
+                  0
+                ]
+              }
+            ],
+            "code_signatures": [],
+            "symbol_table": [
+              67000,
+              68,
+              68208,
+              2128
+            ],
+            "undefined_symbols": [
+              {
+                "name": "_NSStringFromClass",
+                "ordinal": 3,
+                "provider": "/System/Library/Frameworks/Foundation.framework/Foundation"
+              },
+              {
+                "name": "_OBJC_CLASS_$_NMKMenuController",
+                "ordinal": 1,
+                "provider": "@rpath/NativeMenuKit.framework/NativeMenuKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_NSArray",
+                "ordinal": 6,
+                "provider": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+              },
+              {
+                "name": "_OBJC_CLASS_$_NSBundle",
+                "ordinal": 3,
+                "provider": "/System/Library/Frameworks/Foundation.framework/Foundation"
+              },
+              {
+                "name": "_OBJC_CLASS_$_NSLayoutConstraint",
+                "ordinal": 3,
+                "provider": "/System/Library/Frameworks/Foundation.framework/Foundation"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIColor",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIFont",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UILabel",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIResponder",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIScreen",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIStackView",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIViewController",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIWindow",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_METACLASS_$_NSObject",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_OBJC_METACLASS_$_UIResponder",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_METACLASS_$_UIViewController",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_UIApplicationMain",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_UIFontTextStyleBody",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_UIFontTextStyleTitle1",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "___CFConstantStringClassReference",
+                "ordinal": 6,
+                "provider": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+              },
+              {
+                "name": "___stack_chk_fail",
+                "ordinal": 5,
+                "provider": "/usr/lib/libSystem.B.dylib"
+              },
+              {
+                "name": "___stack_chk_guard",
+                "ordinal": 5,
+                "provider": "/usr/lib/libSystem.B.dylib"
+              },
+              {
+                "name": "__objc_empty_cache",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_alloc",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_alloc_init",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_autoreleasePoolPop",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_autoreleasePoolPush",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_msgSend",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_msgSendSuper2",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_release",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_retain",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_retainAutoreleasedReturnValue",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_storeStrong",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "dyld_stub_binder",
+                "ordinal": 5,
+                "provider": "/usr/lib/libSystem.B.dylib"
+              }
+            ]
+          },
+          "exact_framework_embedded": true,
+          "unsigned": true
+        },
+        {
+          "variant": "scene",
+          "ipa": "/home/phuc/Bản tải về/ipa_crack/artifacts/builds/native-menu-v8-demo-functional-final/MenuV8FuncScene.ipa",
+          "bytes": 82162,
+          "sha256": "adb27c3a1f77176f4d1462d083cd7493b9cbea41b22052cd6171d3f5579b043f",
+          "bundle_identifier": "org.example.MenuV8FuncScene",
+          "scene_manifest_present": true,
+          "archive_entries": 9,
+          "archive_crc": "passed",
+          "native_link": {
+            "cpu": 16777228,
+            "subtype": 0,
+            "filetype": 2,
+            "flags": 2097285,
+            "dependencies": [
+              "@rpath/NativeMenuKit.framework/NativeMenuKit",
+              "/System/Library/Frameworks/UIKit.framework/UIKit",
+              "/System/Library/Frameworks/Foundation.framework/Foundation",
+              "/usr/lib/libobjc.A.dylib",
+              "/usr/lib/libSystem.B.dylib",
+              "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+            ],
+            "rpaths": [
+              "@executable_path/Frameworks"
+            ],
+            "build_versions": [
+              {
+                "platform": 2,
+                "minimum": [
+                  13,
+                  0,
+                  0
+                ],
+                "sdk": [
+                  16,
+                  5,
+                  0
+                ]
+              }
+            ],
+            "code_signatures": [],
+            "symbol_table": [
+              67224,
+              95,
+              68872,
+              3320
+            ],
+            "undefined_symbols": [
+              {
+                "name": "_NSStringFromClass",
+                "ordinal": 3,
+                "provider": "/System/Library/Frameworks/Foundation.framework/Foundation"
+              },
+              {
+                "name": "_OBJC_CLASS_$_NMKMenuController",
+                "ordinal": 1,
+                "provider": "@rpath/NativeMenuKit.framework/NativeMenuKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_NSArray",
+                "ordinal": 6,
+                "provider": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+              },
+              {
+                "name": "_OBJC_CLASS_$_NSBundle",
+                "ordinal": 3,
+                "provider": "/System/Library/Frameworks/Foundation.framework/Foundation"
+              },
+              {
+                "name": "_OBJC_CLASS_$_NSLayoutConstraint",
+                "ordinal": 3,
+                "provider": "/System/Library/Frameworks/Foundation.framework/Foundation"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIColor",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIFont",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UILabel",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIResponder",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UISceneConfiguration",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIStackView",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIViewController",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIWindow",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIWindowScene",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_METACLASS_$_NSObject",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_OBJC_METACLASS_$_UIResponder",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_METACLASS_$_UIViewController",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_UIApplicationMain",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_UIFontTextStyleBody",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_UIFontTextStyleTitle1",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "___CFConstantStringClassReference",
+                "ordinal": 6,
+                "provider": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+              },
+              {
+                "name": "___stack_chk_fail",
+                "ordinal": 5,
+                "provider": "/usr/lib/libSystem.B.dylib"
+              },
+              {
+                "name": "___stack_chk_guard",
+                "ordinal": 5,
+                "provider": "/usr/lib/libSystem.B.dylib"
+              },
+              {
+                "name": "__objc_empty_cache",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_alloc",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_alloc_init",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_autoreleasePoolPop",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_autoreleasePoolPush",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_autoreleaseReturnValue",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_msgSend",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_msgSendSuper2",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_release",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_retain",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_retainAutoreleasedReturnValue",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_storeStrong",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "dyld_stub_binder",
+                "ordinal": 5,
+                "provider": "/usr/lib/libSystem.B.dylib"
+              }
+            ]
+          },
+          "exact_framework_embedded": true,
+          "unsigned": true
+        }
+      ]
+    },
+    "custom": {
+      "path": "artifacts/builds/native-menu-v8-demo-custom-final/demo-verification.json",
+      "sha256": "02230364dad9d3785f1fd5ab5f9cec7d5d523f991195d468c87084b4cf8e9673",
+      "variants": [
+        {
+          "variant": "legacy",
+          "ipa": "/home/phuc/Bản tải về/ipa_crack/artifacts/builds/native-menu-v8-demo-custom-final/MenuV8CustomLegacy.ipa",
+          "bytes": 75223,
+          "sha256": "47e0f5ed20fc119bece79919b15e31fe268e8b5e26018181467ea2302a119ba9",
+          "bundle_identifier": "org.example.MenuV8CustomLegacy",
+          "scene_manifest_present": false,
+          "archive_entries": 9,
+          "archive_crc": "passed",
+          "native_link": {
+            "cpu": 16777228,
+            "subtype": 0,
+            "filetype": 2,
+            "flags": 2097285,
+            "dependencies": [
+              "@rpath/NativeMenuKit.framework/NativeMenuKit",
+              "/System/Library/Frameworks/UIKit.framework/UIKit",
+              "/System/Library/Frameworks/Foundation.framework/Foundation",
+              "/usr/lib/libobjc.A.dylib",
+              "/usr/lib/libSystem.B.dylib",
+              "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+            ],
+            "rpaths": [
+              "@executable_path/Frameworks"
+            ],
+            "build_versions": [
+              {
+                "platform": 2,
+                "minimum": [
+                  13,
+                  0,
+                  0
+                ],
+                "sdk": [
+                  16,
+                  5,
+                  0
+                ]
+              }
+            ],
+            "code_signatures": [],
+            "symbol_table": [
+              67000,
+              68,
+              68208,
+              2128
+            ],
+            "undefined_symbols": [
+              {
+                "name": "_NSStringFromClass",
+                "ordinal": 3,
+                "provider": "/System/Library/Frameworks/Foundation.framework/Foundation"
+              },
+              {
+                "name": "_OBJC_CLASS_$_NMKMenuController",
+                "ordinal": 1,
+                "provider": "@rpath/NativeMenuKit.framework/NativeMenuKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_NSArray",
+                "ordinal": 6,
+                "provider": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+              },
+              {
+                "name": "_OBJC_CLASS_$_NSBundle",
+                "ordinal": 3,
+                "provider": "/System/Library/Frameworks/Foundation.framework/Foundation"
+              },
+              {
+                "name": "_OBJC_CLASS_$_NSLayoutConstraint",
+                "ordinal": 3,
+                "provider": "/System/Library/Frameworks/Foundation.framework/Foundation"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIColor",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIFont",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UILabel",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIResponder",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIScreen",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIStackView",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIViewController",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIWindow",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_METACLASS_$_NSObject",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_OBJC_METACLASS_$_UIResponder",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_METACLASS_$_UIViewController",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_UIApplicationMain",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_UIFontTextStyleBody",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_UIFontTextStyleTitle1",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "___CFConstantStringClassReference",
+                "ordinal": 6,
+                "provider": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+              },
+              {
+                "name": "___stack_chk_fail",
+                "ordinal": 5,
+                "provider": "/usr/lib/libSystem.B.dylib"
+              },
+              {
+                "name": "___stack_chk_guard",
+                "ordinal": 5,
+                "provider": "/usr/lib/libSystem.B.dylib"
+              },
+              {
+                "name": "__objc_empty_cache",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_alloc",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_alloc_init",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_autoreleasePoolPop",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_autoreleasePoolPush",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_msgSend",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_msgSendSuper2",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_release",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_retain",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_retainAutoreleasedReturnValue",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_storeStrong",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "dyld_stub_binder",
+                "ordinal": 5,
+                "provider": "/usr/lib/libSystem.B.dylib"
+              }
+            ]
+          },
+          "exact_framework_embedded": true,
+          "unsigned": true
+        },
+        {
+          "variant": "scene",
+          "ipa": "/home/phuc/Bản tải về/ipa_crack/artifacts/builds/native-menu-v8-demo-custom-final/MenuV8CustomScene.ipa",
+          "bytes": 76396,
+          "sha256": "011a77fea4a03f31c0d79db591ae3ba03427a4b26767fafce7c3624cf264f445",
+          "bundle_identifier": "org.example.MenuV8CustomScene",
+          "scene_manifest_present": true,
+          "archive_entries": 9,
+          "archive_crc": "passed",
+          "native_link": {
+            "cpu": 16777228,
+            "subtype": 0,
+            "filetype": 2,
+            "flags": 2097285,
+            "dependencies": [
+              "@rpath/NativeMenuKit.framework/NativeMenuKit",
+              "/System/Library/Frameworks/UIKit.framework/UIKit",
+              "/System/Library/Frameworks/Foundation.framework/Foundation",
+              "/usr/lib/libobjc.A.dylib",
+              "/usr/lib/libSystem.B.dylib",
+              "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+            ],
+            "rpaths": [
+              "@executable_path/Frameworks"
+            ],
+            "build_versions": [
+              {
+                "platform": 2,
+                "minimum": [
+                  13,
+                  0,
+                  0
+                ],
+                "sdk": [
+                  16,
+                  5,
+                  0
+                ]
+              }
+            ],
+            "code_signatures": [],
+            "symbol_table": [
+              67224,
+              95,
+              68872,
+              3320
+            ],
+            "undefined_symbols": [
+              {
+                "name": "_NSStringFromClass",
+                "ordinal": 3,
+                "provider": "/System/Library/Frameworks/Foundation.framework/Foundation"
+              },
+              {
+                "name": "_OBJC_CLASS_$_NMKMenuController",
+                "ordinal": 1,
+                "provider": "@rpath/NativeMenuKit.framework/NativeMenuKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_NSArray",
+                "ordinal": 6,
+                "provider": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+              },
+              {
+                "name": "_OBJC_CLASS_$_NSBundle",
+                "ordinal": 3,
+                "provider": "/System/Library/Frameworks/Foundation.framework/Foundation"
+              },
+              {
+                "name": "_OBJC_CLASS_$_NSLayoutConstraint",
+                "ordinal": 3,
+                "provider": "/System/Library/Frameworks/Foundation.framework/Foundation"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIColor",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIFont",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UILabel",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIResponder",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UISceneConfiguration",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIStackView",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIViewController",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIWindow",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIWindowScene",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_METACLASS_$_NSObject",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_OBJC_METACLASS_$_UIResponder",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_METACLASS_$_UIViewController",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_UIApplicationMain",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_UIFontTextStyleBody",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_UIFontTextStyleTitle1",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "___CFConstantStringClassReference",
+                "ordinal": 6,
+                "provider": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+              },
+              {
+                "name": "___stack_chk_fail",
+                "ordinal": 5,
+                "provider": "/usr/lib/libSystem.B.dylib"
+              },
+              {
+                "name": "___stack_chk_guard",
+                "ordinal": 5,
+                "provider": "/usr/lib/libSystem.B.dylib"
+              },
+              {
+                "name": "__objc_empty_cache",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_alloc",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_alloc_init",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_autoreleasePoolPop",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_autoreleasePoolPush",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_autoreleaseReturnValue",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_msgSend",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_msgSendSuper2",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_release",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_retain",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_retainAutoreleasedReturnValue",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_storeStrong",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "dyld_stub_binder",
+                "ordinal": 5,
+                "provider": "/usr/lib/libSystem.B.dylib"
+              }
+            ]
+          },
+          "exact_framework_embedded": true,
+          "unsigned": true
+        }
+      ]
+    },
+    "original_ui": {
+      "path": "artifacts/builds/native-menu-v8-demo-original_ui-final/demo-verification.json",
+      "sha256": "c30ada060c4ffa5deaa72ea01df3a3cdf44086bf4550c3b9dbc1ed049cc21ce3",
+      "variants": [
+        {
+          "variant": "legacy",
+          "ipa": "/home/phuc/Bản tải về/ipa_crack/artifacts/builds/native-menu-v8-demo-original_ui-final/MenuV8StudyLegacy.ipa",
+          "bytes": 81259,
+          "sha256": "2c8493d4e856f61a604e7f3f57af5c116750fc70584c66bcea7911ce44fb9fce",
+          "bundle_identifier": "org.example.MenuV8StudyLegacy",
+          "scene_manifest_present": false,
+          "archive_entries": 9,
+          "archive_crc": "passed",
+          "native_link": {
+            "cpu": 16777228,
+            "subtype": 0,
+            "filetype": 2,
+            "flags": 2097285,
+            "dependencies": [
+              "@rpath/NativeMenuKit.framework/NativeMenuKit",
+              "/System/Library/Frameworks/UIKit.framework/UIKit",
+              "/System/Library/Frameworks/Foundation.framework/Foundation",
+              "/usr/lib/libobjc.A.dylib",
+              "/usr/lib/libSystem.B.dylib",
+              "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+            ],
+            "rpaths": [
+              "@executable_path/Frameworks"
+            ],
+            "build_versions": [
+              {
+                "platform": 2,
+                "minimum": [
+                  13,
+                  0,
+                  0
+                ],
+                "sdk": [
+                  16,
+                  5,
+                  0
+                ]
+              }
+            ],
+            "code_signatures": [],
+            "symbol_table": [
+              67000,
+              68,
+              68208,
+              2128
+            ],
+            "undefined_symbols": [
+              {
+                "name": "_NSStringFromClass",
+                "ordinal": 3,
+                "provider": "/System/Library/Frameworks/Foundation.framework/Foundation"
+              },
+              {
+                "name": "_OBJC_CLASS_$_NMKMenuController",
+                "ordinal": 1,
+                "provider": "@rpath/NativeMenuKit.framework/NativeMenuKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_NSArray",
+                "ordinal": 6,
+                "provider": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+              },
+              {
+                "name": "_OBJC_CLASS_$_NSBundle",
+                "ordinal": 3,
+                "provider": "/System/Library/Frameworks/Foundation.framework/Foundation"
+              },
+              {
+                "name": "_OBJC_CLASS_$_NSLayoutConstraint",
+                "ordinal": 3,
+                "provider": "/System/Library/Frameworks/Foundation.framework/Foundation"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIColor",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIFont",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UILabel",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIResponder",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIScreen",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIStackView",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIViewController",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIWindow",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_METACLASS_$_NSObject",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_OBJC_METACLASS_$_UIResponder",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_METACLASS_$_UIViewController",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_UIApplicationMain",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_UIFontTextStyleBody",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_UIFontTextStyleTitle1",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "___CFConstantStringClassReference",
+                "ordinal": 6,
+                "provider": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+              },
+              {
+                "name": "___stack_chk_fail",
+                "ordinal": 5,
+                "provider": "/usr/lib/libSystem.B.dylib"
+              },
+              {
+                "name": "___stack_chk_guard",
+                "ordinal": 5,
+                "provider": "/usr/lib/libSystem.B.dylib"
+              },
+              {
+                "name": "__objc_empty_cache",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_alloc",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_alloc_init",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_autoreleasePoolPop",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_autoreleasePoolPush",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_msgSend",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_msgSendSuper2",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_release",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_retain",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_retainAutoreleasedReturnValue",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_storeStrong",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "dyld_stub_binder",
+                "ordinal": 5,
+                "provider": "/usr/lib/libSystem.B.dylib"
+              }
+            ]
+          },
+          "exact_framework_embedded": true,
+          "unsigned": true
+        },
+        {
+          "variant": "scene",
+          "ipa": "/home/phuc/Bản tải về/ipa_crack/artifacts/builds/native-menu-v8-demo-original_ui-final/MenuV8StudyScene.ipa",
+          "bytes": 82433,
+          "sha256": "1eb74adcee6f7e13513237905cce20b4182bafbbfcca4332e7ec2611c485c408",
+          "bundle_identifier": "org.example.MenuV8StudyScene",
+          "scene_manifest_present": true,
+          "archive_entries": 9,
+          "archive_crc": "passed",
+          "native_link": {
+            "cpu": 16777228,
+            "subtype": 0,
+            "filetype": 2,
+            "flags": 2097285,
+            "dependencies": [
+              "@rpath/NativeMenuKit.framework/NativeMenuKit",
+              "/System/Library/Frameworks/UIKit.framework/UIKit",
+              "/System/Library/Frameworks/Foundation.framework/Foundation",
+              "/usr/lib/libobjc.A.dylib",
+              "/usr/lib/libSystem.B.dylib",
+              "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+            ],
+            "rpaths": [
+              "@executable_path/Frameworks"
+            ],
+            "build_versions": [
+              {
+                "platform": 2,
+                "minimum": [
+                  13,
+                  0,
+                  0
+                ],
+                "sdk": [
+                  16,
+                  5,
+                  0
+                ]
+              }
+            ],
+            "code_signatures": [],
+            "symbol_table": [
+              67224,
+              95,
+              68872,
+              3320
+            ],
+            "undefined_symbols": [
+              {
+                "name": "_NSStringFromClass",
+                "ordinal": 3,
+                "provider": "/System/Library/Frameworks/Foundation.framework/Foundation"
+              },
+              {
+                "name": "_OBJC_CLASS_$_NMKMenuController",
+                "ordinal": 1,
+                "provider": "@rpath/NativeMenuKit.framework/NativeMenuKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_NSArray",
+                "ordinal": 6,
+                "provider": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+              },
+              {
+                "name": "_OBJC_CLASS_$_NSBundle",
+                "ordinal": 3,
+                "provider": "/System/Library/Frameworks/Foundation.framework/Foundation"
+              },
+              {
+                "name": "_OBJC_CLASS_$_NSLayoutConstraint",
+                "ordinal": 3,
+                "provider": "/System/Library/Frameworks/Foundation.framework/Foundation"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIColor",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIFont",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UILabel",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIResponder",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UISceneConfiguration",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIStackView",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIViewController",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIWindow",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_CLASS_$_UIWindowScene",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_METACLASS_$_NSObject",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_OBJC_METACLASS_$_UIResponder",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_OBJC_METACLASS_$_UIViewController",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_UIApplicationMain",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_UIFontTextStyleBody",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "_UIFontTextStyleTitle1",
+                "ordinal": 2,
+                "provider": "/System/Library/Frameworks/UIKit.framework/UIKit"
+              },
+              {
+                "name": "___CFConstantStringClassReference",
+                "ordinal": 6,
+                "provider": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+              },
+              {
+                "name": "___stack_chk_fail",
+                "ordinal": 5,
+                "provider": "/usr/lib/libSystem.B.dylib"
+              },
+              {
+                "name": "___stack_chk_guard",
+                "ordinal": 5,
+                "provider": "/usr/lib/libSystem.B.dylib"
+              },
+              {
+                "name": "__objc_empty_cache",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_alloc",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_alloc_init",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_autoreleasePoolPop",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_autoreleasePoolPush",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_autoreleaseReturnValue",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_msgSend",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_msgSendSuper2",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_release",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_retain",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_retainAutoreleasedReturnValue",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "_objc_storeStrong",
+                "ordinal": 4,
+                "provider": "/usr/lib/libobjc.A.dylib"
+              },
+              {
+                "name": "dyld_stub_binder",
+                "ordinal": 5,
+                "provider": "/usr/lib/libSystem.B.dylib"
+              }
+            ]
+          },
+          "exact_framework_embedded": true,
+          "unsigned": true
+        }
+      ]
+    }
+  },
+  "original_layout_research": {
+    "raw_report": "artifacts/reports/original-menu-layout-v8.json",
+    "methods": 24,
+    "ui_api_argument_records": 106,
+    "original_source_recovered": false,
+    "pixel_identity_verified": false,
+    "readable_instruction_records": 15722,
+    "readable_listing_directory": "artifacts/generated/original-ui-study-v8/disassembly"
+  },
+  "device": {
+    "v8_runtime_observed": false,
+    "v7_user_reports_are_separate": true
+  },
+  "completion": {
+    "generic_feature_extension_source_implemented": true,
+    "native_compile_and_link_observed": true,
+    "original_menu_gameplay_reconstructed": false,
+    "pixel_exact_menu_reconstruction_verified": false,
+    "all_user_goals_complete": false
+  },
+  "independent_custom_factory_forward_test": {
+    "report": "artifacts/reports/menu-v8/independent-forward/forward-result.json",
+    "sha256": "541bc14b8c9350a98805c47a8e128d734f2fe2b35dd03dc9701eb9ce2785a6a8",
+    "new_ids": {
+      "text": "salutationDraft8x",
+      "toggle": "salutationShown8x",
+      "action": "visitCountAdvance8x"
+    },
+    "generic_loader_modified": false,
+    "framework_and_two_demo_apps_compiled_linked": true,
+    "invalid_manifest_rejected_without_output": true,
+    "observations_bound_to_snapshot": {
+      "assets/NativeMenuKit/NMKAutoLoader.m": "448881f79fdbe5a3343bb558956513bdb16fe0c7df49a7de034582596d9db3c3",
+      "assets/NativeMenuKit/NMKMenuController.h": "1c3f9196b308a8e8a6ba635dd3b4ff8b99e86bb60a3382715fa06c75f93ce8b8",
+      "assets/NativeMenuKit/NMKMenuController.m": "f923d3fad254fad8733d69d96282e28057681baca05b83bdee60de8f87013a3c",
+      "assets/NativeMenuKit/NMKFeatureRegistry.h": "c1fc62dedb750b1a57d65f445fadfce66df613321f8648fb60e4674af9bf67d8",
+      "assets/NativeMenuKit/NMKFeatureRegistry.m": "63bfaeeb33a03e0829c67ca574fcc366ebac4e2e41bf3fd1c9f562a3127e7d19",
+      "scripts/build_native_menu.py": "34f293200863cec4fc7da3fe977b4a2eeeecf70cf27ec0e1fa43ffe686640316",
+      "scripts/build_menu_demo.py": "7a3819edd3d3b380f97d075f7d229f57fcbeb59ca6544d1747a9556195e9475e",
+      "scripts/prepare_native_menu.py": "04df72aa1b3c821b2e1cf0ba00d29848549ce33405bc53be48e05c1ad20f0f91"
+    },
+    "later_demo_host_copy_change": "Final demo host instructions made feature-neutral in Vietnamese; no framework source changed after this test. Final demo artifacts have separate hashes.",
+    "ios_runtime_tested": false
+  },
+  "target_ipa_embedding": {
+    "report": "artifacts/builds/primary-native-menu-v8-functional/embedding-verification.json",
+    "sha256": "885cecabb29ab10581299093aead21d6a138d36eec5c424f6cb098fc4c1ae10f",
+    "output": {
+      "path": "/home/phuc/Bản tải về/ipa_crack/artifacts/builds/primary-native-menu-v8-functional/NativeMenuKit-embedded-resign-required.ipa",
+      "sha256": "2d266e16fcdcfb00d704be17ad07bd1577694676dc28a04402317e23e5c5ead9",
+      "bytes": 237510302
+    },
+    "validation": {
+      "source_zip_crc": "passed",
+      "output_zip_crc": "passed",
+      "all_member_hashes_checked": true,
+      "existing_dependency_ordinals_preserved": true,
+      "auth_game_existing_framework_code_changed": false,
+      "codesign_valid_after_modification": false,
+      "resigning_required": true,
+      "ios_runtime_tested": false,
+      "menu_visible_on_current_device": "unverified"
+    },
+    "source_unchanged_after_build": true
+  },
+  "python_regressions": {
+    "report": "artifacts/reports/menu-v8/python-regressions.json",
+    "sha256": "a1f5b5b1e3d3976b6286db120db825a3116d0691de56dcc89ad7f48977e28e48",
+    "tests": 168,
+    "all_passed": true,
+    "skips": 0
+  },
+  "native_xctest": {
+    "source_cases_provided": 23,
+    "executed": false
+  },
+  "independent_artifact_review": {
+    "report": "artifacts/reports/menu-v8/artifact-independent-review.json",
+    "sha256": "95cdf7a295910c362b6dd30c40c57905cfdb2ffcda78e6e193d9b862e025f7dc",
+    "checks": 121,
+    "passed": 121,
+    "failed": 0,
+    "scope": "Final three framework variants, six final standalone demos and primary embedded IPA; actual source hashes, public exports, import ordinals, platform/minimum and archive member bytes. No iOS execution."
+  },
+  "delivery_folder": "Menu-v8"
+}

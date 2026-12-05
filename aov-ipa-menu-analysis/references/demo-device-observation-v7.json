@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-12-01T05:24:59.968720+00:00",
+  "evidence_type": "user_report",
+  "signing_install_tool_reported": "ESign",
+  "user_statements": [
+    "tôi dùng ensig để cài cài thì cài được rồi",
+    "có hết nhé"
+  ],
+  "confirmed_question_scope": [
+    "blue menu button appears",
+    "button opens the menu",
+    "Show layout grid works",
+    "Grid opacity slider changes the grid"
+  ],
+  "artifact_association": {
+    "intended_artifact": "NativeMenuDemoLegacy.ipa",
+    "basis": "Most recently recommended artifact in this conversation; no installed hash or screenshot supplied.",
+    "pre_sign_ipa_sha256": "f11329bf8c8853aae9aa4fcc6da1ede33f91036daa8ab42c45790dc0ed07b10c",
+    "signed_ipa_sha256": null,
+    "installed_binary_sha256": null
+  },
+  "results": {
+    "installation": "user_reported_pass",
+    "launch": "user_reported_pass",
+    "menu_bubble": "user_reported_pass",
+    "menu_open": "user_reported_pass",
+    "grid_toggle": "user_reported_pass",
+    "grid_opacity": "user_reported_pass",
+    "theme_choice": "unverified",
+    "module_info_action": "unverified",
+    "cold_launch_and_persistence": "unverified",
+    "scene_demo": "unverified",
+    "primary_embedded_ipa": "unverified",
+    "A_embedded_ipa": "unverified",
+    "B_embedded_ipa": "unverified"
+  },
+  "ios_version": null,
+  "device_model": null,
+  "independent_agent_device_execution": false,
+  "limits": [
+    "Confirmation applies to the interaction checklist asked immediately before the response.",
+    "Do not apply this demo observation to target game IPAs, scene lifecycle, every control or repeatability.",
+    "Device artifact association follows conversation context; installed hashes were not measured."
+  ]
+}
